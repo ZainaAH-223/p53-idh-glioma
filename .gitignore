@@ -1,0 +1,18 @@
+# Raw data: re-download from the sources listed in milestone1/data/README.md (checksums in milestone1/data/MANIFEST.csv)
+milestone1/data/raw/
+# Derived Track B inputs: rebuilt by milestone1/scripts/build/prepare_trackb_inputs.py
+milestone1/track_b/inputs/
+# Large derived matrices (rebuilt by milestone1/scripts/build/build_week5_matrices.py)
+milestone1/matrices/*.csv.gz
+milestone1/matrices/cptac_matched_sample_feature_matrix*.csv
+milestone1/matrices/cptac_matched_matrix_viewer*.html
+# Full 430k-pair acetyl-site x metabolite screen (51 MB; rebuilt by scripts/cptac/analyze_cptac_associations.py; top pairs are kept)
+milestone1/matrices/cptac_acetylome_metabolome_associations.csv
+# Local housekeeping
+_to_delete/
+_backup_before_rerun/
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*

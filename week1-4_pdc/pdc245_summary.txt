@@ -1,0 +1,9 @@
+PDC study: PDC000245 (CPTAC GBM Discovery Study - Acetylome)
+PSM TSV files scanned: 44
+Total PSM rows scanned: 573,239
+TP53 PSM rows: 0 (searched Protein for TP53 and RefSeq NP_000537)
+TP53 acetyl-K PSM rows: 0
+Acetyl-K marker: inline peptide mass shift +42.011 immediately after K
+Histone proxy: 29 unique acetylated peptide sequences match curated human H3 RefSeq accessions NP_003520.1 (H3.1) and/or NP_001005464.1 (H3.2)
+Example: +229.163STGGK+42.011AP = H3 K14 acetylation; additional N-terminal +229.163 denotes TMT labeling.
+Note: PSM rows are identifications, not independent samples or biological replicates. H3 peptide mapping can include indistinguishable H3 variants.

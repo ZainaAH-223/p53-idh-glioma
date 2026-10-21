@@ -1,0 +1,33 @@
+{
+  "n_overlap": 260,
+  "n_IDHmut": 79,
+  "tp53_sites_found": [],
+  "mediation": [
+    {
+      "label": "IDH -> acetyl_global -> canonical",
+      "n": 260,
+      "total": -0.5065543336188931,
+      "direct": -0.3429331337610503,
+      "indirect": -0.16362119985784285,
+      "indirect_lo": -0.3517820433738686,
+      "indirect_hi": 0.08033953844127073,
+      "prop_mediated": 0.3230081928011764,
+      "exposure_on_mediator": -0.6957223450480431,
+      "exposure_on_mediator_p": 0.0,
+      "direct_p": 0.0023573095078570933
+    },
+    {
+      "label": "IDH -> acetyl_histone -> canonical",
+      "n": 260,
+      "total": -0.5065543336188931,
+      "direct": -0.46095219252947217,
+      "indirect": -0.045602141089420956,
+      "indirect_lo": -0.18859685810625848,
+      "indirect_hi": 0.15426971624402588,
+      "prop_mediated": 0.09002418509310355,
+      "exposure_on_mediator": -0.6925277771773,
+      "exposure_on_mediator_p": 1.7306275777256483e-235,
+      "direct_p": 3.03867871984056e-06
+    }
+  ]
+}

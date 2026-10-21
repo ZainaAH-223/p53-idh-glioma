@@ -1,0 +1,123 @@
+case_or_sample_id,aliquot_map_sample_type,aliquot_ids,aliases,in_tumor_aliquot_map,in_normal_aliquot_map,in_metabolome_columns,in_matched_matrix,in_current_sample_list,exclusion_or_status
+C3L-00104,tumor,CPT0092440003,B3S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-00365,tumor,CPT0002410011,B1S2,True,False,True,True,True,included in matched tumor matrix
+C3L-00674,tumor,CPT0064650003,B1S4,True,False,True,True,True,included in matched tumor matrix
+C3L-00677,tumor,CPT0071100003,B2S3,True,False,True,True,True,included in matched tumor matrix
+C3L-01040,tumor,CPT0171580008,B3S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01043,tumor,CPT0127420003,B1S4,True,False,True,True,True,included in matched tumor matrix
+C3L-01045,tumor,CPT0123530003,B2S3,True,False,True,True,True,included in matched tumor matrix
+C3L-01046,tumor,CPT0127480003,B2S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01048,tumor,CPT0217190003,B1S3,True,False,True,True,True,included in matched tumor matrix
+C3L-01049,tumor,CPT0217430008,B2S2,True,False,True,True,True,included in matched tumor matrix
+C3L-01061,tumor,CPT0217710008,B2S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01142,tumor,CPT0218330004,B1S1,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01146,tumor,CPT0218690004,B1S2,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01149,tumor,CPT0218770003,B1S3,True,False,True,True,True,included in matched tumor matrix
+C3L-01154,tumor,CPT0218830004,B1S4,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01155,tumor,CPT0218890004,B2S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01156,tumor,CPT0218960004,B1S4,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01157,tumor,CPT0199770003,B3S1,True,False,True,True,True,included in matched tumor matrix
+C3L-01327,tumor,CPT0064890003,B3S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01834,tumor,CPT0104220003,B1S1,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-01839,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+C3L-01887,tumor,CPT0104330003,B2S4,True,False,True,True,True,included in matched tumor matrix
+C3L-02041,tumor,CPT0125510003,B2S3,True,False,True,True,True,included in matched tumor matrix
+C3L-02465,tumor,CPT0125570003,B2S2,True,False,True,True,True,included in matched tumor matrix
+C3L-02504,tumor,CPT0175060003,B3S1,True,False,True,True,True,included in matched tumor matrix
+C3L-02542,tumor,CPT0161730003,B1S1,True,False,True,True,True,included in matched tumor matrix
+C3L-02642,tumor,CPT0201710003,B2S2,True,False,True,True,True,included in matched tumor matrix
+C3L-02704,tumor,CPT0189750004,B2S4,True,False,True,True,True,included in matched tumor matrix
+C3L-02705,tumor,CPT0189650004,B3S1,True,False,True,True,True,included in matched tumor matrix
+C3L-02707,tumor,CPT0189850004,B2S1,True,False,True,True,True,included in matched tumor matrix
+C3L-02708,tumor,CPT0189570004,B1S2,True,False,True,True,True,included in matched tumor matrix
+C3L-02900,tumor,CPT0218670003,B3S2,True,False,True,True,True,included in matched tumor matrix
+C3L-02955,tumor,CPT0196850003,B2S1,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-02970,tumor,CPT0217880003,B1S4,True,False,True,True,True,included in matched tumor matrix
+C3L-02984,tumor,CPT0190240004,B1S1,True,False,True,True,True,included in matched tumor matrix
+C3L-03260,tumor,CPT0189250003,B1S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-03266,tumor,CPT0189460003,B1S2,True,False,True,True,True,included in matched tumor matrix
+C3L-03387,tumor,CPT0224330003,B1S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-03390,tumor,CPT0224390004,B2S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-03392,tumor,CPT0219080004,B2S1,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-03400,tumor,CPT0224540004,B2S4,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-03405,tumor,CPT0224600003,B2S1,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-03407,tumor,CPT0190360004,B1S3,True,False,True,True,True,included in matched tumor matrix
+C3L-03681,tumor,CPT0221180003,B1S4,True,False,True,True,True,included in matched tumor matrix
+C3L-03727,tumor,CPT0225730003,B3S2,True,False,True,True,True,included in matched tumor matrix
+C3L-03728,tumor,CPT0225760003,B1S4,True,False,True,True,True,included in matched tumor matrix
+C3L-03744,tumor,CPT0216920008,B3S1,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3L-03748,tumor,CPT0217060003,B1S2,True,False,True,True,True,included in matched tumor matrix
+C3L-03968,tumor,CPT0228220003,B3S1,True,False,True,True,True,included in matched tumor matrix
+C3L-04084,tumor,CPT0217100003,B3S1,True,False,True,True,True,included in matched tumor matrix
+C3N-00661,tumor,CPT0087570003,B3S1,True,False,True,True,True,included in matched tumor matrix
+C3N-00662,tumor,CPT0087680003,B2S4,True,False,True,True,True,included in matched tumor matrix
+C3N-00663,tumor,CPT0087730003,B3S2,True,False,True,True,True,included in matched tumor matrix
+C3N-00665,tumor,CPT0093360003,B3S2,True,False,True,True,True,included in matched tumor matrix
+C3N-01192,tumor,CPT0087950003,B1S3,True,False,True,True,True,included in matched tumor matrix
+C3N-01196,tumor,CPT0078580003,B2S4,True,False,True,True,True,included in matched tumor matrix
+C3N-01334,tumor,CPT0125220003,B3S2,True,False,True,True,True,included in matched tumor matrix
+C3N-01364,tumor,CPT0093450003,B1S2,True,False,True,True,True,included in matched tumor matrix
+C3N-01366,tumor,CPT0093510003,B3S1,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3N-01367,tumor,CPT0093550003,B1S3,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3N-01368,tumor,CPT0093590003,B3S2,True,False,True,True,True,included in matched tumor matrix
+C3N-01369,tumor,CPT0162020003,B2S2,True,False,True,True,True,included in matched tumor matrix
+C3N-01370,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+C3N-01505,tumor,CPT0089150003,B1S1,True,False,True,True,True,included in matched tumor matrix
+C3N-01515,tumor,CPT0079790003,B3S3,True,False,True,True,True,included in matched tumor matrix
+C3N-01517,tumor,CPT0167530003,B2S1,True,False,True,True,True,included in matched tumor matrix
+C3N-01518,tumor,CPT0167640003,B2S4,True,False,True,True,True,included in matched tumor matrix
+C3N-01798,tumor,CPT0167750004,B1S2,True,False,True,True,True,included in matched tumor matrix
+C3N-01814,tumor,CPT0167860004,B1S1,True,False,True,True,True,included in matched tumor matrix
+C3N-01815,tumor,CPT0167970003,B2S4,True,False,True,True,True,included in matched tumor matrix
+C3N-01816,tumor,CPT0168080003,B2S2,True,False,True,True,True,included in matched tumor matrix
+C3N-01817,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+C3N-01818,tumor,CPT0168270003,B1S4,True,False,True,True,True,included in matched tumor matrix
+C3N-01850,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+C3N-01851,tumor,CPT0186100003,B2S2,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3N-01852,tumor,CPT0182500003,B3S2,True,False,True,True,True,included in matched tumor matrix
+C3N-01856,tumor,CPT0162100003,B2S4,True,False,True,True,True,included in matched tumor matrix
+C3N-01857,tumor,CPT0162140003,B2S4,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+C3N-02181,tumor,CPT0168380003,B2S1,True,False,True,True,True,included in matched tumor matrix
+C3N-02183,tumor,CPT0168480003,B1S4,True,False,True,True,True,included in matched tumor matrix
+C3N-02185,tumor,CPT0168590003,B2S2,True,False,True,True,True,included in matched tumor matrix
+C3N-02186,tumor,CPT0168720003,B1S3,True,False,True,True,True,included in matched tumor matrix
+C3N-02188,tumor,CPT0168830003,B3S3,True,False,True,True,True,included in matched tumor matrix
+C3N-02190,tumor,CPT0205450004,B3S3,True,False,True,True,True,included in matched tumor matrix
+C3N-02255,tumor,CPT0182550003,B2S3,True,False,True,True,True,included in matched tumor matrix
+C3N-02256,tumor,CPT0182580003,B1S1,True,False,True,True,True,included in matched tumor matrix
+C3N-02769,tumor,CPT0205570003,B3S3,True,False,True,True,True,included in matched tumor matrix
+C3N-02770,tumor,CPT0205670004,B1S2,True,False,True,True,True,included in matched tumor matrix
+C3N-02782,tumor,CPT0205780003,B1S3,True,False,True,True,True,included in matched tumor matrix
+C3N-02783,tumor,CPT0205890003,B1S2,True,False,True,True,True,included in matched tumor matrix
+C3N-02784,tumor,CPT0206000004,B2S1,True,False,True,True,True,included in matched tumor matrix
+C3N-02785,tumor,CPT0206110003,B3S3,True,False,True,True,True,included in matched tumor matrix
+C3N-02786,tumor,CPT0206230003,B3S3,True,False,True,True,True,included in matched tumor matrix
+C3N-02788,tumor,CPT0206330003,B3S1,True,False,True,True,True,included in matched tumor matrix
+C3N-03070,tumor,CPT0208980003,B2S3,True,False,True,True,True,included in matched tumor matrix
+C3N-03088,tumor,CPT0209440003,B2S3,True,False,True,True,True,included in matched tumor matrix
+C3N-03180,tumor,CPT0206450003,B3S2,True,False,True,True,True,included in matched tumor matrix
+C3N-03182,tumor,CPT0206560003,B2S1,True,False,True,True,True,included in matched tumor matrix
+C3N-03183,tumor,CPT0206670004,B1S1,True,False,True,True,True,included in matched tumor matrix
+C3N-03184,tumor,CPT0206780003,B3S2,True,False,True,True,True,included in matched tumor matrix
+C3N-03186,tumor,CPT0206880003,B2S1,True,False,True,True,True,included in matched tumor matrix
+C3N-03187,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+C3N-03188,tumor,CPT0207030003,B1S1,True,False,True,True,True,included in matched tumor matrix
+C3N-03473,tumor,CPT0207090003,B2S2,True,False,False,False,False,tumor-labeled acetylome map record with no metabolomics column
+GTEX-NPJ7-0011-R10A-SM-HAKXW,normal,CPT0204370003,B3S3,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+GTEX-P44H-0011-R10A-SM-HAKXX,normal,CPT0204380003,B2S1,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+GTEX-Q2AG-0011-R10A-SM-HAKXT,normal,CPT0204340003,B3S2,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+GTEX-QVJO-0011-R10A-SM-HAKXV,normal,CPT0204360003,B1S4,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+GTEX-R55F-0011-R10A-SM-HAKXY,normal,CPT0204390003,B1S3,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+GTEX-RN5K-0011-R10A-SM-HAKXU,normal,CPT0204350003,B2S4,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+GTEX-RU72-0011-R10A-SM-HAKXS,normal,CPT0204330003,B2S2,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+GTEX-UTHO-0011-R10A-SM-HAKY2,normal,CPT0204420003,B1S2,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+GTEX-WVLH-0011-R10A-SM-HAKXZ,normal,CPT0204400003,B3S1,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+GTEX-Y8DK-0011-R10A-SM-HAKY1,normal,CPT0204410003,B1S1,False,True,False,False,False,normal comparator; excluded from tumor-only matched matrix
+PT-NPJ7,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+PT-P44H,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+PT-Q2AG,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+PT-R55F,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+PT-RN5K,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+PT-UTHO,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+PT-WVLH,not in aliquot map,,,False,False,True,False,False,metabolomics identifier absent from tumor case map; sample class/crosswalk unresolved
+Withdrawn C3L-03747,tumor,CPT0217000004,B2S2,True,False,False,False,False,withdrawn tumor-labeled record; not in matched matrix

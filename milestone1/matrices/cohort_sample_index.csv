@@ -1,0 +1,1532 @@
+study_id,sample_id,case_id,assay,sample_type,tissue_region,idh_status,source_record
+CPTAC_GBM,C3N-03183,C3N-03183,matched_acetylome_metabolome,tumor,,,CPT0206670004
+CPTAC_GBM,C3N-01505,C3N-01505,matched_acetylome_metabolome,tumor,,,CPT0089150003
+CPTAC_GBM,C3N-03188,C3N-03188,matched_acetylome_metabolome,tumor,,,CPT0207030003
+CPTAC_GBM,C3L-02984,C3L-02984,matched_acetylome_metabolome,tumor,,,CPT0190240004
+CPTAC_GBM,C3L-02542,C3L-02542,matched_acetylome_metabolome,tumor,,,CPT0161730003
+CPTAC_GBM,C3N-02256,C3N-02256,matched_acetylome_metabolome,tumor,,,CPT0182580003
+CPTAC_GBM,C3N-01814,C3N-01814,matched_acetylome_metabolome,tumor,,,CPT0167860004
+CPTAC_GBM,C3N-02770,C3N-02770,matched_acetylome_metabolome,tumor,,,CPT0205670004
+CPTAC_GBM,C3N-01364,C3N-01364,matched_acetylome_metabolome,tumor,,,CPT0093450003
+CPTAC_GBM,C3L-00365,C3L-00365,matched_acetylome_metabolome,tumor,,,CPT0002410011
+CPTAC_GBM,C3L-03266,C3L-03266,matched_acetylome_metabolome,tumor,,,CPT0189460003
+CPTAC_GBM,C3N-01798,C3N-01798,matched_acetylome_metabolome,tumor,,,CPT0167750004
+CPTAC_GBM,C3L-03748,C3L-03748,matched_acetylome_metabolome,tumor,,,CPT0217060003
+CPTAC_GBM,C3N-02783,C3N-02783,matched_acetylome_metabolome,tumor,,,CPT0205890003
+CPTAC_GBM,C3L-02708,C3L-02708,matched_acetylome_metabolome,tumor,,,CPT0189570004
+CPTAC_GBM,C3N-02782,C3N-02782,matched_acetylome_metabolome,tumor,,,CPT0205780003
+CPTAC_GBM,C3N-02186,C3N-02186,matched_acetylome_metabolome,tumor,,,CPT0168720003
+CPTAC_GBM,C3L-01048,C3L-01048,matched_acetylome_metabolome,tumor,,,CPT0217190003
+CPTAC_GBM,C3L-01149,C3L-01149,matched_acetylome_metabolome,tumor,,,CPT0218770003
+CPTAC_GBM,C3N-01192,C3N-01192,matched_acetylome_metabolome,tumor,,,CPT0087950003
+CPTAC_GBM,C3L-03407,C3L-03407,matched_acetylome_metabolome,tumor,,,CPT0190360004
+CPTAC_GBM,C3L-02970,C3L-02970,matched_acetylome_metabolome,tumor,,,CPT0217880003
+CPTAC_GBM,C3L-01043,C3L-01043,matched_acetylome_metabolome,tumor,,,CPT0127420003
+CPTAC_GBM,C3N-02183,C3N-02183,matched_acetylome_metabolome,tumor,,,CPT0168480003
+CPTAC_GBM,C3L-03681,C3L-03681,matched_acetylome_metabolome,tumor,,,CPT0221180003
+CPTAC_GBM,C3L-03728,C3L-03728,matched_acetylome_metabolome,tumor,,,CPT0225760003
+CPTAC_GBM,C3N-01818,C3N-01818,matched_acetylome_metabolome,tumor,,,CPT0168270003
+CPTAC_GBM,C3L-00674,C3L-00674,matched_acetylome_metabolome,tumor,,,CPT0064650003
+CPTAC_GBM,C3N-03186,C3N-03186,matched_acetylome_metabolome,tumor,,,CPT0206880003
+CPTAC_GBM,C3N-02181,C3N-02181,matched_acetylome_metabolome,tumor,,,CPT0168380003
+CPTAC_GBM,C3N-02784,C3N-02784,matched_acetylome_metabolome,tumor,,,CPT0206000004
+CPTAC_GBM,C3N-01517,C3N-01517,matched_acetylome_metabolome,tumor,,,CPT0167530003
+CPTAC_GBM,C3L-02707,C3L-02707,matched_acetylome_metabolome,tumor,,,CPT0189850004
+CPTAC_GBM,C3N-03182,C3N-03182,matched_acetylome_metabolome,tumor,,,CPT0206560003
+CPTAC_GBM,C3L-02465,C3L-02465,matched_acetylome_metabolome,tumor,,,CPT0125570003
+CPTAC_GBM,C3L-01049,C3L-01049,matched_acetylome_metabolome,tumor,,,CPT0217430008
+CPTAC_GBM,C3N-02185,C3N-02185,matched_acetylome_metabolome,tumor,,,CPT0168590003
+CPTAC_GBM,C3N-01816,C3N-01816,matched_acetylome_metabolome,tumor,,,CPT0168080003
+CPTAC_GBM,C3N-01369,C3N-01369,matched_acetylome_metabolome,tumor,,,CPT0162020003
+CPTAC_GBM,C3L-02642,C3L-02642,matched_acetylome_metabolome,tumor,,,CPT0201710003
+CPTAC_GBM,C3N-03088,C3N-03088,matched_acetylome_metabolome,tumor,,,CPT0209440003
+CPTAC_GBM,C3N-03070,C3N-03070,matched_acetylome_metabolome,tumor,,,CPT0208980003
+CPTAC_GBM,C3L-01045,C3L-01045,matched_acetylome_metabolome,tumor,,,CPT0123530003
+CPTAC_GBM,C3L-00677,C3L-00677,matched_acetylome_metabolome,tumor,,,CPT0071100003
+CPTAC_GBM,C3N-02255,C3N-02255,matched_acetylome_metabolome,tumor,,,CPT0182550003
+CPTAC_GBM,C3L-02041,C3L-02041,matched_acetylome_metabolome,tumor,,,CPT0125510003
+CPTAC_GBM,C3N-01518,C3N-01518,matched_acetylome_metabolome,tumor,,,CPT0167640003
+CPTAC_GBM,C3N-00662,C3N-00662,matched_acetylome_metabolome,tumor,,,CPT0087680003
+CPTAC_GBM,C3N-01815,C3N-01815,matched_acetylome_metabolome,tumor,,,CPT0167970003
+CPTAC_GBM,C3N-01856,C3N-01856,matched_acetylome_metabolome,tumor,,,CPT0162100003
+CPTAC_GBM,C3L-02704,C3L-02704,matched_acetylome_metabolome,tumor,,,CPT0189750004
+CPTAC_GBM,C3L-01887,C3L-01887,matched_acetylome_metabolome,tumor,,,CPT0104330003
+CPTAC_GBM,C3N-01196,C3N-01196,matched_acetylome_metabolome,tumor,,,CPT0078580003
+CPTAC_GBM,C3N-00661,C3N-00661,matched_acetylome_metabolome,tumor,,,CPT0087570003
+CPTAC_GBM,C3L-03968,C3L-03968,matched_acetylome_metabolome,tumor,,,CPT0228220003
+CPTAC_GBM,C3L-02504,C3L-02504,matched_acetylome_metabolome,tumor,,,CPT0175060003
+CPTAC_GBM,C3N-02788,C3N-02788,matched_acetylome_metabolome,tumor,,,CPT0206330003
+CPTAC_GBM,C3L-04084,C3L-04084,matched_acetylome_metabolome,tumor,,,CPT0217100003
+CPTAC_GBM,C3L-01157,C3L-01157,matched_acetylome_metabolome,tumor,,,CPT0199770003
+CPTAC_GBM,C3L-02705,C3L-02705,matched_acetylome_metabolome,tumor,,,CPT0189650004
+CPTAC_GBM,C3N-01334,C3N-01334,matched_acetylome_metabolome,tumor,,,CPT0125220003
+CPTAC_GBM,C3N-03180,C3N-03180,matched_acetylome_metabolome,tumor,,,CPT0206450003
+CPTAC_GBM,C3N-01852,C3N-01852,matched_acetylome_metabolome,tumor,,,CPT0182500003
+CPTAC_GBM,C3L-03727,C3L-03727,matched_acetylome_metabolome,tumor,,,CPT0225730003
+CPTAC_GBM,C3N-01368,C3N-01368,matched_acetylome_metabolome,tumor,,,CPT0093590003
+CPTAC_GBM,C3N-00665,C3N-00665,matched_acetylome_metabolome,tumor,,,CPT0093360003
+CPTAC_GBM,C3N-03184,C3N-03184,matched_acetylome_metabolome,tumor,,,CPT0206780003
+CPTAC_GBM,C3L-02900,C3L-02900,matched_acetylome_metabolome,tumor,,,CPT0218670003
+CPTAC_GBM,C3N-00663,C3N-00663,matched_acetylome_metabolome,tumor,,,CPT0087730003
+CPTAC_GBM,C3N-02786,C3N-02786,matched_acetylome_metabolome,tumor,,,CPT0206230003
+CPTAC_GBM,C3N-02188,C3N-02188,matched_acetylome_metabolome,tumor,,,CPT0168830003
+CPTAC_GBM,C3N-01515,C3N-01515,matched_acetylome_metabolome,tumor,,,CPT0079790003
+CPTAC_GBM,C3N-02769,C3N-02769,matched_acetylome_metabolome,tumor,,,CPT0205570003
+CPTAC_GBM,C3N-02785,C3N-02785,matched_acetylome_metabolome,tumor,,,CPT0206110003
+CPTAC_GBM,C3N-02190,C3N-02190,matched_acetylome_metabolome,tumor,,,CPT0205450004
+glioma_mskcc_2019,TRF050916,P-0010578,clinical_mutation_CNA_SV,Primary,,,TRF050916
+glioma_mskcc_2019,P-0010578-T01-IM5,P-0010578,clinical_mutation_CNA_SV,Recurrence,,,P-0010578-T01-IM5
+glioma_mskcc_2019,P-0003850-T01-IM5,P-0003850,clinical_mutation_CNA_SV,Primary,,,P-0003850-T01-IM5
+glioma_mskcc_2019,P-0005696-T01-IM5,P-0005696,clinical_mutation_CNA_SV,Primary,,,P-0005696-T01-IM5
+glioma_mskcc_2019,P-0002836-T01-IM3,P-0002836,clinical_mutation_CNA_SV,Primary,,,P-0002836-T01-IM3
+glioma_mskcc_2019,P-0005254-T01-IM5,P-0005254,clinical_mutation_CNA_SV,Primary,,,P-0005254-T01-IM5
+glioma_mskcc_2019,P-0006970-T01-IM5,P-0006970,clinical_mutation_CNA_SV,Primary,,,P-0006970-T01-IM5
+glioma_mskcc_2019,P-0006970-T02-IM5,P-0006970,clinical_mutation_CNA_SV,Recurrence,,,P-0006970-T02-IM5
+glioma_mskcc_2019,P-0004209-T01-IM5,P-0004209,clinical_mutation_CNA_SV,Primary,,,P-0004209-T01-IM5
+glioma_mskcc_2019,P-0004491-T01-IM5,P-0004491,clinical_mutation_CNA_SV,Primary,,,P-0004491-T01-IM5
+glioma_mskcc_2019,P-0005113-T01-IM5,P-0005113,clinical_mutation_CNA_SV,Primary,,,P-0005113-T01-IM5
+glioma_mskcc_2019,P-0006786-T01-IM5,P-0006786,clinical_mutation_CNA_SV,Primary,,,P-0006786-T01-IM5
+glioma_mskcc_2019,P-0006786-T02-IM5,P-0006786,clinical_mutation_CNA_SV,Recurrence,,,P-0006786-T02-IM5
+glioma_mskcc_2019,P-0010004-T01-IM5,P-0010004,clinical_mutation_CNA_SV,Primary,,,P-0010004-T01-IM5
+glioma_mskcc_2019,P-0004849-T01-IM5,P-0004849,clinical_mutation_CNA_SV,Primary,,,P-0004849-T01-IM5
+glioma_mskcc_2019,P-0011010-T01-IM5,P-0011010,clinical_mutation_CNA_SV,Primary,,,P-0011010-T01-IM5
+glioma_mskcc_2019,TRF053947,TRF053947,clinical_mutation_CNA_SV,Primary,,,TRF053947
+glioma_mskcc_2019,P-0000572-T01-IM3,P-0000572,clinical_mutation_CNA_SV,Primary,,,P-0000572-T01-IM3
+glioma_mskcc_2019,TRF027871,TRF027871,clinical_mutation_CNA_SV,Primary,,,TRF027871
+glioma_mskcc_2019,P-0008933-T01-IM5,P-0008933,clinical_mutation_CNA_SV,Primary,,,P-0008933-T01-IM5
+glioma_mskcc_2019,TRF043513,TRF043513,clinical_mutation_CNA_SV,Primary,,,TRF043513
+glioma_mskcc_2019,P-0000759-T01-IM3,P-0000759,clinical_mutation_CNA_SV,Primary,,,P-0000759-T01-IM3
+glioma_mskcc_2019,P-0008420-T01-IM5,P-0008420,clinical_mutation_CNA_SV,Primary,,,P-0008420-T01-IM5
+glioma_mskcc_2019,P-0010336-T01-IM5,P-0010336,clinical_mutation_CNA_SV,Primary,,,P-0010336-T01-IM5
+glioma_mskcc_2019,P-0012902-T01-IM5,P-0012902,clinical_mutation_CNA_SV,Primary,,,P-0012902-T01-IM5
+glioma_mskcc_2019,P-0010850-T01-IM5,P-0010850,clinical_mutation_CNA_SV,Primary,,,P-0010850-T01-IM5
+glioma_mskcc_2019,P-0006045-T01-IM5,P-0006045,clinical_mutation_CNA_SV,Primary,,,P-0006045-T01-IM5
+glioma_mskcc_2019,P-0006045-T02-IM5,P-0006045,clinical_mutation_CNA_SV,Recurrence,,,P-0006045-T02-IM5
+glioma_mskcc_2019,P-0001728-T02-IM5,P-0001728,clinical_mutation_CNA_SV,Primary,,,P-0001728-T02-IM5
+glioma_mskcc_2019,P-0001928-T01-IM3,P-0001928,clinical_mutation_CNA_SV,Recurrence,,,P-0001928-T01-IM3
+glioma_mskcc_2019,TRF063580,TRF063580,clinical_mutation_CNA_SV,Recurrence,,,TRF063580
+glioma_mskcc_2019,P-0007024-T01-IM5,P-0007024,clinical_mutation_CNA_SV,Recurrence,,,P-0007024-T01-IM5
+glioma_mskcc_2019,P-0009711-T01-IM5,P-0009711,clinical_mutation_CNA_SV,Recurrence,,,P-0009711-T01-IM5
+glioma_mskcc_2019,P-0009973-T01-IM5,P-0009973,clinical_mutation_CNA_SV,Recurrence,,,P-0009973-T01-IM5
+glioma_mskcc_2019,P-0010344-T01-IM5,P-0010344,clinical_mutation_CNA_SV,Recurrence,,,P-0010344-T01-IM5
+glioma_mskcc_2019,P-0010743-T01-IM5,P-0010743,clinical_mutation_CNA_SV,Recurrence,,,P-0010743-T01-IM5
+glioma_mskcc_2019,P-0010060-T01-IM5,P-0010060,clinical_mutation_CNA_SV,Recurrence,,,P-0010060-T01-IM5
+glioma_mskcc_2019,TRF034438,TRF034438,clinical_mutation_CNA_SV,Recurrence,,,TRF034438
+glioma_mskcc_2019,P-0005929-T01-IM5,P-0005929,clinical_mutation_CNA_SV,Primary,,,P-0005929-T01-IM5
+glioma_mskcc_2019,TRF030123,glioma_mskcc_2019_130,clinical_mutation_CNA_SV,Recurrence,,,TRF030123
+glioma_mskcc_2019,TRF050483,glioma_mskcc_2019_130,clinical_mutation_CNA_SV,Recurrence,,,TRF050483
+glioma_mskcc_2019,TRF064189,glioma_mskcc_2019_130,clinical_mutation_CNA_SV,Recurrence,,,TRF064189
+glioma_mskcc_2019,TRF031593,TRF031593,clinical_mutation_CNA_SV,Recurrence,,,TRF031593
+glioma_mskcc_2019,TRF030626,TRF030626,clinical_mutation_CNA_SV,Primary,,,TRF030626
+glioma_mskcc_2019,P-0003529-T01-IM5,P-0003529,clinical_mutation_CNA_SV,Recurrence,,,P-0003529-T01-IM5
+glioma_mskcc_2019,P-0003693-T01-IM5,P-0003693,clinical_mutation_CNA_SV,Recurrence,,,P-0003693-T01-IM5
+glioma_mskcc_2019,P-0003693-T02-IM5,P-0003693,clinical_mutation_CNA_SV,Recurrence,,,P-0003693-T02-IM5
+glioma_mskcc_2019,P-0010570-T01-IM5,P-0010570,clinical_mutation_CNA_SV,Recurrence,,,P-0010570-T01-IM5
+glioma_mskcc_2019,P-0000653-T01-IM3,P-0000653,clinical_mutation_CNA_SV,Recurrence,,,P-0000653-T01-IM3
+glioma_mskcc_2019,P-0000944-T01-IM3,P-0000944,clinical_mutation_CNA_SV,Recurrence,,,P-0000944-T01-IM3
+glioma_mskcc_2019,P-0000906-T01-IM3,P-0000906,clinical_mutation_CNA_SV,Primary,,,P-0000906-T01-IM3
+glioma_mskcc_2019,TRF014012,P-0013673,clinical_mutation_CNA_SV,Primary,,,TRF014012
+glioma_mskcc_2019,P-0013673-T01-IM5,P-0013673,clinical_mutation_CNA_SV,Recurrence,,,P-0013673-T01-IM5
+glioma_mskcc_2019,P-0006416-T01-IM5,P-0006416,clinical_mutation_CNA_SV,Primary,,,P-0006416-T01-IM5
+glioma_mskcc_2019,P-0006416-T02-IM5,P-0006416,clinical_mutation_CNA_SV,Recurrence,,,P-0006416-T02-IM5
+glioma_mskcc_2019,TRF021125,TRF021125,clinical_mutation_CNA_SV,Primary,,,TRF021125
+glioma_mskcc_2019,P-0000378-T01-IM3,P-0000378,clinical_mutation_CNA_SV,Primary,,,P-0000378-T01-IM3
+glioma_mskcc_2019,TRF029672,TRF029672,clinical_mutation_CNA_SV,Primary,,,TRF029672
+glioma_mskcc_2019,P-0005051-T01-IM5,P-0005051,clinical_mutation_CNA_SV,Primary,,,P-0005051-T01-IM5
+glioma_mskcc_2019,TRF044138,TRF044138,clinical_mutation_CNA_SV,Primary,,,TRF044138
+glioma_mskcc_2019,P-0003360-T01-IM5,P-0003360,clinical_mutation_CNA_SV,Primary,,,P-0003360-T01-IM5
+glioma_mskcc_2019,P-0003068-T01-IM5,P-0003068,clinical_mutation_CNA_SV,Primary,,,P-0003068-T01-IM5
+glioma_mskcc_2019,P-0001582-T01-IM3,P-0001582,clinical_mutation_CNA_SV,Primary,,,P-0001582-T01-IM3
+glioma_mskcc_2019,P-0009052-T01-IM5,P-0009052,clinical_mutation_CNA_SV,Primary,,,P-0009052-T01-IM5
+glioma_mskcc_2019,P-0009449-T01-IM5,P-0009449,clinical_mutation_CNA_SV,Primary,,,P-0009449-T01-IM5
+glioma_mskcc_2019,P-0005877-T01-IM5,P-0005877,clinical_mutation_CNA_SV,Primary,,,P-0005877-T01-IM5
+glioma_mskcc_2019,TRF022408,P-0013544,clinical_mutation_CNA_SV,Primary,,,TRF022408
+glioma_mskcc_2019,P-0013544-T02-IM6,P-0013544,clinical_mutation_CNA_SV,Recurrence,,,P-0013544-T02-IM6
+glioma_mskcc_2019,P-0005361-T01-IM5,P-0005361,clinical_mutation_CNA_SV,Primary,,,P-0005361-T01-IM5
+glioma_mskcc_2019,P-0005361-T02-IM5,P-0005361,clinical_mutation_CNA_SV,Recurrence,,,P-0005361-T02-IM5
+glioma_mskcc_2019,P-0002891-T01-IM3,P-0002891,clinical_mutation_CNA_SV,Primary,,,P-0002891-T01-IM3
+glioma_mskcc_2019,P-0002265-T01-IM3,P-0002265,clinical_mutation_CNA_SV,Primary,,,P-0002265-T01-IM3
+glioma_mskcc_2019,P-0002265-T02-IM5,P-0002265,clinical_mutation_CNA_SV,Recurrence,,,P-0002265-T02-IM5
+glioma_mskcc_2019,P-0002265-T04-IM5,P-0002265,clinical_mutation_CNA_SV,Recurrence,,,P-0002265-T04-IM5
+glioma_mskcc_2019,P-0004837-T01-IM5,P-0004837,clinical_mutation_CNA_SV,Primary,,,P-0004837-T01-IM5
+glioma_mskcc_2019,P-0007504-T01-IM5,P-0007504,clinical_mutation_CNA_SV,Primary,,,P-0007504-T01-IM5
+glioma_mskcc_2019,P-0007504-T02-IM5,P-0007504,clinical_mutation_CNA_SV,Recurrence,,,P-0007504-T02-IM5
+glioma_mskcc_2019,P-0002400-T01-IM3,P-0002400,clinical_mutation_CNA_SV,Primary,,,P-0002400-T01-IM3
+glioma_mskcc_2019,P-0010483-T01-IM5,P-0010483,clinical_mutation_CNA_SV,Primary,,,P-0010483-T01-IM5
+glioma_mskcc_2019,P-0006441-T01-IM5,P-0006441,clinical_mutation_CNA_SV,Primary,,,P-0006441-T01-IM5
+glioma_mskcc_2019,P-0006441-T02-IM5,P-0006441,clinical_mutation_CNA_SV,Recurrence,,,P-0006441-T02-IM5
+glioma_mskcc_2019,P-0010970-T01-IM5,P-0010970,clinical_mutation_CNA_SV,Primary,,,P-0010970-T01-IM5
+glioma_mskcc_2019,P-0007314-T01-IM5,P-0007314,clinical_mutation_CNA_SV,Primary,,,P-0007314-T01-IM5
+glioma_mskcc_2019,P-0001425-T01-IM3,P-0001425,clinical_mutation_CNA_SV,Primary,,,P-0001425-T01-IM3
+glioma_mskcc_2019,P-0001425-T02-IM6,P-0001425,clinical_mutation_CNA_SV,Recurrence,,,P-0001425-T02-IM6
+glioma_mskcc_2019,P-0007027-T01-IM5,P-0007027,clinical_mutation_CNA_SV,Primary,,,P-0007027-T01-IM5
+glioma_mskcc_2019,P-0002936-T01-IM3,P-0002936,clinical_mutation_CNA_SV,Primary,,,P-0002936-T01-IM3
+glioma_mskcc_2019,P-0010992-T01-IM5,P-0010992,clinical_mutation_CNA_SV,Primary,,,P-0010992-T01-IM5
+glioma_mskcc_2019,P-0010391-T01-IM5,P-0010391,clinical_mutation_CNA_SV,Primary,,,P-0010391-T01-IM5
+glioma_mskcc_2019,P-0004627-T01-IM5,P-0004627,clinical_mutation_CNA_SV,Primary,,,P-0004627-T01-IM5
+glioma_mskcc_2019,P-0006823-T01-IM5,P-0006823,clinical_mutation_CNA_SV,Primary,,,P-0006823-T01-IM5
+glioma_mskcc_2019,P-0001569-T01-IM3,P-0001569,clinical_mutation_CNA_SV,Primary,,,P-0001569-T01-IM3
+glioma_mskcc_2019,P-0005874-T01-IM5,P-0005874,clinical_mutation_CNA_SV,Primary,,,P-0005874-T01-IM5
+glioma_mskcc_2019,P-0005141-T01-IM5,P-0005141,clinical_mutation_CNA_SV,Primary,,,P-0005141-T01-IM5
+glioma_mskcc_2019,P-0006672-T01-IM5,P-0006672,clinical_mutation_CNA_SV,Primary,,,P-0006672-T01-IM5
+glioma_mskcc_2019,P-0001238-T01-IM3,P-0001238,clinical_mutation_CNA_SV,Primary,,,P-0001238-T01-IM3
+glioma_mskcc_2019,P-0002606-T01-IM3,P-0002606,clinical_mutation_CNA_SV,Primary,,,P-0002606-T01-IM3
+glioma_mskcc_2019,P-0001755-T01-IM3,P-0001755,clinical_mutation_CNA_SV,Primary,,,P-0001755-T01-IM3
+glioma_mskcc_2019,P-0003170-T01-IM5,P-0003170,clinical_mutation_CNA_SV,Primary,,,P-0003170-T01-IM5
+glioma_mskcc_2019,P-0004162-T01-IM5,P-0004162,clinical_mutation_CNA_SV,Primary,,,P-0004162-T01-IM5
+glioma_mskcc_2019,P-0005299-T01-IM5,P-0005299,clinical_mutation_CNA_SV,Primary,,,P-0005299-T01-IM5
+glioma_mskcc_2019,P-0005128-T01-IM5,P-0005128,clinical_mutation_CNA_SV,Primary,,,P-0005128-T01-IM5
+glioma_mskcc_2019,P-0005477-T01-IM5,P-0005477,clinical_mutation_CNA_SV,Primary,,,P-0005477-T01-IM5
+glioma_mskcc_2019,P-0005912-T01-IM5,P-0005912,clinical_mutation_CNA_SV,Primary,,,P-0005912-T01-IM5
+glioma_mskcc_2019,P-0005603-T01-IM5,P-0005603,clinical_mutation_CNA_SV,Primary,,,P-0005603-T01-IM5
+glioma_mskcc_2019,P-0008939-T01-IM5,P-0008939,clinical_mutation_CNA_SV,Primary,,,P-0008939-T01-IM5
+glioma_mskcc_2019,P-0006304-T01-IM5,P-0006304,clinical_mutation_CNA_SV,Primary,,,P-0006304-T01-IM5
+glioma_mskcc_2019,P-0006182-T01-IM5,P-0006182,clinical_mutation_CNA_SV,Primary,,,P-0006182-T01-IM5
+glioma_mskcc_2019,P-0009113-T01-IM5,P-0009113,clinical_mutation_CNA_SV,Primary,,,P-0009113-T01-IM5
+glioma_mskcc_2019,P-0009048-T01-IM5,P-0009048,clinical_mutation_CNA_SV,Primary,,,P-0009048-T01-IM5
+glioma_mskcc_2019,P-0011544-T01-IM5,P-0011544,clinical_mutation_CNA_SV,Primary,,,P-0011544-T01-IM5
+glioma_mskcc_2019,P-0012982-T01-IM5,P-0012982,clinical_mutation_CNA_SV,Primary,,,P-0012982-T01-IM5
+glioma_mskcc_2019,P-0012335-T01-IM5,P-0012335,clinical_mutation_CNA_SV,Primary,,,P-0012335-T01-IM5
+glioma_mskcc_2019,P-0011460-T01-IM5,P-0011460,clinical_mutation_CNA_SV,Primary,,,P-0011460-T01-IM5
+glioma_mskcc_2019,P-0012509-T01-IM5,P-0012509,clinical_mutation_CNA_SV,Primary,,,P-0012509-T01-IM5
+glioma_mskcc_2019,P-0012689-T01-IM5,P-0012689,clinical_mutation_CNA_SV,Primary,,,P-0012689-T01-IM5
+glioma_mskcc_2019,P-0012077-T01-IM5,P-0012077,clinical_mutation_CNA_SV,Primary,,,P-0012077-T01-IM5
+glioma_mskcc_2019,P-0012244-T01-IM5,P-0012244,clinical_mutation_CNA_SV,Primary,,,P-0012244-T01-IM5
+glioma_mskcc_2019,P-0013044-T01-IM5,P-0013044,clinical_mutation_CNA_SV,Primary,,,P-0013044-T01-IM5
+glioma_mskcc_2019,TRF014754,TRF014754,clinical_mutation_CNA_SV,Primary,,,TRF014754
+glioma_mskcc_2019,P-0002633-T01-IM3,P-0002633,clinical_mutation_CNA_SV,Primary,,,P-0002633-T01-IM3
+glioma_mskcc_2019,TRF034570,TRF034570,clinical_mutation_CNA_SV,Primary,,,TRF034570
+glioma_mskcc_2019,TRF054303,TRF054303,clinical_mutation_CNA_SV,Primary,,,TRF054303
+glioma_mskcc_2019,P-0008777-T01-IM5,P-0008777,clinical_mutation_CNA_SV,Primary,,,P-0008777-T01-IM5
+glioma_mskcc_2019,P-0001406-T01-IM3,P-0001406,clinical_mutation_CNA_SV,Primary,,,P-0001406-T01-IM3
+glioma_mskcc_2019,P-0006363-T01-IM5,P-0006363,clinical_mutation_CNA_SV,Primary,,,P-0006363-T01-IM5
+glioma_mskcc_2019,P-0003805-T01-IM5,P-0003805,clinical_mutation_CNA_SV,Primary,,,P-0003805-T01-IM5
+glioma_mskcc_2019,P-0001843-T01-IM3,P-0001843,clinical_mutation_CNA_SV,Primary,,,P-0001843-T01-IM3
+glioma_mskcc_2019,P-0001843-T02-IM5,P-0001843,clinical_mutation_CNA_SV,Recurrence,,,P-0001843-T02-IM5
+glioma_mskcc_2019,P-0009634-T01-IM5,P-0009634,clinical_mutation_CNA_SV,Primary,,,P-0009634-T01-IM5
+glioma_mskcc_2019,P-0003344-T01-IM5,P-0003344,clinical_mutation_CNA_SV,Primary,,,P-0003344-T01-IM5
+glioma_mskcc_2019,TRF021879,TRF021879,clinical_mutation_CNA_SV,Primary,,,TRF021879
+glioma_mskcc_2019,TRF053946,TRF053946,clinical_mutation_CNA_SV,Primary,,,TRF053946
+glioma_mskcc_2019,P-0003128-T01-IM5,P-0003128,clinical_mutation_CNA_SV,Primary,,,P-0003128-T01-IM5
+glioma_mskcc_2019,P-0008649-T01-IM5,P-0008649,clinical_mutation_CNA_SV,Primary,,,P-0008649-T01-IM5
+glioma_mskcc_2019,P-0003020-T01-IM3,P-0003020,clinical_mutation_CNA_SV,Recurrence,,,P-0003020-T01-IM3
+glioma_mskcc_2019,P-0001408-T01-IM3,P-0001408,clinical_mutation_CNA_SV,Recurrence,,,P-0001408-T01-IM3
+glioma_mskcc_2019,P-0006500-T01-IM5,P-0006500,clinical_mutation_CNA_SV,Recurrence,,,P-0006500-T01-IM5
+glioma_mskcc_2019,P-0012770-T01-IM5,P-0012770,clinical_mutation_CNA_SV,Recurrence,,,P-0012770-T01-IM5
+glioma_mskcc_2019,P-0000500-T01-IM3,P-0000500,clinical_mutation_CNA_SV,Recurrence,,,P-0000500-T01-IM3
+glioma_mskcc_2019,P-0008457-T02-IM5,P-0008457,clinical_mutation_CNA_SV,Primary,,,P-0008457-T02-IM5
+glioma_mskcc_2019,TRF020252,TRF020252,clinical_mutation_CNA_SV,Recurrence,,,TRF020252
+glioma_mskcc_2019,TRF019288,TRF019288,clinical_mutation_CNA_SV,Recurrence,,,TRF019288
+glioma_mskcc_2019,TRF043500,TRF043500,clinical_mutation_CNA_SV,Recurrence,,,TRF043500
+glioma_mskcc_2019,TRF047202,TRF047202,clinical_mutation_CNA_SV,Recurrence,,,TRF047202
+glioma_mskcc_2019,P-0004400-T01-IM5,P-0004400,clinical_mutation_CNA_SV,Recurrence,,,P-0004400-T01-IM5
+glioma_mskcc_2019,TRF043644,TRF043644,clinical_mutation_CNA_SV,Recurrence,,,TRF043644
+glioma_mskcc_2019,P-0000760-T01-IM3,P-0000760,clinical_mutation_CNA_SV,Recurrence,,,P-0000760-T01-IM3
+glioma_mskcc_2019,P-0003636-T01-IM5,P-0003636,clinical_mutation_CNA_SV,Primary,,,P-0003636-T01-IM5
+glioma_mskcc_2019,P-0012835-T01-IM5,P-0012835,clinical_mutation_CNA_SV,Primary,,,P-0012835-T01-IM5
+glioma_mskcc_2019,P-0007018-T01-IM5,P-0007018,clinical_mutation_CNA_SV,Primary,,,P-0007018-T01-IM5
+glioma_mskcc_2019,P-0006879-T01-IM5,P-0006879,clinical_mutation_CNA_SV,Primary,,,P-0006879-T01-IM5
+glioma_mskcc_2019,TRF048714,TRF048714,clinical_mutation_CNA_SV,Primary,,,TRF048714
+glioma_mskcc_2019,TRF070135,TRF070135,clinical_mutation_CNA_SV,Primary,,,TRF070135
+glioma_mskcc_2019,TRF024470,TRF024470,clinical_mutation_CNA_SV,Primary,,,TRF024470
+glioma_mskcc_2019,TRF042339,TRF042339,clinical_mutation_CNA_SV,Primary,,,TRF042339
+glioma_mskcc_2019,TRF036869,TRF036869,clinical_mutation_CNA_SV,Primary,,,TRF036869
+glioma_mskcc_2019,P-0002194-T01-IM3,P-0002194,clinical_mutation_CNA_SV,Primary,,,P-0002194-T01-IM3
+glioma_mskcc_2019,P-0001487-T01-IM3,P-0001487,clinical_mutation_CNA_SV,Primary,,,P-0001487-T01-IM3
+glioma_mskcc_2019,TRF054406,TRF054406,clinical_mutation_CNA_SV,Primary,,,TRF054406
+glioma_mskcc_2019,P-0015669-T01-IM6,P-0015669,clinical_mutation_CNA_SV,Primary,,,P-0015669-T01-IM6
+glioma_mskcc_2019,P-0000677-T01-IM3,P-0000677,clinical_mutation_CNA_SV,Primary,,,P-0000677-T01-IM3
+glioma_mskcc_2019,P-0007989-T01-IM5,P-0007989,clinical_mutation_CNA_SV,Primary,,,P-0007989-T01-IM5
+glioma_mskcc_2019,P-0009587-T01-IM5,P-0009587,clinical_mutation_CNA_SV,Primary,,,P-0009587-T01-IM5
+glioma_mskcc_2019,P-0001731-T01-IM3,P-0001731,clinical_mutation_CNA_SV,Primary,,,P-0001731-T01-IM3
+glioma_mskcc_2019,P-0001731-T02-IM5,P-0001731,clinical_mutation_CNA_SV,Recurrence,,,P-0001731-T02-IM5
+glioma_mskcc_2019,P-0005870-T01-IM5,P-0005870,clinical_mutation_CNA_SV,Primary,,,P-0005870-T01-IM5
+glioma_mskcc_2019,P-0005701-T01-IM5,P-0005701,clinical_mutation_CNA_SV,Primary,,,P-0005701-T01-IM5
+glioma_mskcc_2019,P-0002754-T01-IM3,P-0002754,clinical_mutation_CNA_SV,Primary,,,P-0002754-T01-IM3
+glioma_mskcc_2019,P-0004778-T01-IM5,P-0004778,clinical_mutation_CNA_SV,Primary,,,P-0004778-T01-IM5
+glioma_mskcc_2019,P-0004778-T02-IM5,P-0004778,clinical_mutation_CNA_SV,Recurrence,,,P-0004778-T02-IM5
+glioma_mskcc_2019,P-0005615-T02-IM5,P-0005615,clinical_mutation_CNA_SV,Primary,,,P-0005615-T02-IM5
+glioma_mskcc_2019,P-0005615-T03-IM5,P-0005615,clinical_mutation_CNA_SV,Recurrence,,,P-0005615-T03-IM5
+glioma_mskcc_2019,P-0004038-T01-IM3,P-0004038,clinical_mutation_CNA_SV,Primary,,,P-0004038-T01-IM3
+glioma_mskcc_2019,P-0001276-T01-IM3,P-0001276,clinical_mutation_CNA_SV,Primary,,,P-0001276-T01-IM3
+glioma_mskcc_2019,P-0004119-T01-IM5,P-0004119,clinical_mutation_CNA_SV,Primary,,,P-0004119-T01-IM5
+glioma_mskcc_2019,P-0004119-T02-IM5,P-0004119,clinical_mutation_CNA_SV,Recurrence,,,P-0004119-T02-IM5
+glioma_mskcc_2019,P-0011580-T01-IM5,P-0011580,clinical_mutation_CNA_SV,Primary,,,P-0011580-T01-IM5
+glioma_mskcc_2019,P-0009415-T01-IM5,P-0009415,clinical_mutation_CNA_SV,Primary,,,P-0009415-T01-IM5
+glioma_mskcc_2019,P-0010911-T01-IM5,P-0010911,clinical_mutation_CNA_SV,Primary,,,P-0010911-T01-IM5
+glioma_mskcc_2019,P-0011351-T01-IM5,P-0011351,clinical_mutation_CNA_SV,Primary,,,P-0011351-T01-IM5
+glioma_mskcc_2019,P-0003827-T01-IM5,P-0003827,clinical_mutation_CNA_SV,Primary,,,P-0003827-T01-IM5
+glioma_mskcc_2019,P-0008656-T01-IM5,P-0008656,clinical_mutation_CNA_SV,Primary,,,P-0008656-T01-IM5
+glioma_mskcc_2019,P-0006876-T01-IM5,P-0006876,clinical_mutation_CNA_SV,Primary,,,P-0006876-T01-IM5
+glioma_mskcc_2019,P-0007880-T01-IM5,P-0007880,clinical_mutation_CNA_SV,Primary,,,P-0007880-T01-IM5
+glioma_mskcc_2019,P-0001326-T01-IM3,P-0001326,clinical_mutation_CNA_SV,Primary,,,P-0001326-T01-IM3
+glioma_mskcc_2019,P-0005334-T01-IM5,P-0005334,clinical_mutation_CNA_SV,Primary,,,P-0005334-T01-IM5
+glioma_mskcc_2019,P-0007780-T01-IM5,P-0007780,clinical_mutation_CNA_SV,Primary,,,P-0007780-T01-IM5
+glioma_mskcc_2019,P-0006846-T01-IM5,P-0006846,clinical_mutation_CNA_SV,Primary,,,P-0006846-T01-IM5
+glioma_mskcc_2019,TRF102171,TRF102171,clinical_mutation_CNA_SV,Primary,,,TRF102171
+glioma_mskcc_2019,P-0003694-T01-IM5,P-0003694,clinical_mutation_CNA_SV,Primary,,,P-0003694-T01-IM5
+glioma_mskcc_2019,TRF047623,TRF047623,clinical_mutation_CNA_SV,Primary,,,TRF047623
+glioma_mskcc_2019,TRF050678,TRF050678,clinical_mutation_CNA_SV,Primary,,,TRF050678
+glioma_mskcc_2019,TRF044142,TRF044142,clinical_mutation_CNA_SV,Primary,,,TRF044142
+glioma_mskcc_2019,TRF044571,TRF044571,clinical_mutation_CNA_SV,Primary,,,TRF044571
+glioma_mskcc_2019,P-0000818-T01-IM3,P-0000818,clinical_mutation_CNA_SV,Primary,,,P-0000818-T01-IM3
+glioma_mskcc_2019,P-0000818-T02-IM6,P-0000818,clinical_mutation_CNA_SV,Recurrence,,,P-0000818-T02-IM6
+glioma_mskcc_2019,TRF048715,TRF048715,clinical_mutation_CNA_SV,Primary,,,TRF048715
+glioma_mskcc_2019,P-0001281-T01-IM3,P-0001281,clinical_mutation_CNA_SV,Primary,,,P-0001281-T01-IM3
+glioma_mskcc_2019,TRF051753,TRF051753,clinical_mutation_CNA_SV,Primary,,,TRF051753
+glioma_mskcc_2019,P-0007503-T01-IM5,P-0007503,clinical_mutation_CNA_SV,Primary,,,P-0007503-T01-IM5
+glioma_mskcc_2019,P-0002396-T01-IM3,P-0002396,clinical_mutation_CNA_SV,Primary,,,P-0002396-T01-IM3
+glioma_mskcc_2019,P-0002083-T01-IM3,P-0002083,clinical_mutation_CNA_SV,Primary,,,P-0002083-T01-IM3
+glioma_mskcc_2019,P-0002860-T01-IM3,P-0002860,clinical_mutation_CNA_SV,Primary,,,P-0002860-T01-IM3
+glioma_mskcc_2019,P-0002539-T01-IM3,P-0002539,clinical_mutation_CNA_SV,Primary,,,P-0002539-T01-IM3
+glioma_mskcc_2019,P-0003781-T01-IM5,P-0003781,clinical_mutation_CNA_SV,Primary,,,P-0003781-T01-IM5
+glioma_mskcc_2019,P-0007751-T01-IM5,P-0007751,clinical_mutation_CNA_SV,Primary,,,P-0007751-T01-IM5
+glioma_mskcc_2019,P-0006022-T01-IM5,P-0006022,clinical_mutation_CNA_SV,Primary,,,P-0006022-T01-IM5
+glioma_mskcc_2019,P-0010924-T01-IM5,P-0010924,clinical_mutation_CNA_SV,Primary,,,P-0010924-T01-IM5
+glioma_mskcc_2019,P-0008770-T01-IM5,P-0008770,clinical_mutation_CNA_SV,Primary,,,P-0008770-T01-IM5
+glioma_mskcc_2019,P-0007104-T01-IM5,P-0007104,clinical_mutation_CNA_SV,Primary,,,P-0007104-T01-IM5
+glioma_mskcc_2019,P-0011202-T01-IM5,P-0011202,clinical_mutation_CNA_SV,Primary,,,P-0011202-T01-IM5
+glioma_mskcc_2019,P-0011202-T02-IM5,P-0011202,clinical_mutation_CNA_SV,Recurrence,,,P-0011202-T02-IM5
+glioma_mskcc_2019,P-0007337-T01-IM5,P-0007337,clinical_mutation_CNA_SV,Primary,,,P-0007337-T01-IM5
+glioma_mskcc_2019,P-0007693-T01-IM5,P-0007693,clinical_mutation_CNA_SV,Primary,,,P-0007693-T01-IM5
+glioma_mskcc_2019,P-0009612-T01-IM5,P-0009612,clinical_mutation_CNA_SV,Primary,,,P-0009612-T01-IM5
+glioma_mskcc_2019,P-0011473-T01-IM5,P-0011473,clinical_mutation_CNA_SV,Primary,,,P-0011473-T01-IM5
+glioma_mskcc_2019,P-0011080-T01-IM5,P-0011080,clinical_mutation_CNA_SV,Primary,,,P-0011080-T01-IM5
+glioma_mskcc_2019,P-0009439-T01-IM5,P-0009439,clinical_mutation_CNA_SV,Primary,,,P-0009439-T01-IM5
+glioma_mskcc_2019,P-0010374-T01-IM5,P-0010374,clinical_mutation_CNA_SV,Primary,,,P-0010374-T01-IM5
+glioma_mskcc_2019,P-0012646-T01-IM5,P-0012646,clinical_mutation_CNA_SV,Primary,,,P-0012646-T01-IM5
+glioma_mskcc_2019,P-0011213-T01-IM5,P-0011213,clinical_mutation_CNA_SV,Primary,,,P-0011213-T01-IM5
+glioma_mskcc_2019,P-0012830-T01-IM5,P-0012830,clinical_mutation_CNA_SV,Primary,,,P-0012830-T01-IM5
+glioma_mskcc_2019,P-0007756-T01-IM5,P-0007756,clinical_mutation_CNA_SV,Primary,,,P-0007756-T01-IM5
+glioma_mskcc_2019,P-0014726-T01-IM6,P-0014726,clinical_mutation_CNA_SV,Primary,,,P-0014726-T01-IM6
+glioma_mskcc_2019,TRF011251,TRF011251,clinical_mutation_CNA_SV,Primary,,,TRF011251
+glioma_mskcc_2019,TRF036890,TRF036890,clinical_mutation_CNA_SV,Primary,,,TRF036890
+glioma_mskcc_2019,TRF050238,glioma_mskcc_2019_283,clinical_mutation_CNA_SV,Primary,,,TRF050238
+glioma_mskcc_2019,TRF049276,glioma_mskcc_2019_283,clinical_mutation_CNA_SV,Recurrence,,,TRF049276
+glioma_mskcc_2019,TRF042199,TRF042199,clinical_mutation_CNA_SV,Primary,,,TRF042199
+glioma_mskcc_2019,TRF044293,TRF044293,clinical_mutation_CNA_SV,Primary,,,TRF044293
+glioma_mskcc_2019,TRF050394,TRF050394,clinical_mutation_CNA_SV,Primary,,,TRF050394
+glioma_mskcc_2019,P-0000841-T01-IM3,P-0000841,clinical_mutation_CNA_SV,Primary,,,P-0000841-T01-IM3
+glioma_mskcc_2019,TRF045887,TRF045887,clinical_mutation_CNA_SV,Primary,,,TRF045887
+glioma_mskcc_2019,P-0001052-T01-IM3,P-0001052,clinical_mutation_CNA_SV,Recurrence,,,P-0001052-T01-IM3
+glioma_mskcc_2019,P-0001052-T02-IM5,P-0001052,clinical_mutation_CNA_SV,Recurrence,,,P-0001052-T02-IM5
+glioma_mskcc_2019,P-0008306-T01-IM5,P-0008306,clinical_mutation_CNA_SV,Primary,,,P-0008306-T01-IM5
+glioma_mskcc_2019,TRF040129,TRF040129,clinical_mutation_CNA_SV,Primary,,,TRF040129
+glioma_mskcc_2019,TRF051443,TRF051443,clinical_mutation_CNA_SV,Primary,,,TRF051443
+glioma_mskcc_2019,TRF036780,TRF036780,clinical_mutation_CNA_SV,Primary,,,TRF036780
+glioma_mskcc_2019,TRF030611,TRF030611,clinical_mutation_CNA_SV,Primary,,,TRF030611
+glioma_mskcc_2019,TRF064641,TRF064641,clinical_mutation_CNA_SV,Primary,,,TRF064641
+glioma_mskcc_2019,TRF078041,TRF078041,clinical_mutation_CNA_SV,Primary,,,TRF078041
+glioma_mskcc_2019,P-0003424-T01-IM5,P-0003424,clinical_mutation_CNA_SV,Primary,,,P-0003424-T01-IM5
+glioma_mskcc_2019,P-0002833-T01-IM3,P-0002833,clinical_mutation_CNA_SV,Primary,,,P-0002833-T01-IM3
+glioma_mskcc_2019,TRF061165,TRF061165,clinical_mutation_CNA_SV,Primary,,,TRF061165
+glioma_mskcc_2019,TRF056390,TRF056390,clinical_mutation_CNA_SV,Primary,,,TRF056390
+glioma_mskcc_2019,TRF034423,TRF034423,clinical_mutation_CNA_SV,Primary,,,TRF034423
+glioma_mskcc_2019,P-0010713-T01-IM5,P-0010713,clinical_mutation_CNA_SV,Primary,,,P-0010713-T01-IM5
+glioma_mskcc_2019,TRF077655,TRF077655,clinical_mutation_CNA_SV,Primary,,,TRF077655
+glioma_mskcc_2019,P-0004035-T01-IM5,P-0004035,clinical_mutation_CNA_SV,Primary,,,P-0004035-T01-IM5
+glioma_mskcc_2019,TRF041606,TRF041606,clinical_mutation_CNA_SV,Primary,,,TRF041606
+glioma_mskcc_2019,P-0006361-T01-IM5,P-0006361,clinical_mutation_CNA_SV,Primary,,,P-0006361-T01-IM5
+glioma_mskcc_2019,P-0004853-T01-IM5,P-0004853,clinical_mutation_CNA_SV,Primary,,,P-0004853-T01-IM5
+glioma_mskcc_2019,P-0004510-T01-IM5,P-0004510,clinical_mutation_CNA_SV,Primary,,,P-0004510-T01-IM5
+glioma_mskcc_2019,P-0004807-T01-IM5,P-0004807,clinical_mutation_CNA_SV,Primary,,,P-0004807-T01-IM5
+glioma_mskcc_2019,P-0002870-T01-IM3,P-0002870,clinical_mutation_CNA_SV,Primary,,,P-0002870-T01-IM3
+glioma_mskcc_2019,TRF065229,TRF065229,clinical_mutation_CNA_SV,Primary,,,TRF065229
+glioma_mskcc_2019,P-0004338-T01-IM5,P-0004338,clinical_mutation_CNA_SV,Primary,,,P-0004338-T01-IM5
+glioma_mskcc_2019,P-0012002-T01-IM5,P-0012002,clinical_mutation_CNA_SV,Primary,,,P-0012002-T01-IM5
+glioma_mskcc_2019,P-0002647-T01-IM3,P-0002647,clinical_mutation_CNA_SV,Primary,,,P-0002647-T01-IM3
+glioma_mskcc_2019,P-0002647-T02-IM5,P-0002647,clinical_mutation_CNA_SV,Recurrence,,,P-0002647-T02-IM5
+glioma_mskcc_2019,P-0010635-T01-IM5,P-0010635,clinical_mutation_CNA_SV,Recurrence,,,P-0010635-T01-IM5
+glioma_mskcc_2019,P-0002316-T01-IM3,P-0002316,clinical_mutation_CNA_SV,Primary,,,P-0002316-T01-IM3
+glioma_mskcc_2019,P-0009436-T01-IM5,P-0009436,clinical_mutation_CNA_SV,Primary,,,P-0009436-T01-IM5
+glioma_mskcc_2019,P-0008258-T01-IM5,P-0008258,clinical_mutation_CNA_SV,Primary,,,P-0008258-T01-IM5
+glioma_mskcc_2019,P-0010753-T01-IM5,P-0010753,clinical_mutation_CNA_SV,Primary,,,P-0010753-T01-IM5
+glioma_mskcc_2019,P-0007991-T01-IM5,P-0007991,clinical_mutation_CNA_SV,Primary,,,P-0007991-T01-IM5
+glioma_mskcc_2019,TRF021884,TRF021884,clinical_mutation_CNA_SV,Primary,,,TRF021884
+glioma_mskcc_2019,TRF029659,TRF029659,clinical_mutation_CNA_SV,Primary,,,TRF029659
+glioma_mskcc_2019,P-0000960-T01-IM3,P-0000960,clinical_mutation_CNA_SV,Primary,,,P-0000960-T01-IM3
+glioma_mskcc_2019,P-0010556-T01-IM5,P-0010556,clinical_mutation_CNA_SV,Primary,,,P-0010556-T01-IM5
+glioma_mskcc_2019,TRF060980,TRF060980,clinical_mutation_CNA_SV,Primary,,,TRF060980
+glioma_mskcc_2019,TRF052688,TRF052688,clinical_mutation_CNA_SV,Primary,,,TRF052688
+glioma_mskcc_2019,TRF077654,TRF077654,clinical_mutation_CNA_SV,Primary,,,TRF077654
+glioma_mskcc_2019,P-0002347-T01-IM3,P-0002347,clinical_mutation_CNA_SV,Primary,,,P-0002347-T01-IM3
+glioma_mskcc_2019,P-0004245-T01-IM5,P-0004245,clinical_mutation_CNA_SV,Primary,,,P-0004245-T01-IM5
+glioma_mskcc_2019,P-0005852-T02-IM5,P-0005852,clinical_mutation_CNA_SV,Primary,,,P-0005852-T02-IM5
+glioma_mskcc_2019,P-0010302-T01-IM5,P-0010302,clinical_mutation_CNA_SV,Recurrence,,,P-0010302-T01-IM5
+glioma_mskcc_2019,P-0008677-T01-IM5,P-0008677,clinical_mutation_CNA_SV,Primary,,,P-0008677-T01-IM5
+glioma_mskcc_2019,P-0005472-T01-IM5,P-0005472,clinical_mutation_CNA_SV,Recurrence,,,P-0005472-T01-IM5
+glioma_mskcc_2019,P-0006532-T01-IM5,P-0006532,clinical_mutation_CNA_SV,Recurrence,,,P-0006532-T01-IM5
+glioma_mskcc_2019,P-0008166-T01-IM5,P-0008166,clinical_mutation_CNA_SV,Primary,,,P-0008166-T01-IM5
+glioma_mskcc_2019,P-0007917-T01-IM5,P-0007917,clinical_mutation_CNA_SV,Recurrence,,,P-0007917-T01-IM5
+glioma_mskcc_2019,P-0007917-T02-IM5,P-0007917,clinical_mutation_CNA_SV,Recurrence,,,P-0007917-T02-IM5
+glioma_mskcc_2019,P-0004971-T01-IM5,P-0004971,clinical_mutation_CNA_SV,Recurrence,,,P-0004971-T01-IM5
+glioma_mskcc_2019,P-0002862-T01-IM3,P-0002862,clinical_mutation_CNA_SV,Recurrence,,,P-0002862-T01-IM3
+glioma_mskcc_2019,P-0001471-T01-IM3,P-0001471,clinical_mutation_CNA_SV,Recurrence,,,P-0001471-T01-IM3
+glioma_mskcc_2019,P-0011503-T01-IM5,P-0011503,clinical_mutation_CNA_SV,Recurrence,,,P-0011503-T01-IM5
+glioma_mskcc_2019,P-0002138-T01-IM3,P-0002138,clinical_mutation_CNA_SV,Recurrence,,,P-0002138-T01-IM3
+glioma_mskcc_2019,P-0003900-T01-IM5,P-0003900,clinical_mutation_CNA_SV,Recurrence,,,P-0003900-T01-IM5
+glioma_mskcc_2019,P-0001654-T01-IM3,P-0001654,clinical_mutation_CNA_SV,Recurrence,,,P-0001654-T01-IM3
+glioma_mskcc_2019,P-0001654-T02-IM5,P-0001654,clinical_mutation_CNA_SV,Recurrence,,,P-0001654-T02-IM5
+glioma_mskcc_2019,P-0003350-T01-IM5,P-0003350,clinical_mutation_CNA_SV,Recurrence,,,P-0003350-T01-IM5
+glioma_mskcc_2019,P-0008927-T01-IM5,P-0008927,clinical_mutation_CNA_SV,Recurrence,,,P-0008927-T01-IM5
+glioma_mskcc_2019,P-0008257-T01-IM5,P-0008257,clinical_mutation_CNA_SV,Primary,,,P-0008257-T01-IM5
+glioma_mskcc_2019,P-0012654-T01-IM5,P-0012654,clinical_mutation_CNA_SV,Recurrence,,,P-0012654-T01-IM5
+glioma_mskcc_2019,TRF057063,P-0004584,clinical_mutation_CNA_SV,Primary,,,TRF057063
+glioma_mskcc_2019,P-0004584-T01-IM5,P-0004584,clinical_mutation_CNA_SV,Recurrence,,,P-0004584-T01-IM5
+glioma_mskcc_2019,TRF049396,TRF049396,clinical_mutation_CNA_SV,Primary,,,TRF049396
+glioma_mskcc_2019,P-0000748-T01-IM3,P-0000748,clinical_mutation_CNA_SV,Primary,,,P-0000748-T01-IM3
+glioma_mskcc_2019,P-0004712-T01-IM5,P-0004712,clinical_mutation_CNA_SV,Primary,,,P-0004712-T01-IM5
+glioma_mskcc_2019,P-0003598-T02-IM5,P-0003598,clinical_mutation_CNA_SV,Recurrence,,,P-0003598-T02-IM5
+glioma_mskcc_2019,P-0003598-T03-IM5,P-0003598,clinical_mutation_CNA_SV,Recurrence,,,P-0003598-T03-IM5
+glioma_mskcc_2019,P-0003598-T01-IM5,P-0003598,clinical_mutation_CNA_SV,Primary,,,P-0003598-T01-IM5
+glioma_mskcc_2019,P-0004991-T01-IM5,P-0004991,clinical_mutation_CNA_SV,Primary,,,P-0004991-T01-IM5
+glioma_mskcc_2019,P-0007397-T01-IM5,P-0007397,clinical_mutation_CNA_SV,Primary,,,P-0007397-T01-IM5
+glioma_mskcc_2019,TRF050931,TRF050931,clinical_mutation_CNA_SV,Primary,,,TRF050931
+glioma_mskcc_2019,P-0009998-T01-IM5,P-0009998,clinical_mutation_CNA_SV,Primary,,,P-0009998-T01-IM5
+glioma_mskcc_2019,P-0010380-T01-IM5,P-0010380,clinical_mutation_CNA_SV,Primary,,,P-0010380-T01-IM5
+glioma_mskcc_2019,P-0010380-T02-IM5,P-0010380,clinical_mutation_CNA_SV,Recurrence,,,P-0010380-T02-IM5
+glioma_mskcc_2019,P-0009873-T01-IM5,P-0009873,clinical_mutation_CNA_SV,Primary,,,P-0009873-T01-IM5
+glioma_mskcc_2019,P-0005303-T01-IM5,P-0005303,clinical_mutation_CNA_SV,Primary,,,P-0005303-T01-IM5
+glioma_mskcc_2019,P-0005882-T01-IM5,P-0005882,clinical_mutation_CNA_SV,Primary,,,P-0005882-T01-IM5
+glioma_mskcc_2019,P-0002181-T02-IM5,P-0002181,clinical_mutation_CNA_SV,Recurrence,,,P-0002181-T02-IM5
+glioma_mskcc_2019,P-0002181-T01-IM3,P-0002181,clinical_mutation_CNA_SV,Primary,,,P-0002181-T01-IM3
+glioma_mskcc_2019,P-0005547-T02-IM5,P-0005547,clinical_mutation_CNA_SV,Primary,,,P-0005547-T02-IM5
+glioma_mskcc_2019,P-0010787-T01-IM5,P-0010787,clinical_mutation_CNA_SV,Primary,,,P-0010787-T01-IM5
+glioma_mskcc_2019,P-0009453-T01-IM5,P-0009453,clinical_mutation_CNA_SV,Primary,,,P-0009453-T01-IM5
+glioma_mskcc_2019,P-0006667-T01-IM5,P-0006667,clinical_mutation_CNA_SV,Primary,,,P-0006667-T01-IM5
+glioma_mskcc_2019,P-0007124-T01-IM5,P-0007124,clinical_mutation_CNA_SV,Primary,,,P-0007124-T01-IM5
+glioma_mskcc_2019,P-0011008-T01-IM5,P-0011008,clinical_mutation_CNA_SV,Primary,,,P-0011008-T01-IM5
+glioma_mskcc_2019,P-0010534-T01-IM5,P-0010534,clinical_mutation_CNA_SV,Primary,,,P-0010534-T01-IM5
+glioma_mskcc_2019,P-0012692-T01-IM5,P-0012692,clinical_mutation_CNA_SV,Primary,,,P-0012692-T01-IM5
+glioma_mskcc_2019,P-0004233-T01-IM5,P-0004233,clinical_mutation_CNA_SV,Primary,,,P-0004233-T01-IM5
+glioma_mskcc_2019,TRF020703,TRF020703,clinical_mutation_CNA_SV,Primary,,,TRF020703
+glioma_mskcc_2019,TRF050912,TRF050912,clinical_mutation_CNA_SV,Primary,,,TRF050912
+glioma_mskcc_2019,TRF059703,TRF059703,clinical_mutation_CNA_SV,Primary,,,TRF059703
+glioma_mskcc_2019,P-0002656-T01-IM3,P-0002656,clinical_mutation_CNA_SV,Primary,,,P-0002656-T01-IM3
+glioma_mskcc_2019,P-0004846-T01-IM5,P-0004846,clinical_mutation_CNA_SV,Primary,,,P-0004846-T01-IM5
+glioma_mskcc_2019,P-0005012-T01-IM5,P-0005012,clinical_mutation_CNA_SV,Primary,,,P-0005012-T01-IM5
+glioma_mskcc_2019,P-0006465-T01-IM5,P-0006465,clinical_mutation_CNA_SV,Primary,,,P-0006465-T01-IM5
+glioma_mskcc_2019,P-0011354-T01-IM5,P-0011354,clinical_mutation_CNA_SV,Primary,,,P-0011354-T01-IM5
+glioma_mskcc_2019,P-0009451-T01-IM5,P-0009451,clinical_mutation_CNA_SV,Primary,,,P-0009451-T01-IM5
+glioma_mskcc_2019,P-0009451-T02-IM6,P-0009451,clinical_mutation_CNA_SV,Recurrence,,,P-0009451-T02-IM6
+glioma_mskcc_2019,P-0005886-T01-IM5,P-0005886,clinical_mutation_CNA_SV,Primary,,,P-0005886-T01-IM5
+glioma_mskcc_2019,P-0008293-T01-IM5,P-0008293,clinical_mutation_CNA_SV,Primary,,,P-0008293-T01-IM5
+glioma_mskcc_2019,P-0007339-T01-IM5,P-0007339,clinical_mutation_CNA_SV,Primary,,,P-0007339-T01-IM5
+glioma_mskcc_2019,P-0007897-T01-IM5,P-0007897,clinical_mutation_CNA_SV,Primary,,,P-0007897-T01-IM5
+glioma_mskcc_2019,P-0012794-T01-IM5,P-0012794,clinical_mutation_CNA_SV,Primary,,,P-0012794-T01-IM5
+glioma_mskcc_2019,P-0009921-T01-IM5,P-0009921,clinical_mutation_CNA_SV,Primary,,,P-0009921-T01-IM5
+glioma_mskcc_2019,P-0009852-T01-IM5,P-0009852,clinical_mutation_CNA_SV,Primary,,,P-0009852-T01-IM5
+glioma_mskcc_2019,P-0011505-T01-IM5,P-0011505,clinical_mutation_CNA_SV,Primary,,,P-0011505-T01-IM5
+glioma_mskcc_2019,P-0013057-T01-IM5,P-0013057,clinical_mutation_CNA_SV,Primary,,,P-0013057-T01-IM5
+glioma_mskcc_2019,P-0011390-T01-IM5,P-0011390,clinical_mutation_CNA_SV,Primary,,,P-0011390-T01-IM5
+glioma_mskcc_2019,P-0011119-T01-IM5,P-0011119,clinical_mutation_CNA_SV,Primary,,,P-0011119-T01-IM5
+glioma_mskcc_2019,P-0011119-T02-IM5,P-0011119,clinical_mutation_CNA_SV,Recurrence,,,P-0011119-T02-IM5
+glioma_mskcc_2019,P-0011207-T01-IM5,P-0011207,clinical_mutation_CNA_SV,Primary,,,P-0011207-T01-IM5
+glioma_mskcc_2019,P-0011383-T01-IM5,P-0011383,clinical_mutation_CNA_SV,Primary,,,P-0011383-T01-IM5
+glioma_mskcc_2019,P-0012536-T01-IM5,P-0012536,clinical_mutation_CNA_SV,Primary,,,P-0012536-T01-IM5
+glioma_mskcc_2019,P-0012303-T01-IM5,P-0012303,clinical_mutation_CNA_SV,Primary,,,P-0012303-T01-IM5
+glioma_mskcc_2019,TRF016430,TRF016430,clinical_mutation_CNA_SV,Primary,,,TRF016430
+glioma_mskcc_2019,P-0001049-T01-IM3,P-0001049,clinical_mutation_CNA_SV,Primary,,,P-0001049-T01-IM3
+glioma_mskcc_2019,TRF037647,TRF037647,clinical_mutation_CNA_SV,Primary,,,TRF037647
+glioma_mskcc_2019,TRF030125,TRF030125,clinical_mutation_CNA_SV,Primary,,,TRF030125
+glioma_mskcc_2019,TRF036863,glioma_mskcc_2019_388,clinical_mutation_CNA_SV,Primary,,,TRF036863
+glioma_mskcc_2019,TRF071705,glioma_mskcc_2019_388,clinical_mutation_CNA_SV,Recurrence,,,TRF071705
+glioma_mskcc_2019,TRF065699,TRF065699,clinical_mutation_CNA_SV,Primary,,,TRF065699
+glioma_mskcc_2019,P-0009320-T01-IM5,P-0009320,clinical_mutation_CNA_SV,Primary,,,P-0009320-T01-IM5
+glioma_mskcc_2019,P-0004676-T01-IM5,P-0004676,clinical_mutation_CNA_SV,Primary,,,P-0004676-T01-IM5
+glioma_mskcc_2019,P-0008598-T01-IM5,P-0008598,clinical_mutation_CNA_SV,Primary,,,P-0008598-T01-IM5
+glioma_mskcc_2019,P-0009327-T01-IM5,P-0009327,clinical_mutation_CNA_SV,Primary,,,P-0009327-T01-IM5
+glioma_mskcc_2019,P-0012949-T01-IM5,P-0012949,clinical_mutation_CNA_SV,Primary,,,P-0012949-T01-IM5
+glioma_mskcc_2019,P-0000657-T01-IM3,P-0000657,clinical_mutation_CNA_SV,Recurrence,,,P-0000657-T01-IM3
+glioma_mskcc_2019,P-0000657-T02-IM5,P-0000657,clinical_mutation_CNA_SV,Recurrence,,,P-0000657-T02-IM5
+glioma_mskcc_2019,P-0000679-T01-IM3,P-0000679,clinical_mutation_CNA_SV,Recurrence,,,P-0000679-T01-IM3
+glioma_mskcc_2019,TRF042508,TRF042508,clinical_mutation_CNA_SV,Primary,,,TRF042508
+glioma_mskcc_2019,P-0004694-T01-IM5,P-0004694,clinical_mutation_CNA_SV,Recurrence,,,P-0004694-T01-IM5
+glioma_mskcc_2019,P-0004427-T01-IM5,P-0004427,clinical_mutation_CNA_SV,Recurrence,,,P-0004427-T01-IM5
+glioma_mskcc_2019,P-0008923-T01-IM5,P-0008923,clinical_mutation_CNA_SV,Recurrence,,,P-0008923-T01-IM5
+glioma_mskcc_2019,P-0008341-T01-IM5,P-0008341,clinical_mutation_CNA_SV,Primary,,,P-0008341-T01-IM5
+glioma_mskcc_2019,TRF030605,TRF030605,clinical_mutation_CNA_SV,Primary,,,TRF030605
+glioma_mskcc_2019,P-0001971-T01-IM3,P-0001971,clinical_mutation_CNA_SV,Primary,,,P-0001971-T01-IM3
+glioma_mskcc_2019,P-0006428-T02-IM5,P-0006428,clinical_mutation_CNA_SV,Recurrence,,,P-0006428-T02-IM5
+glioma_mskcc_2019,P-0006428-T01-IM5,P-0006428,clinical_mutation_CNA_SV,Primary,,,P-0006428-T01-IM5
+glioma_mskcc_2019,P-0010402-T01-IM5,P-0010402,clinical_mutation_CNA_SV,Primary,,,P-0010402-T01-IM5
+glioma_mskcc_2019,P-0002853-T01-IM3,P-0002853,clinical_mutation_CNA_SV,Primary,,,P-0002853-T01-IM3
+glioma_mskcc_2019,P-0007073-T01-IM5,P-0007073,clinical_mutation_CNA_SV,Primary,,,P-0007073-T01-IM5
+glioma_mskcc_2019,TRF067088,TRF067088,clinical_mutation_CNA_SV,Primary,,,TRF067088
+glioma_mskcc_2019,P-0009662-T01-IM5,P-0009662,clinical_mutation_CNA_SV,Recurrence,,,P-0009662-T01-IM5
+glioma_mskcc_2019,P-0000918-T01-IM3,P-0000918,clinical_mutation_CNA_SV,Recurrence,,,P-0000918-T01-IM3
+glioma_mskcc_2019,TRF047834,TRF047834,clinical_mutation_CNA_SV,Recurrence,,,TRF047834
+glioma_mskcc_2019,P-0013104-T01-IM5,P-0013104,clinical_mutation_CNA_SV,Recurrence,,,P-0013104-T01-IM5
+glioma_mskcc_2019,P-0002376-T01-IM3,P-0002376,clinical_mutation_CNA_SV,Primary,,,P-0002376-T01-IM3
+glioma_mskcc_2019,TRF017822,TRF017822,clinical_mutation_CNA_SV,Recurrence,,,TRF017822
+glioma_mskcc_2019,P-0001914-T01-IM3,P-0001914,clinical_mutation_CNA_SV,Recurrence,,,P-0001914-T01-IM3
+glioma_mskcc_2019,P-0007833-T01-IM5,P-0007833,clinical_mutation_CNA_SV,Recurrence,,,P-0007833-T01-IM5
+glioma_mskcc_2019,P-0003458-T02-IM5,P-0003458,clinical_mutation_CNA_SV,Recurrence,,,P-0003458-T02-IM5
+glioma_mskcc_2019,P-0003041-T01-IM5,P-0003041,clinical_mutation_CNA_SV,Recurrence,,,P-0003041-T01-IM5
+glioma_mskcc_2019,TRF079056,TRF079056,clinical_mutation_CNA_SV,Primary,,,TRF079056
+glioma_mskcc_2019,P-0001730-T01-IM3,P-0001730,clinical_mutation_CNA_SV,Primary,,,P-0001730-T01-IM3
+glioma_mskcc_2019,P-0004857-T01-IM5,P-0004857,clinical_mutation_CNA_SV,Primary,,,P-0004857-T01-IM5
+glioma_mskcc_2019,P-0009629-T01-IM5,P-0009629,clinical_mutation_CNA_SV,Primary,,,P-0009629-T01-IM5
+glioma_mskcc_2019,P-0001400-T01-IM3,P-0001400,clinical_mutation_CNA_SV,Primary,,,P-0001400-T01-IM3
+glioma_mskcc_2019,P-0012681-T01-IM5,P-0012681,clinical_mutation_CNA_SV,Primary,,,P-0012681-T01-IM5
+glioma_mskcc_2019,P-0006546-T01-IM5,P-0006546,clinical_mutation_CNA_SV,Primary,,,P-0006546-T01-IM5
+glioma_mskcc_2019,P-0006546-T02-IM5,P-0006546,clinical_mutation_CNA_SV,Recurrence,,,P-0006546-T02-IM5
+glioma_mskcc_2019,P-0000588-T01-IM3,P-0000588,clinical_mutation_CNA_SV,Primary,,,P-0000588-T01-IM3
+glioma_mskcc_2019,P-0000651-T01-IM3,P-0000651,clinical_mutation_CNA_SV,Primary,,,P-0000651-T01-IM3
+glioma_mskcc_2019,P-0001253-T01-IM3,P-0001253,clinical_mutation_CNA_SV,Primary,,,P-0001253-T01-IM3
+glioma_mskcc_2019,P-0004242-T01-IM5,P-0004242,clinical_mutation_CNA_SV,Primary,,,P-0004242-T01-IM5
+glioma_mskcc_2019,P-0009216-T01-IM5,P-0009216,clinical_mutation_CNA_SV,Primary,,,P-0009216-T01-IM5
+glioma_mskcc_2019,P-0009216-T02-IM5,P-0009216,clinical_mutation_CNA_SV,Recurrence,,,P-0009216-T02-IM5
+glioma_mskcc_2019,TRF034433,TRF034433,clinical_mutation_CNA_SV,Primary,,,TRF034433
+glioma_mskcc_2019,P-0000611-T01-IM3,P-0000611,clinical_mutation_CNA_SV,Primary,,,P-0000611-T01-IM3
+glioma_mskcc_2019,P-0004298-T01-IM5,P-0004298,clinical_mutation_CNA_SV,Recurrence,,,P-0004298-T01-IM5
+glioma_mskcc_2019,TRF042358,TRF042358,clinical_mutation_CNA_SV,Recurrence,,,TRF042358
+glioma_mskcc_2019,P-0012360-T01-IM5,P-0012360,clinical_mutation_CNA_SV,Primary,,,P-0012360-T01-IM5
+glioma_mskcc_2019,P-0011001-T01-IM5,P-0011001,clinical_mutation_CNA_SV,Primary,,,P-0011001-T01-IM5
+glioma_mskcc_2019,TRF028383,TRF028383,clinical_mutation_CNA_SV,Primary,,,TRF028383
+glioma_mskcc_2019,P-0004270-T02-IM5,P-0004270,clinical_mutation_CNA_SV,Recurrence,,,P-0004270-T02-IM5
+glioma_mskcc_2019,P-0004270-T01-IM5,P-0004270,clinical_mutation_CNA_SV,Primary,,,P-0004270-T01-IM5
+glioma_mskcc_2019,TRF107052,TRF107052,clinical_mutation_CNA_SV,Recurrence,,,TRF107052
+glioma_mskcc_2019,TRF036748,TRF036748,clinical_mutation_CNA_SV,Primary,,,TRF036748
+glioma_mskcc_2019,TRF043485,TRF043485,clinical_mutation_CNA_SV,Primary,,,TRF043485
+glioma_mskcc_2019,P-0003268-T01-IM5,P-0003268,clinical_mutation_CNA_SV,Primary,,,P-0003268-T01-IM5
+glioma_mskcc_2019,P-0001881-T01-IM3,P-0001881,clinical_mutation_CNA_SV,Primary,,,P-0001881-T01-IM3
+glioma_mskcc_2019,P-0002386-T03-IM5,P-0002386,clinical_mutation_CNA_SV,Recurrence,,,P-0002386-T03-IM5
+glioma_mskcc_2019,P-0002386-T01-IM3,P-0002386,clinical_mutation_CNA_SV,Primary,,,P-0002386-T01-IM3
+glioma_mskcc_2019,P-0002386-T02-IM5,P-0002386,clinical_mutation_CNA_SV,Recurrence,,,P-0002386-T02-IM5
+glioma_mskcc_2019,P-0002294-T01-IM3,P-0002294,clinical_mutation_CNA_SV,Primary,,,P-0002294-T01-IM3
+glioma_mskcc_2019,P-0002294-T02-IM5,P-0002294,clinical_mutation_CNA_SV,Recurrence,,,P-0002294-T02-IM5
+glioma_mskcc_2019,P-0013676-T01-IM5,P-0013676,clinical_mutation_CNA_SV,Primary,,,P-0013676-T01-IM5
+glioma_mskcc_2019,P-0004723-T01-IM5,P-0004723,clinical_mutation_CNA_SV,Primary,,,P-0004723-T01-IM5
+glioma_mskcc_2019,TRF014752,TRF014752,clinical_mutation_CNA_SV,Primary,,,TRF014752
+glioma_mskcc_2019,P-0002648-T01-IM3,P-0002648,clinical_mutation_CNA_SV,Primary,,,P-0002648-T01-IM3
+glioma_mskcc_2019,P-0002648-T02-IM5,P-0002648,clinical_mutation_CNA_SV,Recurrence,,,P-0002648-T02-IM5
+glioma_mskcc_2019,P-0002335-T01-IM3,P-0002335,clinical_mutation_CNA_SV,Primary,,,P-0002335-T01-IM3
+glioma_mskcc_2019,P-0003447-T01-IM5,P-0003447,clinical_mutation_CNA_SV,Primary,,,P-0003447-T01-IM5
+glioma_mskcc_2019,P-0010369-T01-IM5,P-0010369,clinical_mutation_CNA_SV,Primary,,,P-0010369-T01-IM5
+glioma_mskcc_2019,TRF018658,P-0010443,clinical_mutation_CNA_SV,Primary,,,TRF018658
+glioma_mskcc_2019,P-0010443-T01-IM5,P-0010443,clinical_mutation_CNA_SV,Recurrence,,,P-0010443-T01-IM5
+glioma_mskcc_2019,P-0003467-T01-IM5,P-0003467,clinical_mutation_CNA_SV,Primary,,,P-0003467-T01-IM5
+glioma_mskcc_2019,P-0004288-T01-IM5,P-0004288,clinical_mutation_CNA_SV,Primary,,,P-0004288-T01-IM5
+glioma_mskcc_2019,P-0004288-T02-IM6,P-0004288,clinical_mutation_CNA_SV,Recurrence,,,P-0004288-T02-IM6
+glioma_mskcc_2019,P-0008384-T01-IM5,P-0008384,clinical_mutation_CNA_SV,Primary,,,P-0008384-T01-IM5
+glioma_mskcc_2019,P-0012522-T01-IM5,P-0012522,clinical_mutation_CNA_SV,Primary,,,P-0012522-T01-IM5
+glioma_mskcc_2019,TRF050441,TRF050441,clinical_mutation_CNA_SV,Primary,,,TRF050441
+glioma_mskcc_2019,P-0002691-T01-IM3,P-0002691,clinical_mutation_CNA_SV,Primary,,,P-0002691-T01-IM3
+glioma_mskcc_2019,P-0010792-T01-IM5,P-0010792,clinical_mutation_CNA_SV,Primary,,,P-0010792-T01-IM5
+glioma_mskcc_2019,TRF041560,TRF041560,clinical_mutation_CNA_SV,Primary,,,TRF041560
+glioma_mskcc_2019,P-0003392-T01-IM5,P-0003392,clinical_mutation_CNA_SV,Primary,,,P-0003392-T01-IM5
+glioma_mskcc_2019,TRF047609,TRF047609,clinical_mutation_CNA_SV,Primary,,,TRF047609
+glioma_mskcc_2019,P-0009244-T01-IM5,P-0009244,clinical_mutation_CNA_SV,Primary,,,P-0009244-T01-IM5
+glioma_mskcc_2019,P-0005243-T01-IM5,P-0005243,clinical_mutation_CNA_SV,Primary,,,P-0005243-T01-IM5
+glioma_mskcc_2019,P-0003449-T01-IM5,P-0003449,clinical_mutation_CNA_SV,Primary,,,P-0003449-T01-IM5
+glioma_mskcc_2019,P-0001450-T01-IM3,P-0001450,clinical_mutation_CNA_SV,Primary,,,P-0001450-T01-IM3
+glioma_mskcc_2019,P-0011199-T01-IM5,P-0011199,clinical_mutation_CNA_SV,Primary,,,P-0011199-T01-IM5
+glioma_mskcc_2019,TRF018670,TRF018670,clinical_mutation_CNA_SV,Primary,,,TRF018670
+glioma_mskcc_2019,TRF046085,TRF046085,clinical_mutation_CNA_SV,Primary,,,TRF046085
+glioma_mskcc_2019,P-0003820-T01-IM5,P-0003820,clinical_mutation_CNA_SV,Primary,,,P-0003820-T01-IM5
+glioma_mskcc_2019,P-0009507-T01-IM5,P-0009507,clinical_mutation_CNA_SV,Primary,,,P-0009507-T01-IM5
+glioma_mskcc_2019,P-0002051-T01-IM3,P-0002051,clinical_mutation_CNA_SV,Primary,,,P-0002051-T01-IM3
+glioma_mskcc_2019,TRF022348,TRF022348,clinical_mutation_CNA_SV,Primary,,,TRF022348
+glioma_mskcc_2019,P-0001920-T01-IM3,P-0001920,clinical_mutation_CNA_SV,Primary,,,P-0001920-T01-IM3
+glioma_mskcc_2019,P-0004396-T01-IM5,P-0004396,clinical_mutation_CNA_SV,Primary,,,P-0004396-T01-IM5
+glioma_mskcc_2019,TRF035707,TRF035707,clinical_mutation_CNA_SV,Primary,,,TRF035707
+glioma_mskcc_2019,TRF038581,TRF038581,clinical_mutation_CNA_SV,Primary,,,TRF038581
+glioma_mskcc_2019,P-0002022-T01-IM3,P-0002022,clinical_mutation_CNA_SV,Primary,,,P-0002022-T01-IM3
+glioma_mskcc_2019,P-0001320-T01-IM3,P-0001320,clinical_mutation_CNA_SV,Primary,,,P-0001320-T01-IM3
+glioma_mskcc_2019,TRF061214,TRF061214,clinical_mutation_CNA_SV,Primary,,,TRF061214
+glioma_mskcc_2019,TRF066283,TRF066283,clinical_mutation_CNA_SV,Primary,,,TRF066283
+glioma_mskcc_2019,P-0007814-T01-IM5,P-0007814,clinical_mutation_CNA_SV,Primary,,,P-0007814-T01-IM5
+glioma_mskcc_2019,P-0013092-T01-IM5,P-0013092,clinical_mutation_CNA_SV,Primary,,,P-0013092-T01-IM5
+glioma_mskcc_2019,P-0010530-T01-IM5,P-0010530,clinical_mutation_CNA_SV,Primary,,,P-0010530-T01-IM5
+glioma_mskcc_2019,TRF030607,TRF030607,clinical_mutation_CNA_SV,Primary,,,TRF030607
+glioma_mskcc_2019,P-0008242-T01-IM5,P-0008242,clinical_mutation_CNA_SV,Primary,,,P-0008242-T01-IM5
+glioma_mskcc_2019,P-0001823-T01-IM3,P-0001823,clinical_mutation_CNA_SV,Primary,,,P-0001823-T01-IM3
+glioma_mskcc_2019,TRF033243,TRF033243,clinical_mutation_CNA_SV,Primary,,,TRF033243
+glioma_mskcc_2019,TRF068126,TRF068126,clinical_mutation_CNA_SV,Primary,,,TRF068126
+glioma_mskcc_2019,TRF060952,TRF060952,clinical_mutation_CNA_SV,Recurrence,,,TRF060952
+glioma_mskcc_2019,P-0002013-T01-IM3,P-0002013,clinical_mutation_CNA_SV,Recurrence,,,P-0002013-T01-IM3
+glioma_mskcc_2019,TRF9155,P-0013029,clinical_mutation_CNA_SV,Primary,,,TRF9155
+glioma_mskcc_2019,P-0013029-T01-IM5,P-0013029,clinical_mutation_CNA_SV,Recurrence,,,P-0013029-T01-IM5
+glioma_mskcc_2019,P-0001975-T01-IM3,P-0001975,clinical_mutation_CNA_SV,Primary,,,P-0001975-T01-IM3
+glioma_mskcc_2019,TRF072363,TRF072363,clinical_mutation_CNA_SV,Recurrence,,,TRF072363
+glioma_mskcc_2019,P-0002128-T01-IM3,P-0002128,clinical_mutation_CNA_SV,Recurrence,,,P-0002128-T01-IM3
+glioma_mskcc_2019,P-0009600-T01-IM5,P-0009600,clinical_mutation_CNA_SV,Recurrence,,,P-0009600-T01-IM5
+glioma_mskcc_2019,TRF030628,TRF030628,clinical_mutation_CNA_SV,Primary,,,TRF030628
+glioma_mskcc_2019,P-0004625-T01-IM5,P-0004625,clinical_mutation_CNA_SV,Primary,,,P-0004625-T01-IM5
+glioma_mskcc_2019,P-0002981-T02-IM5,P-0002981,clinical_mutation_CNA_SV,Recurrence,,,P-0002981-T02-IM5
+glioma_mskcc_2019,P-0003853-T01-IM5,P-0003853,clinical_mutation_CNA_SV,Primary,,,P-0003853-T01-IM5
+glioma_mskcc_2019,P-0006782-T01-IM5,P-0006782,clinical_mutation_CNA_SV,Primary,,,P-0006782-T01-IM5
+glioma_mskcc_2019,P-0006782-T02-IM5,P-0006782,clinical_mutation_CNA_SV,Recurrence,,,P-0006782-T02-IM5
+glioma_mskcc_2019,P-0009398-T01-IM5,P-0009398,clinical_mutation_CNA_SV,Recurrence,,,P-0009398-T01-IM5
+glioma_mskcc_2019,TRF079053,TRF079053,clinical_mutation_CNA_SV,Primary,,,TRF079053
+glioma_mskcc_2019,P-0002043-T01-IM3,P-0002043,clinical_mutation_CNA_SV,Primary,,,P-0002043-T01-IM3
+glioma_mskcc_2019,P-0003428-T01-IM5,P-0003428,clinical_mutation_CNA_SV,Primary,,,P-0003428-T01-IM5
+glioma_mskcc_2019,TRF040046,TRF040046,clinical_mutation_CNA_SV,Primary,,,TRF040046
+glioma_mskcc_2019,TRF033231,TRF033231,clinical_mutation_CNA_SV,Primary,,,TRF033231
+glioma_mskcc_2019,TRF050430,TRF050430,clinical_mutation_CNA_SV,Primary,,,TRF050430
+glioma_mskcc_2019,P-0004599-T01-IM5,P-0004599,clinical_mutation_CNA_SV,Primary,,,P-0004599-T01-IM5
+glioma_mskcc_2019,TRF040878,TRF040878,clinical_mutation_CNA_SV,Primary,,,TRF040878
+glioma_mskcc_2019,TRF024471,TRF024471,clinical_mutation_CNA_SV,Primary,,,TRF024471
+glioma_mskcc_2019,P-0005539-T01-IM5,P-0005539,clinical_mutation_CNA_SV,Primary,,,P-0005539-T01-IM5
+glioma_mskcc_2019,P-0002963-T01-IM3,P-0002963,clinical_mutation_CNA_SV,Primary,,,P-0002963-T01-IM3
+glioma_mskcc_2019,P-0006396-T01-IM5,P-0006396,clinical_mutation_CNA_SV,Primary,,,P-0006396-T01-IM5
+glioma_mskcc_2019,P-0004073-T01-IM5,P-0004073,clinical_mutation_CNA_SV,Primary,,,P-0004073-T01-IM5
+glioma_mskcc_2019,TRF041805,TRF041805,clinical_mutation_CNA_SV,Primary,,,TRF041805
+glioma_mskcc_2019,P-0004319-T01-IM5,P-0004319,clinical_mutation_CNA_SV,Primary,,,P-0004319-T01-IM5
+glioma_mskcc_2019,P-0008035-T01-IM5,P-0008035,clinical_mutation_CNA_SV,Primary,,,P-0008035-T01-IM5
+glioma_mskcc_2019,TRF043499,TRF043499,clinical_mutation_CNA_SV,Primary,,,TRF043499
+glioma_mskcc_2019,P-0009193-T01-IM5,P-0009193,clinical_mutation_CNA_SV,Primary,,,P-0009193-T01-IM5
+glioma_mskcc_2019,P-0002729-T01-IM3,P-0002729,clinical_mutation_CNA_SV,Primary,,,P-0002729-T01-IM3
+glioma_mskcc_2019,P-0001929-T01-IM3,P-0001929,clinical_mutation_CNA_SV,Primary,,,P-0001929-T01-IM3
+glioma_mskcc_2019,P-0006054-T01-IM5,P-0006054,clinical_mutation_CNA_SV,Primary,,,P-0006054-T01-IM5
+glioma_mskcc_2019,P-0013281-T01-IM5,P-0013281,clinical_mutation_CNA_SV,Primary,,,P-0013281-T01-IM5
+glioma_mskcc_2019,P-0003579-T01-IM5,P-0003579,clinical_mutation_CNA_SV,Primary,,,P-0003579-T01-IM5
+glioma_mskcc_2019,P-0006019-T01-IM5,P-0006019,clinical_mutation_CNA_SV,Primary,,,P-0006019-T01-IM5
+glioma_mskcc_2019,P-0009046-T01-IM5,P-0009046,clinical_mutation_CNA_SV,Primary,,,P-0009046-T01-IM5
+glioma_mskcc_2019,P-0009309-T01-IM5,P-0009309,clinical_mutation_CNA_SV,Primary,,,P-0009309-T01-IM5
+glioma_mskcc_2019,P-0010259-T01-IM5,P-0010259,clinical_mutation_CNA_SV,Primary,,,P-0010259-T01-IM5
+glioma_mskcc_2019,P-0011279-T01-IM5,P-0011279,clinical_mutation_CNA_SV,Primary,,,P-0011279-T01-IM5
+glioma_mskcc_2019,P-0003643-T01-IM5,P-0003643,clinical_mutation_CNA_SV,Primary,,,P-0003643-T01-IM5
+glioma_mskcc_2019,P-0006037-T01-IM5,P-0006037,clinical_mutation_CNA_SV,Recurrence,,,P-0006037-T01-IM5
+glioma_mskcc_2019,TRF042507,TRF042507,clinical_mutation_CNA_SV,Recurrence,,,TRF042507
+glioma_mskcc_2019,P-0006404-T01-IM5,P-0006404,clinical_mutation_CNA_SV,Primary,,,P-0006404-T01-IM5
+glioma_mskcc_2019,P-0005249-T01-IM5,P-0005249,clinical_mutation_CNA_SV,Recurrence,,,P-0005249-T01-IM5
+glioma_mskcc_2019,P-0007914-T01-IM5,P-0007914,clinical_mutation_CNA_SV,Primary,,,P-0007914-T01-IM5
+glioma_mskcc_2019,TRF043510,TRF043510,clinical_mutation_CNA_SV,Primary,,,TRF043510
+glioma_mskcc_2019,P-0003669-T01-IM5,P-0003669,clinical_mutation_CNA_SV,Recurrence,,,P-0003669-T01-IM5
+glioma_mskcc_2019,TRF036897,TRF036897,clinical_mutation_CNA_SV,Recurrence,,,TRF036897
+glioma_mskcc_2019,TRF040880,TRF040880,clinical_mutation_CNA_SV,Recurrence,,,TRF040880
+glioma_mskcc_2019,P-0003333-T01-IM5,P-0003333,clinical_mutation_CNA_SV,Recurrence,,,P-0003333-T01-IM5
+glioma_mskcc_2019,TRF023776,TRF023776,clinical_mutation_CNA_SV,Recurrence,,,TRF023776
+glioma_mskcc_2019,P-0005635-T01-IM5,P-0005635,clinical_mutation_CNA_SV,Recurrence,,,P-0005635-T01-IM5
+glioma_mskcc_2019,P-0001279-T01-IM3,P-0001279,clinical_mutation_CNA_SV,Recurrence,,,P-0001279-T01-IM3
+glioma_mskcc_2019,P-0008262-T01-IM5,P-0008262,clinical_mutation_CNA_SV,Primary,,,P-0008262-T01-IM5
+glioma_mskcc_2019,P-0003292-T01-IM5,P-0003292,clinical_mutation_CNA_SV,Recurrence,,,P-0003292-T01-IM5
+glioma_mskcc_2019,P-0005138-T01-IM5,P-0005138,clinical_mutation_CNA_SV,Recurrence,,,P-0005138-T01-IM5
+glioma_mskcc_2019,P-0011257-T01-IM5,P-0011257,clinical_mutation_CNA_SV,Recurrence,,,P-0011257-T01-IM5
+glioma_mskcc_2019,P-0001076-T01-IM3,P-0001076,clinical_mutation_CNA_SV,Primary,,,P-0001076-T01-IM3
+glioma_mskcc_2019,P-0001921-T01-IM3,P-0001921,clinical_mutation_CNA_SV,Recurrence,,,P-0001921-T01-IM3
+glioma_mskcc_2019,P-0004515-T01-IM5,P-0004515,clinical_mutation_CNA_SV,Primary,,,P-0004515-T01-IM5
+glioma_mskcc_2019,P-0004259-T01-IM5,P-0004259,clinical_mutation_CNA_SV,Recurrence,,,P-0004259-T01-IM5
+glioma_mskcc_2019,TRF040887,TRF040887,clinical_mutation_CNA_SV,Recurrence,,,TRF040887
+glioma_mskcc_2019,TRF027848,TRF027848,clinical_mutation_CNA_SV,Recurrence,,,TRF027848
+glioma_mskcc_2019,P-0007835-T01-IM5,P-0007835,clinical_mutation_CNA_SV,Primary,,,P-0007835-T01-IM5
+glioma_mskcc_2019,P-0004256-T01-IM5,P-0004256,clinical_mutation_CNA_SV,Recurrence,,,P-0004256-T01-IM5
+glioma_mskcc_2019,P-0010354-T01-IM5,P-0010354,clinical_mutation_CNA_SV,Recurrence,,,P-0010354-T01-IM5
+glioma_mskcc_2019,P-0008382-T01-IM5,P-0008382,clinical_mutation_CNA_SV,Recurrence,,,P-0008382-T01-IM5
+glioma_mskcc_2019,P-0003822-T03-IM6,P-0003822,clinical_mutation_CNA_SV,Recurrence,,,P-0003822-T03-IM6
+glioma_mskcc_2019,P-0003822-T02-IM5,P-0003822,clinical_mutation_CNA_SV,Recurrence,,,P-0003822-T02-IM5
+glioma_mskcc_2019,P-0012671-T01-IM5,P-0012671,clinical_mutation_CNA_SV,Recurrence,,,P-0012671-T01-IM5
+glioma_mskcc_2019,P-0009499-T01-IM5,P-0009499,clinical_mutation_CNA_SV,Recurrence,,,P-0009499-T01-IM5
+glioma_mskcc_2019,TRF036044,P-0009499,clinical_mutation_CNA_SV,Recurrence,,,TRF036044
+glioma_mskcc_2019,TRF067080,TRF067080,clinical_mutation_CNA_SV,Recurrence,,,TRF067080
+glioma_mskcc_2019,P-0010516-T01-IM5,P-0010516,clinical_mutation_CNA_SV,Recurrence,,,P-0010516-T01-IM5
+glioma_mskcc_2019,P-0000749-T01-IM3,P-0000749,clinical_mutation_CNA_SV,Recurrence,,,P-0000749-T01-IM3
+glioma_mskcc_2019,P-0000749-T02-IM6,P-0000749,clinical_mutation_CNA_SV,Recurrence,,,P-0000749-T02-IM6
+glioma_mskcc_2019,P-0000761-T01-IM3,P-0000761,clinical_mutation_CNA_SV,Recurrence,,,P-0000761-T01-IM3
+glioma_mskcc_2019,P-0007551-T01-IM5,P-0007551,clinical_mutation_CNA_SV,Primary,,,P-0007551-T01-IM5
+glioma_mskcc_2019,P-0002695-T01-IM3,P-0002695,clinical_mutation_CNA_SV,Recurrence,,,P-0002695-T01-IM3
+glioma_mskcc_2019,TRF027872,TRF027872,clinical_mutation_CNA_SV,Recurrence,,,TRF027872
+glioma_mskcc_2019,P-0000223-T01-IM3,P-0000223,clinical_mutation_CNA_SV,Recurrence,,,P-0000223-T01-IM3
+glioma_mskcc_2019,TRF083668,TRF083668,clinical_mutation_CNA_SV,Primary,,,TRF083668
+glioma_mskcc_2019,TRF043342,TRF043342,clinical_mutation_CNA_SV,Primary,,,TRF043342
+glioma_mskcc_2019,P-0002224-T01-IM3,P-0002224,clinical_mutation_CNA_SV,Primary,,,P-0002224-T01-IM3
+glioma_mskcc_2019,TRF065134,TRF065134,clinical_mutation_CNA_SV,Primary,,,TRF065134
+glioma_mskcc_2019,P-0009447-T01-IM5,P-0009447,clinical_mutation_CNA_SV,Primary,,,P-0009447-T01-IM5
+glioma_mskcc_2019,P-0002216-T01-IM3,P-0002216,clinical_mutation_CNA_SV,Primary,,,P-0002216-T01-IM3
+glioma_mskcc_2019,P-0005302-T01-IM5,P-0005302,clinical_mutation_CNA_SV,Primary,,,P-0005302-T01-IM5
+glioma_mskcc_2019,P-0007844-T01-IM5,P-0007844,clinical_mutation_CNA_SV,Primary,,,P-0007844-T01-IM5
+glioma_mskcc_2019,TRF042510,TRF042510,clinical_mutation_CNA_SV,Primary,,,TRF042510
+glioma_mskcc_2019,P-0004027-T01-IM5,P-0004027,clinical_mutation_CNA_SV,Primary,,,P-0004027-T01-IM5
+glioma_mskcc_2019,P-0005616-T02-IM5,P-0005616,clinical_mutation_CNA_SV,Primary,,,P-0005616-T02-IM5
+glioma_mskcc_2019,P-0008060-T01-IM5,P-0008060,clinical_mutation_CNA_SV,Primary,,,P-0008060-T01-IM5
+glioma_mskcc_2019,P-0007034-T01-IM5,P-0007034,clinical_mutation_CNA_SV,Primary,,,P-0007034-T01-IM5
+glioma_mskcc_2019,P-0006481-T01-IM5,P-0006481,clinical_mutation_CNA_SV,Primary,,,P-0006481-T01-IM5
+glioma_mskcc_2019,TRF029667,TRF029667,clinical_mutation_CNA_SV,Primary,,,TRF029667
+glioma_mskcc_2019,P-0001847-T01-IM3,P-0001847,clinical_mutation_CNA_SV,Primary,,,P-0001847-T01-IM3
+glioma_mskcc_2019,TRF035201,TRF035201,clinical_mutation_CNA_SV,Primary,,,TRF035201
+glioma_mskcc_2019,TRF054314,TRF054314,clinical_mutation_CNA_SV,Primary,,,TRF054314
+glioma_mskcc_2019,P-0009201-T01-IM5,P-0009201,clinical_mutation_CNA_SV,Primary,,,P-0009201-T01-IM5
+glioma_mskcc_2019,P-0001970-T01-IM3,P-0001970,clinical_mutation_CNA_SV,Primary,,,P-0001970-T01-IM3
+glioma_mskcc_2019,P-0004674-T01-IM5,P-0004674,clinical_mutation_CNA_SV,Primary,,,P-0004674-T01-IM5
+glioma_mskcc_2019,P-0003968-T01-IM5,P-0003968,clinical_mutation_CNA_SV,Primary,,,P-0003968-T01-IM5
+glioma_mskcc_2019,P-0004370-T01-IM5,P-0004370,clinical_mutation_CNA_SV,Primary,,,P-0004370-T01-IM5
+glioma_mskcc_2019,P-0012259-T01-IM5,P-0012259,clinical_mutation_CNA_SV,Primary,,,P-0012259-T01-IM5
+glioma_mskcc_2019,P-0012460-T01-IM5,P-0012460,clinical_mutation_CNA_SV,Primary,,,P-0012460-T01-IM5
+glioma_mskcc_2019,P-0012697-T01-IM5,P-0012697,clinical_mutation_CNA_SV,Primary,,,P-0012697-T01-IM5
+glioma_mskcc_2019,P-0011009-T01-IM5,P-0011009,clinical_mutation_CNA_SV,Primary,,,P-0011009-T01-IM5
+glioma_mskcc_2019,P-0012640-T01-IM5,P-0012640,clinical_mutation_CNA_SV,Primary,,,P-0012640-T01-IM5
+glioma_mskcc_2019,TRF039306,TRF039306,clinical_mutation_CNA_SV,Primary,,,TRF039306
+glioma_mskcc_2019,P-0009119-T01-IM5,P-0009119,clinical_mutation_CNA_SV,Primary,,,P-0009119-T01-IM5
+glioma_mskcc_2019,TRF043651,TRF043651,clinical_mutation_CNA_SV,Recurrence,,,TRF043651
+glioma_mskcc_2019,P-0004683-T01-IM5,P-0004683,clinical_mutation_CNA_SV,Primary,,,P-0004683-T01-IM5
+glioma_mskcc_2019,P-0006554-T01-IM5,P-0006554,clinical_mutation_CNA_SV,Primary,,,P-0006554-T01-IM5
+glioma_mskcc_2019,P-0010744-T01-IM5,P-0010744,clinical_mutation_CNA_SV,Recurrence,,,P-0010744-T01-IM5
+glioma_mskcc_2019,P-0003120-T01-IM5,P-0003120,clinical_mutation_CNA_SV,Recurrence,,,P-0003120-T01-IM5
+glioma_mskcc_2019,P-0008244-T01-IM5,P-0008244,clinical_mutation_CNA_SV,Recurrence,,,P-0008244-T01-IM5
+glioma_mskcc_2019,P-0008244-T02-IM5,P-0008244,clinical_mutation_CNA_SV,Recurrence,,,P-0008244-T02-IM5
+glioma_mskcc_2019,P-0002572-T01-IM3,P-0002572,clinical_mutation_CNA_SV,Recurrence,,,P-0002572-T01-IM3
+glioma_mskcc_2019,P-0008337-T01-IM5,P-0008337,clinical_mutation_CNA_SV,Recurrence,,,P-0008337-T01-IM5
+glioma_mskcc_2019,P-0009537-T01-IM5,P-0009537,clinical_mutation_CNA_SV,Recurrence,,,P-0009537-T01-IM5
+glioma_mskcc_2019,P-0004812-T01-IM5,P-0004812,clinical_mutation_CNA_SV,Recurrence,,,P-0004812-T01-IM5
+glioma_mskcc_2019,P-0004812-T02-IM6,P-0004812,clinical_mutation_CNA_SV,Recurrence,,,P-0004812-T02-IM6
+glioma_mskcc_2019,P-0009790-T01-IM5,P-0009790,clinical_mutation_CNA_SV,Primary,,,P-0009790-T01-IM5
+glioma_mskcc_2019,P-0001882-T01-IM3,P-0001882,clinical_mutation_CNA_SV,Recurrence,,,P-0001882-T01-IM3
+glioma_mskcc_2019,P-0001882-T02-IM5,P-0001882,clinical_mutation_CNA_SV,Recurrence,,,P-0001882-T02-IM5
+glioma_mskcc_2019,P-0009511-T02-IM5,P-0009511,clinical_mutation_CNA_SV,Primary,,,P-0009511-T02-IM5
+glioma_mskcc_2019,P-0013243-T01-IM5,P-0013243,clinical_mutation_CNA_SV,Primary,,,P-0013243-T01-IM5
+glioma_mskcc_2019,P-0013243-T03-IM6,P-0013243,clinical_mutation_CNA_SV,Recurrence,,,P-0013243-T03-IM6
+glioma_mskcc_2019,P-0002298-T01-IM3,P-0002298,clinical_mutation_CNA_SV,Primary,,,P-0002298-T01-IM3
+glioma_mskcc_2019,P-0004630-T01-IM5,P-0004630,clinical_mutation_CNA_SV,Primary,,,P-0004630-T01-IM5
+glioma_mskcc_2019,P-0003833-T01-IM5,P-0003833,clinical_mutation_CNA_SV,Primary,,,P-0003833-T01-IM5
+glioma_mskcc_2019,TRF051132,TRF051132,clinical_mutation_CNA_SV,Primary,,,TRF051132
+glioma_mskcc_2019,TRF078227,TRF078227,clinical_mutation_CNA_SV,Primary,,,TRF078227
+glioma_mskcc_2019,P-0012997-T01-IM5,P-0012997,clinical_mutation_CNA_SV,Primary,,,P-0012997-T01-IM5
+glioma_mskcc_2019,P-0008402-T01-IM5,P-0008402,clinical_mutation_CNA_SV,Primary,,,P-0008402-T01-IM5
+glioma_mskcc_2019,P-0002015-T01-IM3,P-0002015,clinical_mutation_CNA_SV,Primary,,,P-0002015-T01-IM3
+glioma_mskcc_2019,P-0002015-T02-IM5,P-0002015,clinical_mutation_CNA_SV,Recurrence,,,P-0002015-T02-IM5
+glioma_mskcc_2019,P-0009304-T01-IM5,P-0009304,clinical_mutation_CNA_SV,Primary,,,P-0009304-T01-IM5
+glioma_mskcc_2019,P-0005609-T01-IM5,P-0005609,clinical_mutation_CNA_SV,Primary,,,P-0005609-T01-IM5
+glioma_mskcc_2019,TRF071913,TRF071913,clinical_mutation_CNA_SV,Primary,,,TRF071913
+glioma_mskcc_2019,TRF043353,TRF043353,clinical_mutation_CNA_SV,Primary,,,TRF043353
+glioma_mskcc_2019,P-0004304-T01-IM5,P-0004304,clinical_mutation_CNA_SV,Primary,,,P-0004304-T01-IM5
+glioma_mskcc_2019,P-0002815-T01-IM3,P-0002815,clinical_mutation_CNA_SV,Primary,,,P-0002815-T01-IM3
+glioma_mskcc_2019,P-0013276-T01-IM5,P-0013276,clinical_mutation_CNA_SV,Primary,,,P-0013276-T01-IM5
+glioma_mskcc_2019,TRF031075,TRF031075,clinical_mutation_CNA_SV,Primary,,,TRF031075
+glioma_mskcc_2019,P-0006947-T01-IM5,P-0006947,clinical_mutation_CNA_SV,Primary,,,P-0006947-T01-IM5
+glioma_mskcc_2019,TRF051892,TRF051892,clinical_mutation_CNA_SV,Primary,,,TRF051892
+glioma_mskcc_2019,P-0007013-T01-IM5,P-0007013,clinical_mutation_CNA_SV,Primary,,,P-0007013-T01-IM5
+glioma_mskcc_2019,P-0010864-T01-IM5,P-0010864,clinical_mutation_CNA_SV,Primary,,,P-0010864-T01-IM5
+glioma_mskcc_2019,P-0005951-T01-IM5,P-0005951,clinical_mutation_CNA_SV,Primary,,,P-0005951-T01-IM5
+glioma_mskcc_2019,P-0003614-T01-IM5,P-0003614,clinical_mutation_CNA_SV,Primary,,,P-0003614-T01-IM5
+glioma_mskcc_2019,P-0005281-T01-IM5,P-0005281,clinical_mutation_CNA_SV,Primary,,,P-0005281-T01-IM5
+glioma_mskcc_2019,TRF068124,TRF068124,clinical_mutation_CNA_SV,Primary,,,TRF068124
+glioma_mskcc_2019,P-0004493-T01-IM5,P-0004493,clinical_mutation_CNA_SV,Primary,,,P-0004493-T01-IM5
+glioma_mskcc_2019,P-0008725-T01-IM5,P-0008725,clinical_mutation_CNA_SV,Primary,,,P-0008725-T01-IM5
+glioma_mskcc_2019,P-0005789-T01-IM5,P-0005789,clinical_mutation_CNA_SV,Primary,,,P-0005789-T01-IM5
+glioma_mskcc_2019,P-0010003-T01-IM5,P-0010003,clinical_mutation_CNA_SV,Primary,,,P-0010003-T01-IM5
+glioma_mskcc_2019,P-0008531-T02-IM5,P-0008531,clinical_mutation_CNA_SV,Primary,,,P-0008531-T02-IM5
+glioma_mskcc_2019,P-0008416-T01-IM5,P-0008416,clinical_mutation_CNA_SV,Primary,,,P-0008416-T01-IM5
+glioma_mskcc_2019,P-0009475-T01-IM5,P-0009475,clinical_mutation_CNA_SV,Primary,,,P-0009475-T01-IM5
+glioma_mskcc_2019,P-0011320-T01-IM5,P-0011320,clinical_mutation_CNA_SV,Primary,,,P-0011320-T01-IM5
+glioma_mskcc_2019,P-0008270-T01-IM5,P-0008270,clinical_mutation_CNA_SV,Primary,,,P-0008270-T01-IM5
+glioma_mskcc_2019,P-0009219-T01-IM5,P-0009219,clinical_mutation_CNA_SV,Primary,,,P-0009219-T01-IM5
+glioma_mskcc_2019,P-0009264-T01-IM5,P-0009264,clinical_mutation_CNA_SV,Primary,,,P-0009264-T01-IM5
+glioma_mskcc_2019,P-0010859-T01-IM5,P-0010859,clinical_mutation_CNA_SV,Primary,,,P-0010859-T01-IM5
+glioma_mskcc_2019,P-0012434-T01-IM5,P-0012434,clinical_mutation_CNA_SV,Primary,,,P-0012434-T01-IM5
+glioma_mskcc_2019,P-0012227-T01-IM5,P-0012227,clinical_mutation_CNA_SV,Primary,,,P-0012227-T01-IM5
+glioma_mskcc_2019,P-0013048-T01-IM5,P-0013048,clinical_mutation_CNA_SV,Primary,,,P-0013048-T01-IM5
+glioma_mskcc_2019,TRF029674,TRF029674,clinical_mutation_CNA_SV,Primary,,,TRF029674
+glioma_mskcc_2019,P-0003339-T01-IM5,P-0003339,clinical_mutation_CNA_SV,Primary,,,P-0003339-T01-IM5
+glioma_mskcc_2019,P-0010358-T01-IM5,P-0010358,clinical_mutation_CNA_SV,Primary,,,P-0010358-T01-IM5
+glioma_mskcc_2019,P-0011532-T01-IM5,P-0011532,clinical_mutation_CNA_SV,Recurrence,,,P-0011532-T01-IM5
+glioma_mskcc_2019,P-0000930-T01-IM3,P-0000930,clinical_mutation_CNA_SV,Recurrence,,,P-0000930-T01-IM3
+glioma_mskcc_2019,P-0001250-T01-IM3,P-0001250,clinical_mutation_CNA_SV,Recurrence,,,P-0001250-T01-IM3
+glioma_mskcc_2019,P-0013181-T01-IM5,P-0013181,clinical_mutation_CNA_SV,Recurrence,,,P-0013181-T01-IM5
+glioma_mskcc_2019,P-0012444-T01-IM5,P-0012444,clinical_mutation_CNA_SV,Recurrence,,,P-0012444-T01-IM5
+glioma_mskcc_2019,P-0009411-T01-IM5,P-0009411,clinical_mutation_CNA_SV,Recurrence,,,P-0009411-T01-IM5
+glioma_mskcc_2019,TRF027861,P-0009411,clinical_mutation_CNA_SV,Recurrence,,,TRF027861
+glioma_mskcc_2019,P-0004313-T01-IM5,P-0004313,clinical_mutation_CNA_SV,Recurrence,,,P-0004313-T01-IM5
+glioma_mskcc_2019,P-0004313-T02-IM6,P-0004313,clinical_mutation_CNA_SV,Recurrence,,,P-0004313-T02-IM6
+glioma_mskcc_2019,P-0009685-T01-IM5,P-0009685,clinical_mutation_CNA_SV,Recurrence,,,P-0009685-T01-IM5
+glioma_mskcc_2019,P-0003269-T01-IM5,P-0003269,clinical_mutation_CNA_SV,Recurrence,,,P-0003269-T01-IM5
+glioma_mskcc_2019,P-0012705-T01-IM5,P-0012705,clinical_mutation_CNA_SV,Recurrence,,,P-0012705-T01-IM5
+glioma_mskcc_2019,P-0011401-T01-IM5,P-0011401,clinical_mutation_CNA_SV,Primary,,,P-0011401-T01-IM5
+glioma_mskcc_2019,P-0004578-T01-IM5,P-0004578,clinical_mutation_CNA_SV,Recurrence,,,P-0004578-T01-IM5
+glioma_mskcc_2019,P-0005939-T01-IM5,P-0005939,clinical_mutation_CNA_SV,Recurrence,,,P-0005939-T01-IM5
+glioma_mskcc_2019,P-0003266-T01-IM5,P-0003266,clinical_mutation_CNA_SV,Recurrence,,,P-0003266-T01-IM5
+glioma_mskcc_2019,P-0012209-T01-IM5,P-0012209,clinical_mutation_CNA_SV,Recurrence,,,P-0012209-T01-IM5
+glioma_mskcc_2019,P-0004721-T01-IM5,P-0004721,clinical_mutation_CNA_SV,Recurrence,,,P-0004721-T01-IM5
+glioma_mskcc_2019,P-0001412-T01-IM3,P-0001412,clinical_mutation_CNA_SV,Recurrence,,,P-0001412-T01-IM3
+glioma_mskcc_2019,P-0008333-T01-IM5,P-0008333,clinical_mutation_CNA_SV,Recurrence,,,P-0008333-T01-IM5
+glioma_mskcc_2019,P-0000896-T01-IM3,P-0000896,clinical_mutation_CNA_SV,Recurrence,,,P-0000896-T01-IM3
+glioma_mskcc_2019,P-0003065-T01-IM3,P-0003065,clinical_mutation_CNA_SV,Recurrence,,,P-0003065-T01-IM3
+glioma_mskcc_2019,P-0004102-T01-IM5,P-0004102,clinical_mutation_CNA_SV,Recurrence,,,P-0004102-T01-IM5
+glioma_mskcc_2019,P-0011219-T01-IM5,P-0011219,clinical_mutation_CNA_SV,Primary,,,P-0011219-T01-IM5
+glioma_mskcc_2019,P-0006119-T01-IM5,P-0006119,clinical_mutation_CNA_SV,Recurrence,,,P-0006119-T01-IM5
+glioma_mskcc_2019,TRF050416,P-0006119,clinical_mutation_CNA_SV,Primary,,,TRF050416
+glioma_mskcc_2019,P-0000486-T01-IM3,P-0000486,clinical_mutation_CNA_SV,Recurrence,,,P-0000486-T01-IM3
+glioma_mskcc_2019,P-0011248-T01-IM5,P-0011248,clinical_mutation_CNA_SV,Recurrence,,,P-0011248-T01-IM5
+glioma_mskcc_2019,P-0002313-T01-IM3,P-0002313,clinical_mutation_CNA_SV,Recurrence,,,P-0002313-T01-IM3
+glioma_mskcc_2019,TRF051089,glioma_mskcc_2019_654,clinical_mutation_CNA_SV,Recurrence,,,TRF051089
+glioma_mskcc_2019,TRF053605,glioma_mskcc_2019_654,clinical_mutation_CNA_SV,Recurrence,,,TRF053605
+glioma_mskcc_2019,TRF051544,TRF051544,clinical_mutation_CNA_SV,Recurrence,,,TRF051544
+glioma_mskcc_2019,TRF069124,TRF069124,clinical_mutation_CNA_SV,Recurrence,,,TRF069124
+glioma_mskcc_2019,P-0010185-T01-IM5,P-0010185,clinical_mutation_CNA_SV,Recurrence,,,P-0010185-T01-IM5
+glioma_mskcc_2019,TRF027874,TRF027874,clinical_mutation_CNA_SV,Recurrence,,,TRF027874
+glioma_mskcc_2019,P-0009749-T01-IM5,P-0009749,clinical_mutation_CNA_SV,Recurrence,,,P-0009749-T01-IM5
+glioma_mskcc_2019,P-0008388-T01-IM5,P-0008388,clinical_mutation_CNA_SV,Recurrence,,,P-0008388-T01-IM5
+glioma_mskcc_2019,P-0010802-T01-IM5,P-0010802,clinical_mutation_CNA_SV,Primary,,,P-0010802-T01-IM5
+glioma_mskcc_2019,P-0010802-T02-IM6,P-0010802,clinical_mutation_CNA_SV,Recurrence,,,P-0010802-T02-IM6
+glioma_mskcc_2019,P-0001420-T01-IM3,P-0001420,clinical_mutation_CNA_SV,Recurrence,,,P-0001420-T01-IM3
+glioma_mskcc_2019,P-0001420-T02-IM5,P-0001420,clinical_mutation_CNA_SV,Recurrence,,,P-0001420-T02-IM5
+glioma_mskcc_2019,TRF065100,TRF065100,clinical_mutation_CNA_SV,Recurrence,,,TRF065100
+glioma_mskcc_2019,TRF080374,P-0010085,clinical_mutation_CNA_SV,Recurrence,,,TRF080374
+glioma_mskcc_2019,P-0010085-T01-IM5,P-0010085,clinical_mutation_CNA_SV,Recurrence,,,P-0010085-T01-IM5
+glioma_mskcc_2019,P-0004531-T01-IM5,P-0004531,clinical_mutation_CNA_SV,Recurrence,,,P-0004531-T01-IM5
+glioma_mskcc_2019,P-0001991-T01-IM3,P-0001991,clinical_mutation_CNA_SV,Recurrence,,,P-0001991-T01-IM3
+glioma_mskcc_2019,TRF051908,TRF051908,clinical_mutation_CNA_SV,Primary,,,TRF051908
+glioma_mskcc_2019,TRF054735,TRF054735,clinical_mutation_CNA_SV,Primary,,,TRF054735
+glioma_mskcc_2019,P-0007744-T01-IM5,P-0007744,clinical_mutation_CNA_SV,Primary,,,P-0007744-T01-IM5
+glioma_mskcc_2019,P-0002900-T01-IM3,P-0002900,clinical_mutation_CNA_SV,Primary,,,P-0002900-T01-IM3
+glioma_mskcc_2019,P-0011332-T01-IM5,P-0011332,clinical_mutation_CNA_SV,Primary,,,P-0011332-T01-IM5
+glioma_mskcc_2019,TRF029668,TRF029668,clinical_mutation_CNA_SV,Primary,,,TRF029668
+glioma_mskcc_2019,P-0013308-T01-IM5,P-0013308,clinical_mutation_CNA_SV,Primary,,,P-0013308-T01-IM5
+glioma_mskcc_2019,TRF069507,TRF069507,clinical_mutation_CNA_SV,Primary,,,TRF069507
+glioma_mskcc_2019,P-0000928-T01-IM3,P-0000928,clinical_mutation_CNA_SV,Primary,,,P-0000928-T01-IM3
+glioma_mskcc_2019,P-0000928-T02-IM6,P-0000928,clinical_mutation_CNA_SV,Recurrence,,,P-0000928-T02-IM6
+glioma_mskcc_2019,P-0001053-T01-IM3,P-0001053,clinical_mutation_CNA_SV,Primary,,,P-0001053-T01-IM3
+glioma_mskcc_2019,TRF066660,TRF066660,clinical_mutation_CNA_SV,Primary,,,TRF066660
+glioma_mskcc_2019,TRF059647,TRF059647,clinical_mutation_CNA_SV,Primary,,,TRF059647
+glioma_mskcc_2019,P-0002638-T01-IM3,P-0002638,clinical_mutation_CNA_SV,Primary,,,P-0002638-T01-IM3
+glioma_mskcc_2019,P-0011325-T01-IM5,P-0011325,clinical_mutation_CNA_SV,Primary,,,P-0011325-T01-IM5
+glioma_mskcc_2019,P-0004884-T01-IM5,P-0004884,clinical_mutation_CNA_SV,Primary,,,P-0004884-T01-IM5
+glioma_mskcc_2019,P-0012250-T01-IM5,P-0012250,clinical_mutation_CNA_SV,Primary,,,P-0012250-T01-IM5
+glioma_mskcc_2019,P-0006174-T01-IM5,P-0006174,clinical_mutation_CNA_SV,Primary,,,P-0006174-T01-IM5
+glioma_mskcc_2019,P-0006411-T01-IM5,P-0006411,clinical_mutation_CNA_SV,Primary,,,P-0006411-T01-IM5
+glioma_mskcc_2019,P-0006848-T01-IM5,P-0006848,clinical_mutation_CNA_SV,Primary,,,P-0006848-T01-IM5
+glioma_mskcc_2019,P-0006848-T02-IM5,P-0006848,clinical_mutation_CNA_SV,Recurrence,,,P-0006848-T02-IM5
+glioma_mskcc_2019,P-0007173-T01-IM5,P-0007173,clinical_mutation_CNA_SV,Primary,,,P-0007173-T01-IM5
+glioma_mskcc_2019,P-0008189-T01-IM5,P-0008189,clinical_mutation_CNA_SV,Primary,,,P-0008189-T01-IM5
+glioma_mskcc_2019,P-0011026-T01-IM5,P-0011026,clinical_mutation_CNA_SV,Primary,,,P-0011026-T01-IM5
+glioma_mskcc_2019,P-0008380-T01-IM5,P-0008380,clinical_mutation_CNA_SV,Primary,,,P-0008380-T01-IM5
+glioma_mskcc_2019,P-0008380-T02-IM5,P-0008380,clinical_mutation_CNA_SV,Recurrence,,,P-0008380-T02-IM5
+glioma_mskcc_2019,P-0004430-T02-IM5,P-0004430,clinical_mutation_CNA_SV,Recurrence,,,P-0004430-T02-IM5
+glioma_mskcc_2019,P-0004430-T03-IM5,P-0004430,clinical_mutation_CNA_SV,Recurrence,,,P-0004430-T03-IM5
+glioma_mskcc_2019,P-0002254-T01-IM3,P-0002254,clinical_mutation_CNA_SV,Recurrence,,,P-0002254-T01-IM3
+glioma_mskcc_2019,P-0006678-T01-IM5,P-0006678,clinical_mutation_CNA_SV,Primary,,,P-0006678-T01-IM5
+glioma_mskcc_2019,P-0006678-T02-IM6,P-0006678,clinical_mutation_CNA_SV,Primary,,,P-0006678-T02-IM6
+glioma_mskcc_2019,P-0012412-T01-IM5,P-0012412,clinical_mutation_CNA_SV,Primary,,,P-0012412-T01-IM5
+glioma_mskcc_2019,P-0001988-T01-IM3,P-0001988,clinical_mutation_CNA_SV,Recurrence,,,P-0001988-T01-IM3
+glioma_mskcc_2019,TRF043492,TRF043492,clinical_mutation_CNA_SV,Recurrence,,,TRF043492
+glioma_mskcc_2019,P-0003865-T01-IM5,P-0003865,clinical_mutation_CNA_SV,Recurrence,,,P-0003865-T01-IM5
+glioma_mskcc_2019,P-0005542-T01-IM5,P-0005542,clinical_mutation_CNA_SV,Recurrence,,,P-0005542-T01-IM5
+glioma_mskcc_2019,P-0009649-T01-IM5,P-0009649,clinical_mutation_CNA_SV,Recurrence,,,P-0009649-T01-IM5
+glioma_mskcc_2019,P-0009365-T01-IM5,P-0009365,clinical_mutation_CNA_SV,Recurrence,,,P-0009365-T01-IM5
+glioma_mskcc_2019,P-0002620-T01-IM3,P-0002620,clinical_mutation_CNA_SV,Recurrence,,,P-0002620-T01-IM3
+glioma_mskcc_2019,P-0002620-T02-IM5,P-0002620,clinical_mutation_CNA_SV,Recurrence,,,P-0002620-T02-IM5
+glioma_mskcc_2019,P-0007415-T01-IM5,P-0007415,clinical_mutation_CNA_SV,Recurrence,,,P-0007415-T01-IM5
+glioma_mskcc_2019,P-0007415-T02-IM5,P-0007415,clinical_mutation_CNA_SV,Recurrence,,,P-0007415-T02-IM5
+glioma_mskcc_2019,P-0007415-T03-IM6,P-0007415,clinical_mutation_CNA_SV,Recurrence,,,P-0007415-T03-IM6
+glioma_mskcc_2019,P-0007415-T04-IM6,P-0007415,clinical_mutation_CNA_SV,Recurrence,,,P-0007415-T04-IM6
+glioma_mskcc_2019,P-0015617-T01-IM6,P-0015617,clinical_mutation_CNA_SV,Primary,,,P-0015617-T01-IM6
+glioma_mskcc_2019,P-0014647-T01-IM6,P-0014647,clinical_mutation_CNA_SV,Primary,,,P-0014647-T01-IM6
+glioma_mskcc_2019,P-0012156-T01-IM5,P-0012156,clinical_mutation_CNA_SV,Primary,,,P-0012156-T01-IM5
+glioma_mskcc_2019,P-0012637-T01-IM5,P-0012637,clinical_mutation_CNA_SV,Primary,,,P-0012637-T01-IM5
+glioma_mskcc_2019,P-0015062-T01-IM6,P-0015062,clinical_mutation_CNA_SV,Primary,,,P-0015062-T01-IM6
+glioma_mskcc_2019,P-0015357-T01-IM6,P-0015357,clinical_mutation_CNA_SV,Primary,,,P-0015357-T01-IM6
+glioma_mskcc_2019,P-0016462-T01-IM6,P-0016462,clinical_mutation_CNA_SV,Primary,,,P-0016462-T01-IM6
+glioma_mskcc_2019,P-0018317-T01-IM6,P-0018317,clinical_mutation_CNA_SV,Primary,,,P-0018317-T01-IM6
+glioma_mskcc_2019,P-0017307-T01-IM6,P-0017307,clinical_mutation_CNA_SV,Recurrence,,,P-0017307-T01-IM6
+glioma_mskcc_2019,P-0015086-T01-IM6,P-0015086,clinical_mutation_CNA_SV,Recurrence,,,P-0015086-T01-IM6
+glioma_mskcc_2019,P-0015238-T01-IM6,P-0015238,clinical_mutation_CNA_SV,Recurrence,,,P-0015238-T01-IM6
+glioma_mskcc_2019,P-0018691-T01-IM6,P-0018691,clinical_mutation_CNA_SV,Recurrence,,,P-0018691-T01-IM6
+glioma_mskcc_2019,P-0013455-T01-IM5,P-0013455,clinical_mutation_CNA_SV,Primary,,,P-0013455-T01-IM5
+glioma_mskcc_2019,P-0014865-T01-IM6,P-0014865,clinical_mutation_CNA_SV,Recurrence,,,P-0014865-T01-IM6
+glioma_mskcc_2019,P-0012687-T01-IM5,P-0012687,clinical_mutation_CNA_SV,Primary,,,P-0012687-T01-IM5
+glioma_mskcc_2019,P-0015613-T01-IM6,P-0015613,clinical_mutation_CNA_SV,Recurrence,,,P-0015613-T01-IM6
+glioma_mskcc_2019,P-0016814-T01-IM6,P-0016814,clinical_mutation_CNA_SV,Recurrence,,,P-0016814-T01-IM6
+glioma_mskcc_2019,P-0013678-T01-IM5,P-0013678,clinical_mutation_CNA_SV,Recurrence,,,P-0013678-T01-IM5
+glioma_mskcc_2019,P-0019001-T01-IM6,P-0019001,clinical_mutation_CNA_SV,Recurrence,,,P-0019001-T01-IM6
+glioma_mskcc_2019,P-0019568-T01-IM6,P-0019568,clinical_mutation_CNA_SV,Recurrence,,,P-0019568-T01-IM6
+glioma_mskcc_2019,P-0016324-T01-IM6,P-0016324,clinical_mutation_CNA_SV,Primary,,,P-0016324-T01-IM6
+glioma_mskcc_2019,P-0015666-T01-IM6,P-0015666,clinical_mutation_CNA_SV,Primary,,,P-0015666-T01-IM6
+glioma_mskcc_2019,P-0016896-T01-IM6,P-0016896,clinical_mutation_CNA_SV,Primary,,,P-0016896-T01-IM6
+glioma_mskcc_2019,P-0015527-T01-IM6,P-0015527,clinical_mutation_CNA_SV,Primary,,,P-0015527-T01-IM6
+glioma_mskcc_2019,P-0013370-T01-IM5,P-0013370,clinical_mutation_CNA_SV,Recurrence,,,P-0013370-T01-IM5
+glioma_mskcc_2019,P-0012967-T01-IM5,P-0012967,clinical_mutation_CNA_SV,Primary,,,P-0012967-T01-IM5
+glioma_mskcc_2019,P-0015460-T01-IM6,P-0015460,clinical_mutation_CNA_SV,Primary,,,P-0015460-T01-IM6
+glioma_mskcc_2019,P-0018124-T01-IM6,P-0018124,clinical_mutation_CNA_SV,Recurrence,,,P-0018124-T01-IM6
+glioma_mskcc_2019,P-0013991-T01-IM5,P-0013991,clinical_mutation_CNA_SV,Recurrence,,,P-0013991-T01-IM5
+glioma_mskcc_2019,P-0016404-T01-IM6,P-0016404,clinical_mutation_CNA_SV,Primary,,,P-0016404-T01-IM6
+glioma_mskcc_2019,P-0016383-T01-IM6,P-0016383,clinical_mutation_CNA_SV,Primary,,,P-0016383-T01-IM6
+glioma_mskcc_2019,P-0017017-T01-IM6,P-0017017,clinical_mutation_CNA_SV,Primary,,,P-0017017-T01-IM6
+glioma_mskcc_2019,P-0017802-T01-IM6,P-0017802,clinical_mutation_CNA_SV,Primary,,,P-0017802-T01-IM6
+glioma_mskcc_2019,P-0017024-T01-IM6,P-0017024,clinical_mutation_CNA_SV,Recurrence,,,P-0017024-T01-IM6
+glioma_mskcc_2019,P-0018238-T01-IM6,P-0018238,clinical_mutation_CNA_SV,Recurrence,,,P-0018238-T01-IM6
+glioma_mskcc_2019,P-0013074-T01-IM5,P-0013074,clinical_mutation_CNA_SV,Primary,,,P-0013074-T01-IM5
+glioma_mskcc_2019,P-0013074-T02-IM6,P-0013074,clinical_mutation_CNA_SV,Recurrence,,,P-0013074-T02-IM6
+glioma_mskcc_2019,P-0017301-T01-IM6,P-0017301,clinical_mutation_CNA_SV,Primary,,,P-0017301-T01-IM6
+glioma_mskcc_2019,P-0019236-T01-IM6,P-0019236,clinical_mutation_CNA_SV,Primary,,,P-0019236-T01-IM6
+glioma_mskcc_2019,P-0015816-T01-IM6,P-0015816,clinical_mutation_CNA_SV,Primary,,,P-0015816-T01-IM6
+glioma_mskcc_2019,P-0019039-T01-IM6,P-0019039,clinical_mutation_CNA_SV,Primary,,,P-0019039-T01-IM6
+glioma_mskcc_2019,P-0017463-T01-IM6,P-0017463,clinical_mutation_CNA_SV,Primary,,,P-0017463-T01-IM6
+glioma_mskcc_2019,P-0015912-T01-IM6,P-0015912,clinical_mutation_CNA_SV,Primary,,,P-0015912-T01-IM6
+glioma_mskcc_2019,P-0014018-T01-IM5,P-0014018,clinical_mutation_CNA_SV,Recurrence,,,P-0014018-T01-IM5
+glioma_mskcc_2019,P-0017449-T01-IM6,P-0017449,clinical_mutation_CNA_SV,Primary,,,P-0017449-T01-IM6
+glioma_mskcc_2019,P-0012463-T03-IM6,P-0012463,clinical_mutation_CNA_SV,Recurrence,,,P-0012463-T03-IM6
+glioma_mskcc_2019,P-0013783-T01-IM5,P-0013783,clinical_mutation_CNA_SV,Primary,,,P-0013783-T01-IM5
+glioma_mskcc_2019,P-0012727-T01-IM5,P-0012727,clinical_mutation_CNA_SV,Primary,,,P-0012727-T01-IM5
+glioma_mskcc_2019,P-0013970-T01-IM5,P-0013970,clinical_mutation_CNA_SV,Primary,,,P-0013970-T01-IM5
+glioma_mskcc_2019,P-0013747-T01-IM5,P-0013747,clinical_mutation_CNA_SV,Primary,,,P-0013747-T01-IM5
+glioma_mskcc_2019,P-0016957-T01-IM6,P-0016957,clinical_mutation_CNA_SV,Primary,,,P-0016957-T01-IM6
+glioma_mskcc_2019,P-0013602-T01-IM5,P-0013602,clinical_mutation_CNA_SV,Primary,,,P-0013602-T01-IM5
+glioma_mskcc_2019,P-0015044-T01-IM6,P-0015044,clinical_mutation_CNA_SV,Primary,,,P-0015044-T01-IM6
+glioma_mskcc_2019,P-0014152-T01-IM5,P-0014152,clinical_mutation_CNA_SV,Primary,,,P-0014152-T01-IM5
+glioma_mskcc_2019,P-0014728-T01-IM6,P-0014728,clinical_mutation_CNA_SV,Recurrence,,,P-0014728-T01-IM6
+glioma_mskcc_2019,P-0014498-T01-IM6,P-0014498,clinical_mutation_CNA_SV,Primary,,,P-0014498-T01-IM6
+glioma_mskcc_2019,P-0019052-T01-IM6,P-0019052,clinical_mutation_CNA_SV,Primary,,,P-0019052-T01-IM6
+glioma_mskcc_2019,P-0014883-T01-IM6,P-0014883,clinical_mutation_CNA_SV,Recurrence,,,P-0014883-T01-IM6
+glioma_mskcc_2019,P-0012717-T01-IM5,P-0012717,clinical_mutation_CNA_SV,Primary,,,P-0012717-T01-IM5
+glioma_mskcc_2019,P-0015712-T01-IM6,P-0015712,clinical_mutation_CNA_SV,Primary,,,P-0015712-T01-IM6
+glioma_mskcc_2019,P-0015289-T01-IM6,P-0015289,clinical_mutation_CNA_SV,Primary,,,P-0015289-T01-IM6
+glioma_mskcc_2019,P-0017763-T01-IM6,P-0017763,clinical_mutation_CNA_SV,Primary,,,P-0017763-T01-IM6
+glioma_mskcc_2019,P-0016470-T01-IM6,P-0016470,clinical_mutation_CNA_SV,Primary,,,P-0016470-T01-IM6
+glioma_mskcc_2019,P-0016166-T01-IM6,P-0016166,clinical_mutation_CNA_SV,Primary,,,P-0016166-T01-IM6
+glioma_mskcc_2019,P-0019638-T01-IM6,P-0019638,clinical_mutation_CNA_SV,Primary,,,P-0019638-T01-IM6
+glioma_mskcc_2019,P-0015888-T01-IM6,P-0015888,clinical_mutation_CNA_SV,Primary,,,P-0015888-T01-IM6
+glioma_mskcc_2019,P-0016168-T01-IM6,P-0016168,clinical_mutation_CNA_SV,Recurrence,,,P-0016168-T01-IM6
+glioma_mskcc_2019,P-0018097-T01-IM6,P-0018097,clinical_mutation_CNA_SV,Recurrence,,,P-0018097-T01-IM6
+glioma_mskcc_2019,P-0016257-T01-IM6,P-0016257,clinical_mutation_CNA_SV,Primary,,,P-0016257-T01-IM6
+glioma_mskcc_2019,P-0012904-T01-IM5,P-0012904,clinical_mutation_CNA_SV,Primary,,,P-0012904-T01-IM5
+glioma_mskcc_2019,P-0016576-T01-IM6,P-0016576,clinical_mutation_CNA_SV,Primary,,,P-0016576-T01-IM6
+glioma_mskcc_2019,P-0017033-T01-IM6,P-0017033,clinical_mutation_CNA_SV,Recurrence,,,P-0017033-T01-IM6
+glioma_mskcc_2019,P-0017704-T01-IM6,P-0017704,clinical_mutation_CNA_SV,Primary,,,P-0017704-T01-IM6
+glioma_mskcc_2019,P-0017195-T01-IM6,P-0017195,clinical_mutation_CNA_SV,Recurrence,,,P-0017195-T01-IM6
+glioma_mskcc_2019,P-0017475-T01-IM6,P-0017475,clinical_mutation_CNA_SV,Primary,,,P-0017475-T01-IM6
+glioma_mskcc_2019,P-0018680-T01-IM6,P-0018680,clinical_mutation_CNA_SV,Recurrence,,,P-0018680-T01-IM6
+glioma_mskcc_2019,P-0017922-T01-IM6,P-0017922,clinical_mutation_CNA_SV,Primary,,,P-0017922-T01-IM6
+glioma_mskcc_2019,P-0018387-T01-IM6,P-0018387,clinical_mutation_CNA_SV,Primary,,,P-0018387-T01-IM6
+glioma_mskcc_2019,P-0019282-T01-IM6,P-0019282,clinical_mutation_CNA_SV,Primary,,,P-0019282-T01-IM6
+glioma_mskcc_2019,P-0018911-T01-IM6,P-0018911,clinical_mutation_CNA_SV,Primary,,,P-0018911-T01-IM6
+glioma_mskcc_2019,P-0013204-T01-IM5,P-0013204,clinical_mutation_CNA_SV,Primary,,,P-0013204-T01-IM5
+glioma_mskcc_2019,P-0019595-T01-IM6,P-0019595,clinical_mutation_CNA_SV,Primary,,,P-0019595-T01-IM6
+glioma_mskcc_2019,P-0019505-T01-IM6,P-0019505,clinical_mutation_CNA_SV,Primary,,,P-0019505-T01-IM6
+glioma_mskcc_2019,P-0019089-T01-IM6,P-0019089,clinical_mutation_CNA_SV,Primary,,,P-0019089-T01-IM6
+glioma_mskcc_2019,P-0019484-T01-IM6,P-0019484,clinical_mutation_CNA_SV,Primary,,,P-0019484-T01-IM6
+glioma_mskcc_2019,P-0019644-T01-IM6,P-0019644,clinical_mutation_CNA_SV,Primary,,,P-0019644-T01-IM6
+glioma_mskcc_2019,P-0017460-T01-IM6,P-0017460,clinical_mutation_CNA_SV,Primary,,,P-0017460-T01-IM6
+glioma_mskcc_2019,P-0014059-T01-IM5,P-0014059,clinical_mutation_CNA_SV,Primary,,,P-0014059-T01-IM5
+glioma_mskcc_2019,P-0015571-T01-IM6,P-0015571,clinical_mutation_CNA_SV,Primary,,,P-0015571-T01-IM6
+glioma_mskcc_2019,P-0016048-T01-IM6,P-0016048,clinical_mutation_CNA_SV,Recurrence,,,P-0016048-T01-IM6
+glioma_mskcc_2019,P-0015573-T01-IM6,P-0015573,clinical_mutation_CNA_SV,Recurrence,,,P-0015573-T01-IM6
+glioma_mskcc_2019,TRF050776,TRF050776,clinical_mutation_CNA_SV,Primary,,,TRF050776
+glioma_mskcc_2019,P-0018544-T01-IM6,P-0018544,clinical_mutation_CNA_SV,Primary,,,P-0018544-T01-IM6
+glioma_mskcc_2019,P-0013852-T01-IM5,P-0013852,clinical_mutation_CNA_SV,Primary,,,P-0013852-T01-IM5
+glioma_mskcc_2019,P-0013938-T01-IM5,P-0013938,clinical_mutation_CNA_SV,Recurrence,,,P-0013938-T01-IM5
+glioma_mskcc_2019,P-0019244-T01-IM6,P-0019244,clinical_mutation_CNA_SV,Primary,,,P-0019244-T01-IM6
+glioma_mskcc_2019,P-0013506-T01-IM5,P-0013506,clinical_mutation_CNA_SV,Recurrence,,,P-0013506-T01-IM5
+glioma_mskcc_2019,P-0015603-T01-IM6,P-0015603,clinical_mutation_CNA_SV,Primary,,,P-0015603-T01-IM6
+glioma_mskcc_2019,P-0015919-T01-IM6,P-0015919,clinical_mutation_CNA_SV,Primary,,,P-0015919-T01-IM6
+glioma_mskcc_2019,P-0017183-T01-IM6,P-0017183,clinical_mutation_CNA_SV,Primary,,,P-0017183-T01-IM6
+glioma_mskcc_2019,P-0013347-T02-IM5,P-0013347,clinical_mutation_CNA_SV,Recurrence,,,P-0013347-T02-IM5
+glioma_mskcc_2019,P-0016238-T01-IM6,P-0016238,clinical_mutation_CNA_SV,Primary,,,P-0016238-T01-IM6
+glioma_mskcc_2019,TRF022209,TRF022209,clinical_mutation_CNA_SV,Primary,,,TRF022209
+glioma_mskcc_2019,P-0015455-T01-IM6,P-0015455,clinical_mutation_CNA_SV,Primary,,,P-0015455-T01-IM6
+glioma_mskcc_2019,P-0014006-T01-IM5,P-0014006,clinical_mutation_CNA_SV,Primary,,,P-0014006-T01-IM5
+glioma_mskcc_2019,P-0015860-T01-IM6,P-0015860,clinical_mutation_CNA_SV,Primary,,,P-0015860-T01-IM6
+glioma_mskcc_2019,P-0015156-T01-IM6,P-0015156,clinical_mutation_CNA_SV,Primary,,,P-0015156-T01-IM6
+glioma_mskcc_2019,P-0015367-T01-IM6,P-0015367,clinical_mutation_CNA_SV,Primary,,,P-0015367-T01-IM6
+glioma_mskcc_2019,P-0015024-T01-IM6,P-0015024,clinical_mutation_CNA_SV,Primary,,,P-0015024-T01-IM6
+glioma_mskcc_2019,P-0018801-T01-IM6,P-0018801,clinical_mutation_CNA_SV,Recurrence,,,P-0018801-T01-IM6
+glioma_mskcc_2019,P-0013005-T01-IM5,P-0013005,clinical_mutation_CNA_SV,Primary,,,P-0013005-T01-IM5
+glioma_mskcc_2019,P-0013579-T01-IM5,P-0013579,clinical_mutation_CNA_SV,Primary,,,P-0013579-T01-IM5
+glioma_mskcc_2019,P-0013580-T01-IM5,P-0013580,clinical_mutation_CNA_SV,Primary,,,P-0013580-T01-IM5
+glioma_mskcc_2019,P-0003783-T01-IM5,P-0003783,clinical_mutation_CNA_SV,Primary,,,P-0003783-T01-IM5
+glioma_mskcc_2019,P-0003783-T02-IM5,P-0003783,clinical_mutation_CNA_SV,Recurrence,,,P-0003783-T02-IM5
+glioma_mskcc_2019,P-0002585-T01-IM3,P-0002585,clinical_mutation_CNA_SV,Primary,,,P-0002585-T01-IM3
+glioma_mskcc_2019,P-0013576-T01-IM5,P-0013576,clinical_mutation_CNA_SV,Primary,,,P-0013576-T01-IM5
+glioma_mskcc_2019,P-0015369-T01-IM6,P-0015369,clinical_mutation_CNA_SV,Primary,,,P-0015369-T01-IM6
+glioma_mskcc_2019,P-0013529-T01-IM5,P-0013529,clinical_mutation_CNA_SV,Primary,,,P-0013529-T01-IM5
+glioma_mskcc_2019,P-0013380-T01-IM5,P-0013380,clinical_mutation_CNA_SV,Primary,,,P-0013380-T01-IM5
+glioma_mskcc_2019,P-0013578-T01-IM5,P-0013578,clinical_mutation_CNA_SV,Primary,,,P-0013578-T01-IM5
+glioma_mskcc_2019,P-0015377-T01-IM6,P-0015377,clinical_mutation_CNA_SV,Primary,,,P-0015377-T01-IM6
+glioma_mskcc_2019,P-0015346-T01-IM6,P-0015346,clinical_mutation_CNA_SV,Primary,,,P-0015346-T01-IM6
+glioma_mskcc_2019,P-0014033-T01-IM5,P-0014033,clinical_mutation_CNA_SV,Primary,,,P-0014033-T01-IM5
+glioma_mskcc_2019,P-0018793-T01-IM6,P-0018793,clinical_mutation_CNA_SV,Primary,,,P-0018793-T01-IM6
+glioma_mskcc_2019,P-0013770-T01-IM5,P-0013770,clinical_mutation_CNA_SV,Primary,,,P-0013770-T01-IM5
+glioma_mskcc_2019,TRF061174,TRF061174,clinical_mutation_CNA_SV,Primary,,,TRF061174
+glioma_mskcc_2019,P-0013595-T01-IM5,P-0013595,clinical_mutation_CNA_SV,Primary,,,P-0013595-T01-IM5
+glioma_mskcc_2019,P-0013926-T01-IM5,P-0013926,clinical_mutation_CNA_SV,Primary,,,P-0013926-T01-IM5
+glioma_mskcc_2019,P-0016945-T01-IM6,P-0016945,clinical_mutation_CNA_SV,Primary,,,P-0016945-T01-IM6
+glioma_mskcc_2019,P-0014318-T01-IM6,P-0014318,clinical_mutation_CNA_SV,Recurrence,,,P-0014318-T01-IM6
+glioma_mskcc_2019,P-0014164-T01-IM5,P-0014164,clinical_mutation_CNA_SV,Primary,,,P-0014164-T01-IM5
+glioma_mskcc_2019,P-0014180-T01-IM6,P-0014180,clinical_mutation_CNA_SV,Primary,,,P-0014180-T01-IM6
+glioma_mskcc_2019,P-0014220-T02-IM6,P-0014220,clinical_mutation_CNA_SV,Primary,,,P-0014220-T02-IM6
+glioma_mskcc_2019,P-0017103-T01-IM6,P-0017103,clinical_mutation_CNA_SV,Recurrence,,,P-0017103-T01-IM6
+glioma_mskcc_2019,P-0014071-T01-IM5,P-0014071,clinical_mutation_CNA_SV,Primary,,,P-0014071-T01-IM5
+glioma_mskcc_2019,P-0015449-T01-IM6,P-0015449,clinical_mutation_CNA_SV,Recurrence,,,P-0015449-T01-IM6
+glioma_mskcc_2019,P-0000822-T01-IM3,P-0000822,clinical_mutation_CNA_SV,Primary,,,P-0000822-T01-IM3
+glioma_mskcc_2019,P-0014031-T01-IM5,P-0014031,clinical_mutation_CNA_SV,Primary,,,P-0014031-T01-IM5
+glioma_mskcc_2019,P-0014099-T01-IM5,P-0014099,clinical_mutation_CNA_SV,Primary,,,P-0014099-T01-IM5
+glioma_mskcc_2019,P-0016395-T01-IM6,P-0016395,clinical_mutation_CNA_SV,Primary,,,P-0016395-T01-IM6
+glioma_mskcc_2019,P-0016209-T01-IM6,P-0016209,clinical_mutation_CNA_SV,Primary,,,P-0016209-T01-IM6
+glioma_mskcc_2019,P-0014186-T01-IM6,P-0014186,clinical_mutation_CNA_SV,Primary,,,P-0014186-T01-IM6
+glioma_mskcc_2019,P-0014501-T01-IM6,P-0014501,clinical_mutation_CNA_SV,Primary,,,P-0014501-T01-IM6
+glioma_mskcc_2019,P-0014501-T02-IM6,P-0014501,clinical_mutation_CNA_SV,Recurrence,,,P-0014501-T02-IM6
+glioma_mskcc_2019,P-0014677-T01-IM6,P-0014677,clinical_mutation_CNA_SV,Primary,,,P-0014677-T01-IM6
+glioma_mskcc_2019,P-0014760-T01-IM6,P-0014760,clinical_mutation_CNA_SV,Primary,,,P-0014760-T01-IM6
+glioma_mskcc_2019,P-0014759-T01-IM6,P-0014759,clinical_mutation_CNA_SV,Primary,,,P-0014759-T01-IM6
+glioma_mskcc_2019,P-0017291-T01-IM6,P-0017291,clinical_mutation_CNA_SV,Primary,,,P-0017291-T01-IM6
+glioma_mskcc_2019,TRF035705,P-0001388,clinical_mutation_CNA_SV,Primary,,,TRF035705
+glioma_mskcc_2019,P-0001388-T01-IM3,P-0001388,clinical_mutation_CNA_SV,Recurrence,,,P-0001388-T01-IM3
+glioma_mskcc_2019,P-0016823-T01-IM6,P-0016823,clinical_mutation_CNA_SV,Primary,,,P-0016823-T01-IM6
+glioma_mskcc_2019,P-0019147-T01-IM6,P-0019147,clinical_mutation_CNA_SV,Primary,,,P-0019147-T01-IM6
+glioma_mskcc_2019,P-0015297-T01-IM6,P-0015297,clinical_mutation_CNA_SV,Primary,,,P-0015297-T01-IM6
+glioma_mskcc_2019,P-0016228-T01-IM6,P-0016228,clinical_mutation_CNA_SV,Primary,,,P-0016228-T01-IM6
+glioma_mskcc_2019,P-0015540-T01-IM6,P-0015540,clinical_mutation_CNA_SV,Primary,,,P-0015540-T01-IM6
+glioma_mskcc_2019,P-0014881-T01-IM6,P-0014881,clinical_mutation_CNA_SV,Primary,,,P-0014881-T01-IM6
+glioma_mskcc_2019,P-0015194-T01-IM6,P-0015194,clinical_mutation_CNA_SV,Primary,,,P-0015194-T01-IM6
+glioma_mskcc_2019,P-0015071-T01-IM6,P-0015071,clinical_mutation_CNA_SV,Primary,,,P-0015071-T01-IM6
+glioma_mskcc_2019,P-0016256-T01-IM6,P-0016256,clinical_mutation_CNA_SV,Primary,,,P-0016256-T01-IM6
+glioma_mskcc_2019,P-0015216-T01-IM6,P-0015216,clinical_mutation_CNA_SV,Primary,,,P-0015216-T01-IM6
+glioma_mskcc_2019,TRF030609,TRF030609,clinical_mutation_CNA_SV,Primary,,,TRF030609
+glioma_mskcc_2019,P-0017095-T01-IM6,P-0017095,clinical_mutation_CNA_SV,Primary,,,P-0017095-T01-IM6
+glioma_mskcc_2019,P-0019375-T01-IM6,P-0019375,clinical_mutation_CNA_SV,Primary,,,P-0019375-T01-IM6
+glioma_mskcc_2019,P-0015393-T01-IM6,P-0015393,clinical_mutation_CNA_SV,Primary,,,P-0015393-T01-IM6
+glioma_mskcc_2019,P-0015423-T01-IM6,P-0015423,clinical_mutation_CNA_SV,Primary,,,P-0015423-T01-IM6
+glioma_mskcc_2019,P-0015290-T01-IM6,P-0015290,clinical_mutation_CNA_SV,Primary,,,P-0015290-T01-IM6
+glioma_mskcc_2019,P-0015424-T01-IM6,P-0015424,clinical_mutation_CNA_SV,Primary,,,P-0015424-T01-IM6
+glioma_mskcc_2019,P-0016416-T01-IM6,P-0016416,clinical_mutation_CNA_SV,Primary,,,P-0016416-T01-IM6
+glioma_mskcc_2019,P-0015584-T01-IM6,P-0015584,clinical_mutation_CNA_SV,Primary,,,P-0015584-T01-IM6
+glioma_mskcc_2019,P-0015684-T01-IM6,P-0015684,clinical_mutation_CNA_SV,Primary,,,P-0015684-T01-IM6
+glioma_mskcc_2019,P-0016142-T01-IM6,P-0016142,clinical_mutation_CNA_SV,Primary,,,P-0016142-T01-IM6
+glioma_mskcc_2019,TRF022879,TRF022879,clinical_mutation_CNA_SV,Primary,,,TRF022879
+glioma_mskcc_2019,P-0018295-T01-IM6,P-0018295,clinical_mutation_CNA_SV,Recurrence,,,P-0018295-T01-IM6
+glioma_mskcc_2019,P-0016352-T01-IM6,P-0016352,clinical_mutation_CNA_SV,Primary,,,P-0016352-T01-IM6
+glioma_mskcc_2019,P-0016691-T01-IM6,P-0016691,clinical_mutation_CNA_SV,Primary,,,P-0016691-T01-IM6
+glioma_mskcc_2019,P-0016684-T01-IM6,P-0016684,clinical_mutation_CNA_SV,Primary,,,P-0016684-T01-IM6
+glioma_mskcc_2019,P-0017289-T01-IM6,P-0017289,clinical_mutation_CNA_SV,Primary,,,P-0017289-T01-IM6
+glioma_mskcc_2019,P-0018168-T01-IM6,P-0018168,clinical_mutation_CNA_SV,Primary,,,P-0018168-T01-IM6
+glioma_mskcc_2019,P-0016572-T01-IM6,P-0016572,clinical_mutation_CNA_SV,Primary,,,P-0016572-T01-IM6
+glioma_mskcc_2019,P-0017286-T01-IM6,P-0017286,clinical_mutation_CNA_SV,Primary,,,P-0017286-T01-IM6
+glioma_mskcc_2019,P-0019603-T01-IM6,P-0019603,clinical_mutation_CNA_SV,Primary,,,P-0019603-T01-IM6
+glioma_mskcc_2019,P-0016793-T01-IM6,P-0016793,clinical_mutation_CNA_SV,Primary,,,P-0016793-T01-IM6
+glioma_mskcc_2019,TRF036750,TRF036750,clinical_mutation_CNA_SV,Primary,,,TRF036750
+glioma_mskcc_2019,P-0017789-T01-IM6,P-0017789,clinical_mutation_CNA_SV,Primary,,,P-0017789-T01-IM6
+glioma_mskcc_2019,P-0017056-T01-IM6,P-0017056,clinical_mutation_CNA_SV,Primary,,,P-0017056-T01-IM6
+glioma_mskcc_2019,P-0017675-T01-IM5,P-0017675,clinical_mutation_CNA_SV,Recurrence,,,P-0017675-T01-IM5
+glioma_mskcc_2019,P-0017482-T01-IM6,P-0017482,clinical_mutation_CNA_SV,Primary,,,P-0017482-T01-IM6
+glioma_mskcc_2019,P-0019447-T01-IM6,P-0019447,clinical_mutation_CNA_SV,Primary,,,P-0019447-T01-IM6
+glioma_mskcc_2019,P-0017507-T01-IM6,P-0017507,clinical_mutation_CNA_SV,Primary,,,P-0017507-T01-IM6
+glioma_mskcc_2019,P-0017821-T01-IM6,P-0017821,clinical_mutation_CNA_SV,Primary,,,P-0017821-T01-IM6
+glioma_mskcc_2019,P-0017856-T01-IM6,P-0017856,clinical_mutation_CNA_SV,Recurrence,,,P-0017856-T01-IM6
+glioma_mskcc_2019,P-0019596-T01-IM6,P-0019596,clinical_mutation_CNA_SV,Primary,,,P-0019596-T01-IM6
+glioma_mskcc_2019,P-0017864-T01-IM6,P-0017864,clinical_mutation_CNA_SV,Primary,,,P-0017864-T01-IM6
+glioma_mskcc_2019,P-0001819-T01-IM3,P-0001819,clinical_mutation_CNA_SV,Primary,,,P-0001819-T01-IM3
+glioma_mskcc_2019,P-0018449-T01-IM6,P-0018449,clinical_mutation_CNA_SV,Primary,,,P-0018449-T01-IM6
+glioma_mskcc_2019,P-0017863-T01-IM6,P-0017863,clinical_mutation_CNA_SV,Primary,,,P-0017863-T01-IM6
+glioma_mskcc_2019,P-0019245-T01-IM6,P-0019245,clinical_mutation_CNA_SV,Primary,,,P-0019245-T01-IM6
+glioma_mskcc_2019,P-0019056-T01-IM6,P-0019056,clinical_mutation_CNA_SV,Primary,,,P-0019056-T01-IM6
+glioma_mskcc_2019,P-0018020-T01-IM6,P-0018020,clinical_mutation_CNA_SV,Primary,,,P-0018020-T01-IM6
+glioma_mskcc_2019,P-0018344-T01-IM6,P-0018344,clinical_mutation_CNA_SV,Primary,,,P-0018344-T01-IM6
+glioma_mskcc_2019,P-0018445-T01-IM6,P-0018445,clinical_mutation_CNA_SV,Primary,,,P-0018445-T01-IM6
+glioma_mskcc_2019,P-0018836-T01-IM6,P-0018836,clinical_mutation_CNA_SV,Primary,,,P-0018836-T01-IM6
+glioma_mskcc_2019,P-0018054-T01-IM6,P-0018054,clinical_mutation_CNA_SV,Primary,,,P-0018054-T01-IM6
+glioma_mskcc_2019,P-0018220-T01-IM6,P-0018220,clinical_mutation_CNA_SV,Primary,,,P-0018220-T01-IM6
+glioma_mskcc_2019,P-0003600-T01-IM5,P-0003600,clinical_mutation_CNA_SV,Primary,,,P-0003600-T01-IM5
+glioma_mskcc_2019,P-0018276-T01-IM6,P-0018276,clinical_mutation_CNA_SV,Primary,,,P-0018276-T01-IM6
+glioma_mskcc_2019,P-0019503-T01-IM6,P-0019503,clinical_mutation_CNA_SV,Primary,,,P-0019503-T01-IM6
+glioma_mskcc_2019,P-0018678-T01-IM6,P-0018678,clinical_mutation_CNA_SV,Primary,,,P-0018678-T01-IM6
+glioma_mskcc_2019,P-0018343-T01-IM6,P-0018343,clinical_mutation_CNA_SV,Primary,,,P-0018343-T01-IM6
+glioma_mskcc_2019,P-0018572-T01-IM6,P-0018572,clinical_mutation_CNA_SV,Primary,,,P-0018572-T01-IM6
+glioma_mskcc_2019,P-0018851-T01-IM6,P-0018851,clinical_mutation_CNA_SV,Primary,,,P-0018851-T01-IM6
+glioma_mskcc_2019,P-0019280-T01-IM6,P-0019280,clinical_mutation_CNA_SV,Primary,,,P-0019280-T01-IM6
+glioma_mskcc_2019,P-0018884-T01-IM6,P-0018884,clinical_mutation_CNA_SV,Primary,,,P-0018884-T01-IM6
+glioma_mskcc_2019,P-0018674-T01-IM6,P-0018674,clinical_mutation_CNA_SV,Primary,,,P-0018674-T01-IM6
+glioma_mskcc_2019,P-0019169-T01-IM6,P-0019169,clinical_mutation_CNA_SV,Primary,,,P-0019169-T01-IM6
+glioma_mskcc_2019,TRF059651,TRF059651,clinical_mutation_CNA_SV,Primary,,,TRF059651
+glioma_mskcc_2019,P-0019260-T01-IM6,P-0019260,clinical_mutation_CNA_SV,Primary,,,P-0019260-T01-IM6
+glioma_mskcc_2019,P-0018951-T01-IM6,P-0018951,clinical_mutation_CNA_SV,Primary,,,P-0018951-T01-IM6
+glioma_mskcc_2019,P-0019173-T01-IM6,P-0019173,clinical_mutation_CNA_SV,Primary,,,P-0019173-T01-IM6
+glioma_mskcc_2019,P-0019164-T01-IM6,P-0019164,clinical_mutation_CNA_SV,Primary,,,P-0019164-T01-IM6
+glioma_mskcc_2019,P-0019341-T01-IM6,P-0019341,clinical_mutation_CNA_SV,Primary,,,P-0019341-T01-IM6
+glioma_mskcc_2019,P-0019261-T01-IM6,P-0019261,clinical_mutation_CNA_SV,Primary,,,P-0019261-T01-IM6
+glioma_mskcc_2019,P-0019643-T01-IM6,P-0019643,clinical_mutation_CNA_SV,Primary,,,P-0019643-T01-IM6
+glioma_mskcc_2019,P-0019556-T01-IM6,P-0019556,clinical_mutation_CNA_SV,Primary,,,P-0019556-T01-IM6
+glioma_mskcc_2019,P-0013836-T01-IM5,P-0013836,clinical_mutation_CNA_SV,Primary,,,P-0013836-T01-IM5
+glioma_mskcc_2019,P-0015347-T01-IM6,P-0015347,clinical_mutation_CNA_SV,Primary,,,P-0015347-T01-IM6
+glioma_mskcc_2019,P-0012312-T01-IM5,P-0012312,clinical_mutation_CNA_SV,Primary,,,P-0012312-T01-IM5
+glioma_mskcc_2019,P-0003567-T01-IM5,P-0003567,clinical_mutation_CNA_SV,Primary,,,P-0003567-T01-IM5
+glioma_mskcc_2019,P-0016784-T01-IM6,P-0016784,clinical_mutation_CNA_SV,Primary,,,P-0016784-T01-IM6
+glioma_mskcc_2019,P-0013814-T01-IM5,P-0013814,clinical_mutation_CNA_SV,Recurrence,,,P-0013814-T01-IM5
+glioma_mskcc_2019,P-0016735-T01-IM6,P-0016735,clinical_mutation_CNA_SV,Primary,,,P-0016735-T01-IM6
+glioma_mskcc_2019,P-0016540-T01-IM6,P-0016540,clinical_mutation_CNA_SV,Primary,,,P-0016540-T01-IM6
+glioma_mskcc_2019,P-0017417-T01-IM6,P-0017417,clinical_mutation_CNA_SV,Primary,,,P-0017417-T01-IM6
+glioma_mskcc_2019,P-0015722-T01-IM6,P-0015722,clinical_mutation_CNA_SV,Recurrence,,,P-0015722-T01-IM6
+glioma_mskcc_2019,P-0016566-T01-IM6,P-0016566,clinical_mutation_CNA_SV,Recurrence,,,P-0016566-T01-IM6
+glioma_mskcc_2019,P-0013605-T01-IM5,P-0013605,clinical_mutation_CNA_SV,Primary,,,P-0013605-T01-IM5
+glioma_mskcc_2019,P-0016829-T01-IM6,P-0016829,clinical_mutation_CNA_SV,Primary,,,P-0016829-T01-IM6
+glioma_mskcc_2019,P-0016845-T01-IM6,P-0016845,clinical_mutation_CNA_SV,Primary,,,P-0016845-T01-IM6
+glioma_mskcc_2019,P-0000758-T01-IM3,P-0000758,clinical_mutation_CNA_SV,Primary,,,P-0000758-T01-IM3
+glioma_mskcc_2019,P-0000758-T02-IM5,P-0000758,clinical_mutation_CNA_SV,Recurrence,,,P-0000758-T02-IM5
+glioma_mskcc_2019,P-0014791-T01-IM6,P-0014791,clinical_mutation_CNA_SV,Primary,,,P-0014791-T01-IM6
+glioma_mskcc_2019,P-0016948-T01-IM6,P-0016948,clinical_mutation_CNA_SV,Primary,,,P-0016948-T01-IM6
+glioma_mskcc_2019,P-0016602-T01-IM6,P-0016602,clinical_mutation_CNA_SV,Primary,,,P-0016602-T01-IM6
+glioma_mskcc_2019,P-0016467-T01-IM6,P-0016467,clinical_mutation_CNA_SV,Primary,,,P-0016467-T01-IM6
+glioma_mskcc_2019,P-0017668-T01-IM5,P-0017668,clinical_mutation_CNA_SV,Primary,,,P-0017668-T01-IM5
+glioma_mskcc_2019,P-0018899-T01-IM6,P-0018899,clinical_mutation_CNA_SV,Primary,,,P-0018899-T01-IM6
+glioma_mskcc_2019,P-0017634-T01-IM5,P-0017634,clinical_mutation_CNA_SV,Primary,,,P-0017634-T01-IM5
+glioma_mskcc_2019,P-0017927-T01-IM6,P-0017927,clinical_mutation_CNA_SV,Primary,,,P-0017927-T01-IM6
+glioma_mskcc_2019,P-0019134-T01-IM6,P-0019134,clinical_mutation_CNA_SV,Primary,,,P-0019134-T01-IM6
+glioma_mskcc_2019,P-0019497-T01-IM6,P-0019497,clinical_mutation_CNA_SV,Recurrence,,,P-0019497-T01-IM6
+glioma_mskcc_2019,P-0006545-T01-IM5,P-0006545,clinical_mutation_CNA_SV,Primary,,,P-0006545-T01-IM5
+glioma_mskcc_2019,P-0019175-T01-IM6,P-0019175,clinical_mutation_CNA_SV,Primary,,,P-0019175-T01-IM6
+glioma_mskcc_2019,P-0019127-T01-IM6,P-0019127,clinical_mutation_CNA_SV,Primary,,,P-0019127-T01-IM6
+glioma_mskcc_2019,P-0019642-T01-IM6,P-0019642,clinical_mutation_CNA_SV,Primary,,,P-0019642-T01-IM6
+glioma_mskcc_2019,P-0005672-T01-IM5,P-0005672,clinical_mutation_CNA_SV,Primary,,,P-0005672-T01-IM5
+glioma_mskcc_2019,P-0013632-T01-IM5,P-0013632,clinical_mutation_CNA_SV,Primary,,,P-0013632-T01-IM5
+glioma_mskcc_2019,P-0018609-T01-IM6,P-0018609,clinical_mutation_CNA_SV,Primary,,,P-0018609-T01-IM6
+glioma_mskcc_2019,P-0013711-T01-IM5,P-0013711,clinical_mutation_CNA_SV,Primary,,,P-0013711-T01-IM5
+glioma_mskcc_2019,P-0003456-T01-IM5,P-0003456,clinical_mutation_CNA_SV,Primary,,,P-0003456-T01-IM5
+glioma_mskcc_2019,P-0003079-T01-IM5,P-0003079,clinical_mutation_CNA_SV,Primary,,,P-0003079-T01-IM5
+glioma_mskcc_2019,TRF056398,TRF056398,clinical_mutation_CNA_SV,Primary,,,TRF056398
+glioma_mskcc_2019,P-0002452-T01-IM3,P-0002452,clinical_mutation_CNA_SV,Primary,,,P-0002452-T01-IM3
+glioma_mskcc_2019,P-0004609-T01-IM5,P-0004609,clinical_mutation_CNA_SV,Primary,,,P-0004609-T01-IM5
+glioma_mskcc_2019,P-0004771-T01-IM5,P-0004771,clinical_mutation_CNA_SV,Primary,,,P-0004771-T01-IM5
+glioma_mskcc_2019,P-0006410-T01-IM5,P-0006410,clinical_mutation_CNA_SV,Primary,,,P-0006410-T01-IM5
+glioma_mskcc_2019,P-0006410-T02-IM5,P-0006410,clinical_mutation_CNA_SV,Recurrence,,,P-0006410-T02-IM5
+glioma_mskcc_2019,P-0006410-T03-IM5,P-0006410,clinical_mutation_CNA_SV,Recurrence,,,P-0006410-T03-IM5
+ST005093,1656,,metabolomics,Glioma,,IDH-mutant,SA633885
+ST005093,1901,,metabolomics,Glioma,,IDH-mutant,SA633887
+ST005093,2360,,metabolomics,Glioma,,IDH-mutant,SA633886
+ST005093,9210,,metabolomics,Glioma,,IDH-mutant,SA633884
+ST005093,2817,,metabolomics,Glioma,,IDH-mutant,SA633892
+ST005093,3308,,metabolomics,Glioma,,IDH-mutant,SA633890
+ST005093,6258,,metabolomics,Glioma,,IDH-mutant,SA633888
+ST005093,9566,,metabolomics,Glioma,,IDH-mutant,SA633891
+ST005093,9882,,metabolomics,Glioma,,IDH-mutant,SA633889
+ST005093,2142,,metabolomics,Glioma,,IDH-mutant,SA633895
+ST005093,2963,,metabolomics,Glioma,,IDH-mutant,SA633897
+ST005093,4161,,metabolomics,Glioma,,IDH-mutant,SA633900
+ST005093,4727,,metabolomics,Glioma,,IDH-mutant,SA633894
+ST005093,6190,,metabolomics,Glioma,,IDH-mutant,SA633898
+ST005093,6776,,metabolomics,Glioma,,IDH-mutant,SA633896
+ST005093,6818,,metabolomics,Glioma,,IDH-mutant,SA633899
+ST005093,8154,,metabolomics,Glioma,,IDH-mutant,SA633901
+ST005093,8938,,metabolomics,Glioma,,IDH-mutant,SA633893
+ST005093,1720,,metabolomics,Glioma,,IDH-mutant,SA633902
+ST005093,1725,,metabolomics,Glioma,,IDH-mutant,SA633908
+ST005093,1958,,metabolomics,Glioma,,IDH-mutant,SA633903
+ST005093,2459,,metabolomics,Glioma,,IDH-mutant,SA633906
+ST005093,6630,,metabolomics,Glioma,,IDH-mutant,SA633905
+ST005093,7941,,metabolomics,Glioma,,IDH-mutant,SA633904
+ST005093,8779,,metabolomics,Glioma,,IDH-mutant,SA633907
+ST005093,3118,,metabolomics,Glioma,,IDH-mutant,SA633911
+ST005093,4509,,metabolomics,Glioma,,IDH-mutant,SA633912
+ST005093,6056,,metabolomics,Glioma,,IDH-mutant,SA633909
+ST005093,6300,,metabolomics,Glioma,,IDH-mutant,SA633910
+ST005093,1207,,metabolomics,Glioma,,IDH-WT,SA633873
+ST005093,1334,,metabolomics,Glioma,,IDH-WT,SA633864
+ST005093,1595,,metabolomics,Glioma,,IDH-WT,SA633858
+ST005093,1744,,metabolomics,Glioma,,IDH-WT,SA633850
+ST005093,2294,,metabolomics,Glioma,,IDH-WT,SA633855
+ST005093,2427,,metabolomics,Glioma,,IDH-WT,SA633881
+ST005093,2601,,metabolomics,Glioma,,IDH-WT,SA633865
+ST005093,2739,,metabolomics,Glioma,,IDH-WT,SA633859
+ST005093,3004,,metabolomics,Glioma,,IDH-WT,SA633871
+ST005093,3526,,metabolomics,Glioma,,IDH-WT,SA633879
+ST005093,3789,,metabolomics,Glioma,,IDH-WT,SA633861
+ST005093,4018,,metabolomics,Glioma,,IDH-WT,SA633877
+ST005093,4057,,metabolomics,Glioma,,IDH-WT,SA633862
+ST005093,4320,,metabolomics,Glioma,,IDH-WT,SA633876
+ST005093,4364,,metabolomics,Glioma,,IDH-WT,SA633857
+ST005093,4409,,metabolomics,Glioma,,IDH-WT,SA633851
+ST005093,4468,,metabolomics,Glioma,,IDH-WT,SA633869
+ST005093,4599,,metabolomics,Glioma,,IDH-WT,SA633872
+ST005093,4708,,metabolomics,Glioma,,IDH-WT,SA633875
+ST005093,5854,,metabolomics,Glioma,,IDH-WT,SA633854
+ST005093,5992,,metabolomics,Glioma,,IDH-WT,SA633883
+ST005093,6125,,metabolomics,Glioma,,IDH-WT,SA633852
+ST005093,6783,,metabolomics,Glioma,,IDH-WT,SA633870
+ST005093,6963,,metabolomics,Glioma,,IDH-WT,SA633867
+ST005093,7460,,metabolomics,Glioma,,IDH-WT,SA633866
+ST005093,7883,,metabolomics,Glioma,,IDH-WT,SA633868
+ST005093,8022,,metabolomics,Glioma,,IDH-WT,SA633878
+ST005093,8395,,metabolomics,Glioma,,IDH-WT,SA633860
+ST005093,8504,,metabolomics,Glioma,,IDH-WT,SA633882
+ST005093,8619,,metabolomics,Glioma,,IDH-WT,SA633849
+ST005093,8895,,metabolomics,Glioma,,IDH-WT,SA633880
+ST005093,8898,,metabolomics,Glioma,,IDH-WT,SA633874
+ST005093,9754,,metabolomics,Glioma,,IDH-WT,SA633863
+ST005093,9879,,metabolomics,Glioma,,IDH-WT,SA633856
+ST005093,9997,,metabolomics,Glioma,,IDH-WT,SA633853
+ST005093,2335,,metabolomics,Non-Glioma,,N/A,SA633914
+ST005093,8660,,metabolomics,Non-Glioma,,N/A,SA633915
+ST005093,1182,,metabolomics,Non-Glioma,,N/A,SA633917
+ST005093,2350,,metabolomics,Non-Glioma,,N/A,SA633916
+ST005093,1862,,metabolomics,Non-Glioma,,N/A,SA633918
+ST005093,8118,,metabolomics,Non-Glioma,,N/A,SA633913
+ST005093,1290,,metabolomics,Non-Glioma,,N/A,SA633919
+ST005093,2144,,metabolomics,Non-Glioma,,N/A,SA633920
+ST005093,5075,,metabolomics,Non-Glioma,,N/A,SA633921
+ST005093,9774,,metabolomics,Non-Glioma,,N/A,SA633922
+ST005093,1604,,metabolomics,Non-Glioma,,N/A,SA633923
+ST005093,7733,,metabolomics,Non-Glioma,,N/A,SA633924
+ST005093,5118,,metabolomics,Non-Glioma,,N/A,SA633925
+ST005093,7588,,metabolomics,Non-Glioma,,N/A,SA633926
+ST005093,6440,,metabolomics,Non-Glioma,,N/A,SA633927
+ST005093,9229,,metabolomics,Non-Glioma,,N/A,SA633928
+ST005093,9214,,metabolomics,Non-Glioma,,N/A,SA633929
+ST005093,6802,,metabolomics,Non-Glioma,,N/A,SA633930
+ST005093,1172,,metabolomics,Non-Glioma,,N/A,SA633935
+ST005093,3218,,metabolomics,Non-Glioma,,N/A,SA633936
+ST005093,3242,,metabolomics,Non-Glioma,,N/A,SA633933
+ST005093,6377,,metabolomics,Non-Glioma,,N/A,SA633938
+ST005093,6518,,metabolomics,Non-Glioma,,N/A,SA633931
+ST005093,6694,,metabolomics,Non-Glioma,,N/A,SA633934
+ST005093,7346,,metabolomics,Non-Glioma,,N/A,SA633932
+ST005093,7542,,metabolomics,Non-Glioma,,N/A,SA633937
+ST005093,8656,,metabolomics,Non-Glioma,,N/A,SA633939
+ST005089,1656,,lipidomics,Glioma,,IDH-mutant,SA633665
+ST005089,1901,,lipidomics,Glioma,,IDH-mutant,SA633667
+ST005089,2360,,lipidomics,Glioma,,IDH-mutant,SA633666
+ST005089,9210,,lipidomics,Glioma,,IDH-mutant,SA633664
+ST005089,2817,,lipidomics,Glioma,,IDH-mutant,SA633672
+ST005089,3308,,lipidomics,Glioma,,IDH-mutant,SA633670
+ST005089,6258,,lipidomics,Glioma,,IDH-mutant,SA633668
+ST005089,9566,,lipidomics,Glioma,,IDH-mutant,SA633671
+ST005089,9882,,lipidomics,Glioma,,IDH-mutant,SA633669
+ST005089,2142,,lipidomics,Glioma,,IDH-mutant,SA633675
+ST005089,2963,,lipidomics,Glioma,,IDH-mutant,SA633677
+ST005089,4161,,lipidomics,Glioma,,IDH-mutant,SA633680
+ST005089,4727,,lipidomics,Glioma,,IDH-mutant,SA633674
+ST005089,6190,,lipidomics,Glioma,,IDH-mutant,SA633678
+ST005089,6776,,lipidomics,Glioma,,IDH-mutant,SA633676
+ST005089,6818,,lipidomics,Glioma,,IDH-mutant,SA633679
+ST005089,8154,,lipidomics,Glioma,,IDH-mutant,SA633681
+ST005089,8938,,lipidomics,Glioma,,IDH-mutant,SA633673
+ST005089,1720,,lipidomics,Glioma,,IDH-mutant,SA633682
+ST005089,1725,,lipidomics,Glioma,,IDH-mutant,SA633688
+ST005089,1958,,lipidomics,Glioma,,IDH-mutant,SA633683
+ST005089,2459,,lipidomics,Glioma,,IDH-mutant,SA633686
+ST005089,6630,,lipidomics,Glioma,,IDH-mutant,SA633685
+ST005089,7941,,lipidomics,Glioma,,IDH-mutant,SA633684
+ST005089,8779,,lipidomics,Glioma,,IDH-mutant,SA633687
+ST005089,3118,,lipidomics,Glioma,,IDH-mutant,SA633691
+ST005089,4509,,lipidomics,Glioma,,IDH-mutant,SA633692
+ST005089,6056,,lipidomics,Glioma,,IDH-mutant,SA633689
+ST005089,6300,,lipidomics,Glioma,,IDH-mutant,SA633690
+ST005089,1207,,lipidomics,Glioma,,IDH-WT,SA633653
+ST005089,1334,,lipidomics,Glioma,,IDH-WT,SA633644
+ST005089,1595,,lipidomics,Glioma,,IDH-WT,SA633638
+ST005089,1744,,lipidomics,Glioma,,IDH-WT,SA633630
+ST005089,2294,,lipidomics,Glioma,,IDH-WT,SA633635
+ST005089,2427,,lipidomics,Glioma,,IDH-WT,SA633661
+ST005089,2601,,lipidomics,Glioma,,IDH-WT,SA633645
+ST005089,2739,,lipidomics,Glioma,,IDH-WT,SA633639
+ST005089,3004,,lipidomics,Glioma,,IDH-WT,SA633651
+ST005089,3526,,lipidomics,Glioma,,IDH-WT,SA633659
+ST005089,3789,,lipidomics,Glioma,,IDH-WT,SA633641
+ST005089,4018,,lipidomics,Glioma,,IDH-WT,SA633657
+ST005089,4057,,lipidomics,Glioma,,IDH-WT,SA633642
+ST005089,4320,,lipidomics,Glioma,,IDH-WT,SA633656
+ST005089,4364,,lipidomics,Glioma,,IDH-WT,SA633637
+ST005089,4409,,lipidomics,Glioma,,IDH-WT,SA633631
+ST005089,4468,,lipidomics,Glioma,,IDH-WT,SA633649
+ST005089,4599,,lipidomics,Glioma,,IDH-WT,SA633652
+ST005089,4708,,lipidomics,Glioma,,IDH-WT,SA633655
+ST005089,5854,,lipidomics,Glioma,,IDH-WT,SA633634
+ST005089,5992,,lipidomics,Glioma,,IDH-WT,SA633663
+ST005089,6125,,lipidomics,Glioma,,IDH-WT,SA633632
+ST005089,6783,,lipidomics,Glioma,,IDH-WT,SA633650
+ST005089,6963,,lipidomics,Glioma,,IDH-WT,SA633647
+ST005089,7460,,lipidomics,Glioma,,IDH-WT,SA633646
+ST005089,7883,,lipidomics,Glioma,,IDH-WT,SA633648
+ST005089,8022,,lipidomics,Glioma,,IDH-WT,SA633658
+ST005089,8395,,lipidomics,Glioma,,IDH-WT,SA633640
+ST005089,8504,,lipidomics,Glioma,,IDH-WT,SA633662
+ST005089,8619,,lipidomics,Glioma,,IDH-WT,SA633629
+ST005089,8895,,lipidomics,Glioma,,IDH-WT,SA633660
+ST005089,8898,,lipidomics,Glioma,,IDH-WT,SA633654
+ST005089,9754,,lipidomics,Glioma,,IDH-WT,SA633643
+ST005089,9879,,lipidomics,Glioma,,IDH-WT,SA633636
+ST005089,9997,,lipidomics,Glioma,,IDH-WT,SA633633
+ST005089,2335,,lipidomics,Non-Glioma,,N/A,SA633694
+ST005089,8660,,lipidomics,Non-Glioma,,N/A,SA633695
+ST005089,1182,,lipidomics,Non-Glioma,,N/A,SA633697
+ST005089,2350,,lipidomics,Non-Glioma,,N/A,SA633696
+ST005089,1862,,lipidomics,Non-Glioma,,N/A,SA633698
+ST005089,8118,,lipidomics,Non-Glioma,,N/A,SA633693
+ST005089,1290,,lipidomics,Non-Glioma,,N/A,SA633699
+ST005089,2144,,lipidomics,Non-Glioma,,N/A,SA633700
+ST005089,5075,,lipidomics,Non-Glioma,,N/A,SA633701
+ST005089,9774,,lipidomics,Non-Glioma,,N/A,SA633702
+ST005089,1604,,lipidomics,Non-Glioma,,N/A,SA633703
+ST005089,7733,,lipidomics,Non-Glioma,,N/A,SA633704
+ST005089,5118,,lipidomics,Non-Glioma,,N/A,SA633705
+ST005089,7588,,lipidomics,Non-Glioma,,N/A,SA633706
+ST005089,6440,,lipidomics,Non-Glioma,,N/A,SA633707
+ST005089,9229,,lipidomics,Non-Glioma,,N/A,SA633708
+ST005089,9214,,lipidomics,Non-Glioma,,N/A,SA633709
+ST005089,6802,,lipidomics,Non-Glioma,,N/A,SA633710
+ST005089,1172,,lipidomics,Non-Glioma,,N/A,SA633715
+ST005089,3218,,lipidomics,Non-Glioma,,N/A,SA633716
+ST005089,3242,,lipidomics,Non-Glioma,,N/A,SA633713
+ST005089,6377,,lipidomics,Non-Glioma,,N/A,SA633718
+ST005089,6518,,lipidomics,Non-Glioma,,N/A,SA633711
+ST005089,6694,,lipidomics,Non-Glioma,,N/A,SA633714
+ST005089,7346,,lipidomics,Non-Glioma,,N/A,SA633712
+ST005089,7542,,lipidomics,Non-Glioma,,N/A,SA633717
+ST005089,8656,,lipidomics,Non-Glioma,,N/A,SA633719
+GSE107559,300173630,W1-1-2,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W1-1-2-D.2.01
+GSE107559,300173634,W1-1-2,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W1-1-2-D.2.01
+GSE107559,300173636,W1-1-2,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W1-1-2-H.2.01
+GSE107559,300173638,W1-1-2,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W1-1-2-H.2.01
+GSE107559,300173640,W1-1-2,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W1-1-2-H.2.01
+GSE107559,300173642,W1-1-2,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W1-1-2-H.2.01
+GSE107559,300173644,W1-1-2,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W1-1-2-N.1.01
+GSE107559,300173646,W1-1-2,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W1-1-2-N.1.01
+GSE107559,300629309,W1-1-2,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W1-1-2-H.2.01
+GSE107559,300629315,W1-1-2,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W1-1-2-Q.1.01
+GSE107559,300629317,W1-1-2,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W1-1-2-Q.1.01
+GSE107559,300629321,W1-1-2,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W1-1-2-V.1.01
+GSE107559,300629323,W1-1-2,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W1-1-2-V.1.01
+GSE107559,300629325,W1-1-2,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W1-1-2-D.2.01
+GSE107559,300629344,W2-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W2-1-1-D.1.01
+GSE107559,300629346,W2-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W2-1-1-D.1.01
+GSE107559,300629348,W2-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W2-1-1-D.1.01
+GSE107559,300629350,W2-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W2-1-1-F.1.01
+GSE107559,300629352,W2-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W2-1-1-F.1.01
+GSE107559,300629356,W2-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W2-1-1-M.2.01
+GSE107559,300629358,W2-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W2-1-1-N.1.01
+GSE107559,300629360,W2-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W2-1-1-N.1.01
+GSE107559,300629370,W2-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W2-1-1-F.1.01
+GSE107559,300629372,W2-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W2-1-1-N.1.01
+GSE107559,300629374,W2-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W2-1-1-N.1.01
+GSE107559,300629376,W2-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W2-1-1-N.1.01
+GSE107559,300629382,W2-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W2-1-1-N.2.01
+GSE107559,300629384,W2-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W2-1-1-N.2.01
+GSE107559,300629386,W1-1-2,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W1-1-2-N.1.01
+GSE107559,300629399,W5-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W5-1-1-K.1.01
+GSE107559,300629401,W5-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W5-1-1-K.1.01
+GSE107559,300629403,W5-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W5-1-1-K.2.06
+GSE107559,300629405,W5-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W5-1-1-K.2.06
+GSE107559,300629407,W5-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W5-1-1-K.2.06
+GSE107559,300629409,W5-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W5-1-1-K.2.06
+GSE107559,300629422,W5-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W5-1-1-K.2.06
+GSE107559,300629424,W5-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W5-1-1-N.2.01
+GSE107559,300629426,W5-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W5-1-1-N.2.01
+GSE107559,300629430,W5-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W5-1-1-O.1.03
+GSE107559,300629432,W5-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W5-1-1-O.2.03
+GSE107559,300629434,W5-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W5-1-1-O.2.03
+GSE107559,300629436,W5-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W5-1-1-O.2.03
+GSE107559,301287568,W5-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W5-1-1-K.1.01
+GSE107559,301287570,W9-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W9-1-1-B.2.01
+GSE107559,301287572,W9-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W9-1-1-B.2.01
+GSE107559,301287582,W9-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W9-1-1-D.1.01
+GSE107559,301287584,W9-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W9-1-1-D.1.01
+GSE107559,301287599,W9-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W9-1-1-C.2.03
+GSE107559,301287601,W9-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W9-1-1-C.2.03
+GSE107559,301287607,W11-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W11-1-1-B.1.01
+GSE107559,301287609,W11-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W11-1-1-B.1.01
+GSE107559,301287611,W11-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W11-1-1-B.1.01
+GSE107559,301287613,W11-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W11-1-1-C.1.01
+GSE107559,301287615,W11-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W11-1-1-C.1.01
+GSE107559,301287630,W11-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W11-1-1-D.1.01
+GSE107559,301287632,W11-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W11-1-1-D.1.01
+GSE107559,301287634,W11-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W11-1-1-D.1.01
+GSE107559,301287636,W11-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W11-1-1-F.1.01
+GSE107559,301287638,W11-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W11-1-1-F.1.01
+GSE107559,301287640,W11-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W11-1-1-F.1.01
+GSE107559,301287644,W11-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W11-1-1-G.2.01
+GSE107559,301287692,W31-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W31-1-1-A.01
+GSE107559,301287698,W31-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W31-1-1-F.03
+GSE107559,301287700,W31-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W31-1-1-F.03
+GSE107559,301287704,W31-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W31-1-1-G.03
+GSE107559,301287706,W31-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W31-1-1-G.03
+GSE107559,301287708,W31-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W31-1-1-H.06
+GSE107559,301287728,W31-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W31-1-1-H.06
+GSE107559,301287730,W31-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W31-1-1-H.06
+GSE107559,301287734,W31-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W31-1-1-J.01
+GSE107559,301287736,W31-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W31-1-1-J.01
+GSE107559,301287738,W9-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W9-1-1-K.2.01
+GSE107559,301287740,W9-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W9-1-1-K.2.01
+GSE107559,301626595,W26-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W26-1-1-I.03
+GSE107559,301626597,W8-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W8-1-1-F.1.01
+GSE107559,301626599,W8-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W8-1-1-F.1.01
+GSE107559,301626601,W8-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W8-1-1-F.1.01
+GSE107559,301626603,W8-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W8-1-1-F.1.01
+GSE107559,301626605,W8-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W8-1-1-G.1.01
+GSE107559,301626607,W8-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W8-1-1-G.1.01
+GSE107559,301626609,W8-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W8-1-1-G.1.01
+GSE107559,301626679,W11-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W11-1-1-M.1.01
+GSE107559,301626681,W26-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W26-1-1-E.03
+GSE107559,301626683,W26-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W26-1-1-E.03
+GSE107559,301626685,W26-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W26-1-1-F.03
+GSE107559,301626687,W26-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W26-1-1-F.03
+GSE107559,301626689,W26-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W26-1-1-I.03
+GSE107559,301626693,W31-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W31-1-1-A.01
+GSE107559,301626695,W31-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W31-1-1-A.01
+GSE107559,302262284,W9-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W9-1-1-D.1.01
+GSE107559,302262290,W9-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W9-1-1-H.2.01
+GSE107559,302262292,W9-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W9-1-1-H.2.01
+GSE107559,302262298,W9-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W9-1-1-J.2.01
+GSE107559,302262300,W9-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W9-1-1-K.2.01
+GSE107559,302263996,W8-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W8-1-1-G.2.01
+GSE107559,302263998,W8-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W8-1-1-G.2.01
+GSE107559,302264000,W8-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W8-1-1-H.1.01
+GSE107559,302264002,W8-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W8-1-1-H.1.01
+GSE107559,302264004,W8-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W8-1-1-H.1.01
+GSE107559,302264006,W8-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W8-1-1-H.1.01
+GSE107559,302264008,W55-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W55-1-1-E.03
+GSE107559,302264010,W55-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W55-1-1-F.03
+GSE107559,303748195,W55-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W55-1-1-F.03
+GSE107559,303748199,W55-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W55-1-1-G.03
+GSE107559,303748201,W9-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W9-1-1-J.2.01
+GSE107559,303748254,W3-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-TNFAIP3,,CSCC_CTpan-TNFAIP3_W3-1-1-B.2.03
+GSE107559,303748260,W8-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-ID2,,CSCC_CT-control-ID2_W8-1-1-A.1.03
+GSE107559,303748262,W8-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-ID2,,CSCC_CTpan-ID2_W8-1-1-A.1.03
+GSE107559,303748264,W11-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-TNFAIP3,,CSCC_CT-control-TNFAIP3_W11-1-1-E.2.03
+GSE107559,303748266,W11-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-TNFAIP3,,CSCC_CTpan-TNFAIP3_W11-1-1-E.2.03
+GSE107559,303748303,W55-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W55-1-1-C.03
+GSE107559,303748305,W55-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W55-1-1-C.03
+GSE107559,303748307,W55-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W55-1-1-C.03
+GSE107559,303748309,W55-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W55-1-1-D.03
+GSE107559,303748311,W55-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W55-1-1-D.03
+GSE107559,303748315,W55-1-1,RNA-seq_FPKM,anatomic structures,IT-reference-histology,,ASTR_IT-reference-histology_W55-1-1-E.03
+GSE107559,303748317,W55-1-1,RNA-seq_FPKM,anatomic structures,LE-reference-histology,,ASTR_LE-reference-histology_W55-1-1-E.03
+GSE107559,303748328,W55-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W55-1-1-G.03
+GSE107559,303748330,W9-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-TGFBR2,,CSCC_CT-control-TGFBR2_W9-1-1-I.2.03
+GSE107559,303748332,W16-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-PI3,,CSCC_CTpan-PI3_W16-1-1-B.03
+GSE107559,303748334,W16-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-TGFBR2,,CSCC_CT-control-TGFBR2_W16-1-1-F.03
+GSE107559,303748336,W16-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-TGFBR2,,CSCC_CThbv-TGFBR2_W16-1-1-F.03
+GSE107559,303748338,W21-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-IGFBP2,,CSCC_CT-control-IGFBP2_W21-1-1-E.03
+GSE107559,303748340,W21-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-IGFBP2,,CSCC_CT-IGFBP2_W21-1-1-E.03
+GSE107559,303748342,W36-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-TNFAIP3,,CSCC_CT-control-TNFAIP3_W36-1-1-E.03
+GSE107559,303748344,W36-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-TNFAIP3,,CSCC_CTpnz-TNFAIP3_W36-1-1-E.03
+GSE107559,304357512,W16-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PI3,,CSCC_CT-control-PI3_W16-1-1-B.03
+GSE107559,304357514,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-ID2,,CSCC_CTpan-ID2_W53-1-1-B.03
+GSE107559,304357516,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-MET,,CSCC_CT-MET_W53-1-1-B.03
+GSE107559,304357518,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-MET-ID2,,CSCC_CT-control-MET-ID2_W53-1-1-B.03
+GSE107559,304357520,W12-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-ID2,,CSCC_CTpan-ID2_W12-1-1-D.2.05
+GSE107559,304357522,W12-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PI3,,CSCC_CTpnz-PI3_W12-1-1-D.2.05
+GSE107559,304357555,W32-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W32-1-1-E.03
+GSE107559,304357557,W32-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W32-1-1-E.03
+GSE107559,304357559,W32-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W32-1-1-E.03
+GSE107559,304357561,W40-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PDPN,,CSCC_CT-control-PDPN_W40-1-1-I.03
+GSE107559,304357563,W40-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-PDPN,,CSCC_CT-PDPN_W40-1-1-I.03
+GSE107559,304357565,W19-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-TGFBR2,,CSCC_CT-control-TGFBR2_W19-1-1-B.03
+GSE107559,304357567,W19-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-TGFBR2,,CSCC_CThbv-TGFBR2_W19-1-1-B.03
+GSE107559,304357569,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-MET,,CSCC_CT-MET_W53-1-1-A.03
+GSE107559,304357571,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-TGFBR2,,CSCC_CThbv-TGFBR2_W53-1-1-A.03
+GSE107559,304357587,W29-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTmvp-TGFBR2,,CSCC_CTmvp-TGFBR2_W29-1-1-B.03
+GSE107559,304357589,W29-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-POSTN-TGFBR2,,CSCC_CT-control-POSTN-TGFBR2_W29-1-1-B.03
+GSE107559,304357591,W2-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PDPN,,CSCC_CT-control-PDPN_W2-1-1-K.2.03
+GSE107559,304357593,W2-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-PDPN,,CSCC_CTpan-PDPN_W2-1-1-K.2.03
+GSE107559,304357595,W3-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-POSTN,,CSCC_CT-control-POSTN_W3-1-1-C.2.03
+GSE107559,304357597,W3-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-POSTN,,CSCC_CThbv-POSTN_W3-1-1-C.2.03
+GSE107559,304357599,W4-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-TNFAIP3,,CSCC_CT-control-TNFAIP3_W4-1-1-C.2.03
+GSE107559,304357601,W4-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-TNFAIP3,,CSCC_CTpnz-TNFAIP3_W4-1-1-C.2.03
+GSE107559,304357603,W16-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-ITGA6,,CSCC_CT-control-ITGA6_W16-1-1-D.03
+GSE107559,304477571,W16-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTmvp-ITGA6,,CSCC_CTmvp-ITGA6_W16-1-1-D.03
+GSE107559,304477573,W28-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-ID1,,CSCC_CT-control-ID1_W28-1-1-A.03
+GSE107559,304477575,W28-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-ID1,,CSCC_CT-ID1_W28-1-1-A.03
+GSE107559,304477577,W29-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PROM1,,CSCC_CT-control-PROM1_W29-1-1-F.03
+GSE107559,304477579,W29-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PROM1,,CSCC_CTpnz-PROM1_W29-1-1-F.03
+GSE107559,304477581,W33-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-DANCR,,CSCC_CT-control-DANCR_W33-1-1-L.03
+GSE107559,304477583,W33-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-DANCR,,CSCC_CThbv-DANCR_W33-1-1-L.03
+GSE107559,304703655,W39-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-TNFAIP3,,CSCC_CT-control-TNFAIP3_W39-1-1-O.03
+GSE107559,304703657,W39-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-TNFAIP3,,CSCC_CTpnz-TNFAIP3_W39-1-1-O.03
+GSE107559,304703661,W42-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-DANCR,,CSCC_CT-DANCR_W42-1-1-G.03
+GSE107559,304703663,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-MET-TGFBR2,,CSCC_CT-control-MET-TGFBR2_W53-1-1-A.03
+GSE107559,304950249,W12-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PI3-ID2,,CSCC_CT-control-PI3-ID2_W12-1-1-D.2.05
+GSE107559,304950259,W43-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-POSTN,,CSCC_CT-POSTN_W43-1-1-J.03
+GSE107559,304950261,W43-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-POSTN-PI3,,CSCC_CT-control-POSTN-PI3_W43-1-1-J.03
+GSE107559,304950263,W7-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-ID1,,CSCC_CT-ID1_W7-1-1-A.2.03
+GSE107559,304950265,W7-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-PDPN,,CSCC_CTpan-PDPN_W7-1-1-A.2.03
+GSE107559,304950286,W32-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W32-1-1-A.01
+GSE107559,304950288,W32-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W32-1-1-A.01
+GSE107559,304950290,W32-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W32-1-1-A.01
+GSE107559,304950292,W32-1-1,RNA-seq_FPKM,anatomic structures,CT-reference-histology,,ASTR_CT-reference-histology_W32-1-1-B.01
+GSE107559,304950294,W32-1-1,RNA-seq_FPKM,anatomic structures,CTpan-reference-histology,,ASTR_CTpan-reference-histology_W32-1-1-B.01
+GSE107559,304950296,W32-1-1,RNA-seq_FPKM,anatomic structures,CTmvp-reference-histology,,ASTR_CTmvp-reference-histology_W32-1-1-B.01
+GSE107559,304950300,W22-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-TGFBR2,,CSCC_CT-control-TGFBR2_W22-1-1-F.03
+GSE107559,304950302,W22-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-TGFBR2,,CSCC_CThbv-TGFBR2_W22-1-1-F.03
+GSE107559,304950322,W1-1-2,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PDPN,,CSCC_CTpnz-PDPN_W1-1-2-E.1.03
+GSE107559,304950324,W1-1-2,RNA-seq_FPKM,cancer stem cell clusters,CThbv-TGFBR2,,CSCC_CThbv-TGFBR2_W1-1-2-E.1.03
+GSE107559,304950326,W1-1-2,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PDPN-TGFBR2,,CSCC_CT-control-PDPN-TGFBR2_W1-1-2-E.1.03
+GSE107559,304950328,W48-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-ID1,,CSCC_CTpnz-ID1_W48-1-1-M.03
+GSE107559,304950330,W48-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-TGFBR2,,CSCC_CThbv-TGFBR2_W48-1-1-M.03
+GSE107559,304950336,W29-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-POSTN,,CSCC_CThbv-POSTN_W29-1-1-B.03
+GSE107559,304950370,W20-2-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PDGFRA,,CSCC_CT-control-PDGFRA_W20-2-1-H.03
+GSE107559,304950372,W20-2-1,RNA-seq_FPKM,cancer stem cell clusters,CT-PDGFRA,,CSCC_CT-PDGFRA_W20-2-1-H.03
+GSE107559,304950374,W20-2-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PROM1,,CSCC_CT-control-PROM1_W20-2-1-I.03
+GSE107559,304950376,W20-2-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-PROM1,,CSCC_CTpan-PROM1_W20-2-1-I.03
+GSE107559,304950380,W27-2-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PDPN-HIF1A,,CSCC_CT-control-PDPN-HIF1A_W27-2-1-I.03
+GSE107559,304950405,W20-2-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-POSTN,,CSCC_CT-control-POSTN_W20-2-1-L.03
+GSE107559,304950407,W20-2-1,RNA-seq_FPKM,cancer stem cell clusters,CT-POSTN,,CSCC_CT-POSTN_W20-2-1-L.03
+GSE107559,304950409,W54-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-DANCR,,CSCC_CT-control-DANCR_W54-1-1-C.03
+GSE107559,304950411,W54-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-DANCR,,CSCC_CT-DANCR_W54-1-1-C.03
+GSE107559,304950415,W43-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PI3,,CSCC_CTpnz-PI3_W43-1-1-J.03
+GSE107559,305272792,W34-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-POSTN-TGFBR2,,CSCC_CT-control-POSTN-TGFBR2_W34-1-1-G.03
+GSE107559,305272794,W34-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-POSTN,,CSCC_CT-POSTN_W34-1-1-G.03
+GSE107559,305272796,W34-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-TGFBR2,,CSCC_CThbv-TGFBR2_W34-1-1-G.03
+GSE107559,305272798,W40-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-ID1-POSTN,,CSCC_CT-control-ID1-POSTN_W40-1-1-J.03
+GSE107559,305272800,W42-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PDPN,,CSCC_CTpnz-PDPN_W42-1-1-J.03
+GSE107559,305272802,W42-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-PI3,,CSCC_CTpan-PI3_W42-1-1-J.03
+GSE107559,305272808,W27-2-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-MYC,,CSCC_CTpan-MYC_W27-2-1-D.03
+GSE107559,305272986,W42-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PDPN-PI3,,CSCC_CT-control-PDPN-PI3_W42-1-1-J.03
+GSE107559,305272988,W27-2-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-MYC,,CSCC_CT-control-MYC_W27-2-1-D.03
+GSE107559,305272990,W40-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-ID1,,CSCC_CT-ID1_W40-1-1-J.03
+GSE107559,305272992,W40-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-POSTN,,CSCC_CThbv-POSTN_W40-1-1-J.03
+GSE107559,305272994,W22-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PI3-MYC,,CSCC_CT-control-PI3-MYC_W22-1-1-H.03
+GSE107559,305272996,W22-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-MYC,,CSCC_CTpan-MYC_W22-1-1-H.03
+GSE107559,305272998,W22-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PI3,,CSCC_CTpnz-PI3_W22-1-1-H.03
+GSE107559,305273000,W31-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-IGFBP2-CD44-TGFBR2,,CSCC_CT-control-IGFBP2-CD44-TGFBR2_W31-1-1-E.03
+GSE107559,305273026,W31-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-CD44,,CSCC_CT-CD44_W31-1-1-E.03
+GSE107559,305273028,W31-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-IGFBP2,,CSCC_CT-IGFBP2_W31-1-1-E.03
+GSE107559,305273030,W31-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTmvp-TGFBR2,,CSCC_CTmvp-TGFBR2_W31-1-1-E.03
+GSE107559,305273032,W34-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PI3-NOS2-TNFAIP3,,CSCC_CT-control-PI3-NOS2-TNFAIP3_W34-1-1-D.03
+GSE107559,305273034,W34-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-NOS2,,CSCC_CT-NOS2_W34-1-1-D.03
+GSE107559,305273036,W34-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PI3,,CSCC_CTpnz-PI3_W34-1-1-D.03
+GSE107559,305273038,W34-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-TNFAIP3,,CSCC_CTpan-TNFAIP3_W34-1-1-D.03
+GSE107559,305273040,W6-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PI3-TGFBR2,,CSCC_CT-control-PI3-TGFBR2_W6-1-1-C.2.06
+GSE107559,305273042,W6-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PI3,,CSCC_CTpnz-PI3_W6-1-1-C.2.06
+GSE107559,305405290,W13-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-POSTN,,CSCC_CThbv-POSTN_W13-1-1-A.03
+GSE107559,305405292,W29-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-CD44-MYC,,CSCC_CT-control-CD44-MYC_W29-1-1-G.03
+GSE107559,305405294,W29-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-CD44,,CSCC_CTpnz-CD44_W29-1-1-G.03
+GSE107559,305405296,W29-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-MYC,,CSCC_CTpnz-MYC_W29-1-1-G.03
+GSE107559,305405298,W43-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-DANCR-IGFBP2,,CSCC_CT-control-DANCR-IGFBP2_W43-1-1-I.03
+GSE107559,305405300,W43-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-DANCR,,CSCC_CTpnz-DANCR_W43-1-1-I.03
+GSE107559,305405302,W43-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-IGFBP2,,CSCC_CThbv-IGFBP2_W43-1-1-I.03
+GSE107559,305405304,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-NOS2,,CSCC_CT-control-NOS2_W53-1-1-C.03
+GSE107559,305405306,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-NOS2,,CSCC_CT-NOS2_W53-1-1-C.03
+GSE107559,305461068,W6-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-TGFBR2,,CSCC_CThbv-TGFBR2_W6-1-1-C.2.06
+GSE107559,305461070,W54-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PROM1-HIF1A,,CSCC_CT-control-PROM1-HIF1A_W54-1-1-F.03
+GSE107559,305461072,W54-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PROM1,,CSCC_CTpnz-PROM1_W54-1-1-F.03
+GSE107559,305461074,W54-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-HIF1A,,CSCC_CThbv-HIF1A_W54-1-1-F.03
+GSE107559,305461076,W22-2-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PDPN-PI3,,CSCC_CT-control-PDPN-PI3_W22-2-1-A.03
+GSE107559,305461078,W22-2-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PDPN,,CSCC_CTpnz-PDPN_W22-2-1-A.03
+GSE107559,305461082,W13-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-POSTN-IGFBP2,,CSCC_CT-control-POSTN-IGFBP2_W13-1-1-A.03
+GSE107559,305461084,W13-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-IGFBP2,,CSCC_CThbv-IGFBP2_W13-1-1-A.03
+GSE107559,305461103,W21-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PI3,,CSCC_CT-control-PI3_W21-1-1-B.06
+GSE107559,305461105,W21-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PI3,,CSCC_CTpnz-PI3_W21-1-1-B.06
+GSE107559,305461107,W10-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PI3-IGFBP2,,CSCC_CT-control-PI3-IGFBP2_W10-1-1-I.2.03
+GSE107559,305461109,W12-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-PI3,,CSCC_CT-PI3_W12-1-1-D.2.05
+GSE107559,305461111,W27-2-1,RNA-seq_FPKM,cancer stem cell clusters,CT-HIF1A,,CSCC_CT-HIF1A_W27-2-1-I.03
+GSE107559,305461113,W27-2-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-PDPN,,CSCC_CTpan-PDPN_W27-2-1-I.03
+GSE107559,305461115,W42-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-DANCR,,CSCC_CT-control-DANCR_W42-1-1-G.03
+GSE107559,305461117,W22-2-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PI3,,CSCC_CTpnz-PI3_W22-2-1-A.03
+GSE107559,305461119,W7-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-ID1-PDPN,,CSCC_CT-control-ID1-PDPN_W7-1-1-A.2.03
+GSE107559,305952554,W4-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PI3,,CSCC_CT-control-PI3_W4-1-1-A.1.03
+GSE107559,305952556,W4-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PI3,,CSCC_CTpnz-PI3_W4-1-1-A.1.03
+GSE107559,305952558,W4-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-CD44,,CSCC_CT-control-CD44_W4-1-1-B.1.03
+GSE107559,305952560,W4-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-CD44,,CSCC_CT-CD44_W4-1-1-B.1.03
+GSE107559,305952562,W10-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-IGFBP2,,CSCC_CTpnz-IGFBP2_W10-1-1-I.2.03
+GSE107559,305952564,W10-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-PI3,,CSCC_CT-PI3_W10-1-1-I.2.03
+GSE107559,305952566,W33-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-ID1-ITGA6,,CSCC_CT-control-ID1-ITGA6_W33-1-1-F.03
+GSE107559,305952568,W33-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-ID1,,CSCC_CTpnz-ID1_W33-1-1-F.03
+GSE107559,305952570,W33-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-ITGA6,,CSCC_CThbv-ITGA6_W33-1-1-F.03
+GSE107559,306124406,W28-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-HIF1A,,CSCC_CT-control-HIF1A_W28-1-1-N.03
+GSE107559,306124408,W28-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-HIF1A,,CSCC_CT-HIF1A_W28-1-1-N.03
+GSE107559,306124412,W32-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-ID2,,CSCC_CTpan-ID2_W32-1-1-E.04
+GSE107559,306124414,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-POSTN,,CSCC_CT-control-POSTN_W53-1-1-E.03
+GSE107559,306124416,W53-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-POSTN,,CSCC_CThbv-POSTN_W53-1-1-E.03
+GSE107559,306124418,W3-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PDPN,,CSCC_CT-control-PDPN_W3-1-1-E.1.04
+GSE107559,306124420,W3-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PDPN,,CSCC_CTpnz-PDPN_W3-1-1-E.1.04
+GSE107559,306124422,W9-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PROM1-POSTN,,CSCC_CT-control-PROM1-POSTN_W9-1-1-C.2.04
+GSE107559,306124448,W9-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-POSTN,,CSCC_CThbv-POSTN_W9-1-1-C.2.04
+GSE107559,306124450,W9-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpan-PROM1,,CSCC_CTpan-PROM1_W9-1-1-C.2.04
+GSE107559,306124452,W10-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-PROM1-TNFAIP3-POSTN,,CSCC_CT-control-PROM1-TNFAIP3-POSTN_W10-1-1-E.2.03
+GSE107559,306124454,W10-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-POSTN,,CSCC_CThbv-POSTN_W10-1-1-E.2.03
+GSE107559,306124456,W10-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PROM1,,CSCC_CTpnz-PROM1_W10-1-1-E.2.03
+GSE107559,306124458,W10-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-TNFAIP3,,CSCC_CTpnz-TNFAIP3_W10-1-1-E.2.03
+GSE107559,306124460,W38-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-CD44-PROM1-ITGA6,,CSCC_CT-control-CD44-PROM1-ITGA6_W38-1-1-I.03
+GSE107559,306124462,W38-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-CD44,,CSCC_CThbv-CD44_W38-1-1-I.03
+GSE107559,306124482,W38-1-1,RNA-seq_FPKM,cancer stem cell clusters,CTpnz-PROM1,,CSCC_CTpnz-PROM1_W38-1-1-I.03
+GSE107559,306124484,W38-1-1,RNA-seq_FPKM,cancer stem cell clusters,CThbv-ITGA6,,CSCC_CThbv-ITGA6_W38-1-1-I.03
+GSE107559,306124486,W3-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-TNFAIP3,,CSCC_CT-control-TNFAIP3_W3-1-1-B.2.03
+GSE107559,306124488,W48-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-ID1-TGFBR2,,CSCC_CT-control-ID1-TGFBR2_W48-1-1-M.03
+GSE107559,306124511,W32-1-1,RNA-seq_FPKM,cancer stem cell clusters,CT-control-ID2,,CSCC_CT-control-ID2_W32-1-1-E.04

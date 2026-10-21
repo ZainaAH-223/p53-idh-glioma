@@ -1,0 +1,181 @@
+======================================================================
+  TRACK B - Measured acetylation and model systems
+  CONTRACT HASH: 957cbb7d6fed
+  Your partner's script must print this SAME hash. If it does not,
+  one of the two files has been edited and your results are not
+  comparable. Reconcile before reporting anything.
+======================================================================
+
+TRACK B SELF TEST - synthetic data with planted truth
+======================================================================
+
+--- REPLICATE on planted TRUE effect (expect PASS) ---
+PART 1 - Selective loss of acetylation-dependent p53 output
+======================================================================
+cohort: SYNTHETIC_REPLICATION
+
+  expression: 328 genes x 400 samples
+  mutations (status table): 400 samples; TP53 mut 140, IDH1 mut 152, IDH2 mut 0
+  clinical: 400 samples x 3 fields
+  canonical module: 6/6 genes used ['CDKN1A', 'MDM2', 'BAX', 'BBC3', 'PMAIP1', 'GADD45A']
+  metabolic module: 5/6 genes used ['SLC7A11', 'TIGAR', 'GLS2', 'SESN1', 'SESN2']; missing ['C12orf5']
+  proliferation: 9/9 genes used ['MKI67', 'PCNA', 'TOP2A', 'MCM2', 'MCM3', 'MCM7', 'RRM2', 'TYMS', 'CCNB1']
+  neuronal content: 8/8 genes used ['SNAP25', 'SYT1', 'RBFOX3', 'NEFL', 'NEFM', 'SYN1', 'GAD1', 'SLC17A7']
+
+samples with expression AND mutation calls: n = 400
+  IDH-mutant 152 | IDH-wild-type 248
+  TP53-mutant 140 | TP53-wild-type 260
+  TP53 x IDH contingency (rows TP53, cols IDH):
+    IDH_mut     0   1
+    TP53_mut         
+    0         181  79
+    1          67  73
+  co-occurrence odds ratio 2.50, p = 2.42e-05 (collinearity is a property of glioma, not an artefact)
+  clinical covariates available: ['age', 'sex_M', 'grade']
+  covariates in the model: ['age', 'sex_M', 'grade', 'proliferation', 'neuronal']
+
+PRIMARY ANALYSIS - restricted to TP53-WILD-TYPE tumours, n = 260
+  (in a TP53-mutant tumour p53 output is low because p53 is broken;
+   the functional claim only means anything where TP53 is intact)
+  TP53-WT, canonical module          IDH effect -0.524 [-0.637, -0.410]  p = 1.77e-19  n=260
+  TP53-WT, metabolic module          IDH effect -0.046 [-0.199, +0.106]  p = 0.552  n=260
+  all samples, canonical module      IDH effect -0.551 [-0.703, -0.400]  p = 9.7e-13  n=400
+  all samples, metabolic module      IDH effect -0.186 [-0.338, -0.034]  p = 0.0162  n=400
+
+SELECTIVE-LOSS TEST - IDH x module interaction
+  Note: 'one module is significant and the other is not' is NOT evidence
+  of a difference between them. The interaction term below IS the claim.
+  interaction (canonical vs metabolic) = -0.596 (SE 0.077), p = 8.18e-15, 260 samples
+  a NEGATIVE interaction means IDH mutation lowers the canonical
+  module MORE than the metabolic one - the selective-loss claim
+
+================ GATE P1 ================
+P1.1 canonical module lower in IDH-mut, TP53-WT, adjusted : PASS
+P1.2 IDH x module interaction negative and significant    : PASS  <- THE SELECTIVE-LOSS CLAIM
+P1.3 effect size |beta| >= 0.20                           : PASS
+P1.4 canonical effect exceeds metabolic effect            : PASS
+VERDICT: PASS - selective loss supported in this cohort; replicate before claiming
+=========================================
+
+REMINDER on interpretation: TP53 and IDH are collinear in glioma and IDH status is near-collinear with the glioma CpG-island methylator phenotype. This design cannot separate 'IDH mutation does this' from 'the methylation programme that accompanies it does this'. Say so.
+
+written to /sessions/rcw-01x4m1wjptbncgjcceq3s37p/mnt/Documents/ChatGPT/Mol-Omics-Project 3/week5/track_b/selftest_out/replicate/
+
+--- MEDIATION on measured acetylation ---
+    (planted truth: IDH acts on acetylation and on p53 output as two
+     PARALLEL effects, with no causal link. Any apparent mediation
+     here is the known limitation, not a real mediated path.)
+MEDIATION - does measured acetylation carry the IDH effect?
+======================================================================
+Route A says IDH acts on canonical p53 output THROUGH acetylation.
+You hold the only data that can test this with acetylation actually
+measured rather than inferred.
+
+  expression: 328 genes x 400 samples
+  mutations (status table): 400 samples; TP53 mut 140, IDH1 mut 152, IDH2 mut 0
+  canonical module: 6/6 genes used ['CDKN1A', 'MDM2', 'BAX', 'BBC3', 'PMAIP1', 'GADD45A']
+  metabolic module: 5/6 genes used ['SLC7A11', 'TIGAR', 'GLS2', 'SESN1', 'SESN2']; missing ['C12orf5']
+  proliferation: 9/9 genes used ['MKI67', 'PCNA', 'TOP2A', 'MCM2', 'MCM3', 'MCM7', 'RRM2', 'TYMS', 'CCNB1']
+  neuronal content: 8/8 genes used ['SNAP25', 'SYT1', 'RBFOX3', 'NEFL', 'NEFM', 'SYN1', 'GAD1', 'SLC17A7']
+  TP53-wild-type tumours: n = 260
+  of which IDH-mutant: 79
+  acetylome: 200 features x 400 samples, 260 matching our cohort
+  acetylation sites: 200 total, 100 histone
+  tumours with both: n = 260
+
+TP53 SITE CHECK - is p53's own acetylation measured here at all?
+  TP53 acetyl-lysine sites found: 0
+  none, as expected. Every acetylation claim stays an inference.
+  IDH -> acetyl_global -> canonical (n=260)
+    total effect of IDH_mut      -0.507
+    direct effect (mediator in)     -0.343  p = 0.00236
+    indirect via acetyl_global      -0.164 [-0.352, +0.080]
+    proportion mediated             32%
+    CAUTION: mediation analysis ASSUMES the mediator sits causally
+    between exposure and outcome. A variable that is merely a PARALLEL
+    consequence of IDH mutation will also report apparent mediation.
+    Cross-sectional data cannot tell the two apart - say so.
+  IDH -> acetyl_histone -> canonical (n=260)
+    total effect of IDH_mut      -0.507
+    direct effect (mediator in)     -0.461  p = 3.04e-06
+    indirect via acetyl_histone     -0.046 [-0.189, +0.154]
+    proportion mediated             9%
+    CAUTION: mediation analysis ASSUMES the mediator sits causally
+    between exposure and outcome. A variable that is merely a PARALLEL
+    consequence of IDH mutation will also report apparent mediation.
+    Cross-sectional data cannot tell the two apart - say so.
+
+written to /sessions/rcw-01x4m1wjptbncgjcceq3s37p/mnt/Documents/ChatGPT/Mol-Omics-Project 3/week5/track_b/selftest_out/mediation/
+
+--- PART 2 on planted TRUE drug effect (expect PASS) ---
+PART 2 - Does low canonical p53 output predict HDACi sensitivity?
+======================================================================
+  expression: 328 genes x 500 samples
+  mutations (status table): 500 samples; TP53 mut 252
+  drug table: 500 lines x 6 compounds
+  canonical module: 6/6 genes used ['CDKN1A', 'MDM2', 'BAX', 'BBC3', 'PMAIP1', 'GADD45A']
+  metabolic module: 5/6 genes used ['SLC7A11', 'TIGAR', 'GLS2', 'SESN1', 'SESN2']; missing ['C12orf5']
+  proliferation: 9/9 genes used ['MKI67', 'PCNA', 'TOP2A', 'MCM2', 'MCM3', 'MCM7', 'RRM2', 'TYMS', 'CCNB1']
+  neuronal content: 8/8 genes used ['SNAP25', 'SYT1', 'RBFOX3', 'NEFL', 'NEFM', 'SYN1', 'GAD1', 'SLC17A7']
+
+lines with expression + mutations + drug response: n = 500
+  lineage covariate: 4 groups (groups under 10 lines merged into OTHER)
+  HDAC inhibitors found: 3 ['vorinostat', 'panobinostat', 'entinostat']
+  negative-control drugs found: 3 ['cisplatin', 'paclitaxel', 'gemcitabine']
+
+PRIMARY: TP53-wild-type lines only, n = 248
+  (a TP53-mutant line has low canonical output trivially; without this
+   restriction the test silently becomes 'are TP53-mutant lines more
+   HDACi-sensitive', a different and already-studied question)
+
+12 tests, one BH correction across all of them
+
+================ GATE D ================
+D1 canonical module predicts >=1 HDACi at q<0.05 : PASS (3 of 3)
+D2 direction = lower output, greater sensitivity : PASS
+D3 canonical effect > metabolic effect (module)  : PASS
+D4 HDACi effect > control-drug effect (drug)     : PASS
+VERDICT: PASS - the HDACi targeting hypothesis has cell-line support
+========================================
+
+written to /sessions/rcw-01x4m1wjptbncgjcceq3s37p/mnt/Documents/ChatGPT/Mol-Omics-Project 3/week5/track_b/selftest_out/part2/
+
+--- PART 3 on planted TRUE effect (expect PASS) ---
+PART 3 - Does perturbing mutant IDH move the canonical module specifically?
+======================================================================
+Design: paired/grouped comparison of treated vs untreated (or IDHmut vs
+IDH-WT isogenic) samples. The claim is NOT that p53 output rises - it is
+that the CANONICAL module moves MORE than the METABOLIC module.
+
+  expression: 328 genes x 32 samples
+  group column: 'group' -> {'vehicle': np.int64(16), 'IDHi': np.int64(16)}
+  canonical module: 6/6 genes used ['CDKN1A', 'MDM2', 'BAX', 'BBC3', 'PMAIP1', 'GADD45A']
+  metabolic module: 5/6 genes used ['SLC7A11', 'TIGAR', 'GLS2', 'SESN1', 'SESN2']; missing ['C12orf5']
+  proliferation: 9/9 genes used ['MKI67', 'PCNA', 'TOP2A', 'MCM2', 'MCM3', 'MCM7', 'RRM2', 'TYMS', 'CCNB1']
+  neuronal content: 8/8 genes used ['SNAP25', 'SYT1', 'RBFOX3', 'NEFL', 'NEFM', 'SYN1', 'GAD1', 'SLC17A7']
+
+samples matched to the design: n = 32
+  comparison: IDHi vs vehicle (reference)
+  n per group: {'vehicle': np.int64(16), 'IDHi': np.int64(16)}
+  canonical  difference +0.969 (d = +2.48), p = 9.48e-08, q = 1.9e-07
+  metabolic  difference -0.119 (d = -0.29), p = 0.426, q = 0.426
+
+  group x module interaction = +1.088, p = 4.88e-09  <- the selectivity claim
+
+================ GATE T ================
+T1 canonical module moves (q<0.05)        : PASS
+T2 group x module interaction significant : PASS
+T3 canonical moves more than metabolic    : PASS
+VERDICT: PASS - perturbing IDH moves the canonical module specifically
+========================================
+
+Claim limit: a public perturbation series is usually small and from one laboratory. A pass here supports the direction of the Part 1 finding; it does not establish the mechanism in patients.
+
+written to /sessions/rcw-01x4m1wjptbncgjcceq3s37p/mnt/Documents/ChatGPT/Mol-Omics-Project 3/week5/track_b/selftest_out/part3/
+
+======================================================================
+TRACK B SELF TEST COMPLETE. Confirm above:
+  replicate -> VERDICT: PASS
+  part2     -> VERDICT: PASS
+  part3     -> VERDICT: PASS
+If any of those is wrong, do not run on real data.

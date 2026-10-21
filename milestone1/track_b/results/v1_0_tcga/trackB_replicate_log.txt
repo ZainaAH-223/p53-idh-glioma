@@ -1,0 +1,58 @@
+======================================================================
+  TRACK B - Measured acetylation and model systems
+  CONTRACT HASH: 957cbb7d6fed
+  Your partner's script must print this SAME hash. If it does not,
+  one of the two files has been edited and your results are not
+  comparable. Reconcile before reporting anything.
+======================================================================
+
+PART 1 - Selective loss of acetylation-dependent p53 output
+======================================================================
+cohort: TCGA_GBMLGG
+
+  expression: 20118 genes x 669 samples
+  mutations (status table): 799 samples; TP53 mut 331, IDH1 mut 415, IDH2 mut 20
+  clinical: 1110 samples x 3 fields
+  canonical module: 6/6 genes used ['CDKN1A', 'MDM2', 'BAX', 'BBC3', 'PMAIP1', 'GADD45A']
+  metabolic module: 4/6 genes used ['SLC7A11', 'GLS2', 'SESN1', 'SESN2']; missing ['TIGAR', 'C12orf5']
+  proliferation: 9/9 genes used ['MKI67', 'PCNA', 'TOP2A', 'MCM2', 'MCM3', 'MCM7', 'RRM2', 'TYMS', 'CCNB1']
+  neuronal content: 7/8 genes used ['SNAP25', 'SYT1', 'NEFL', 'NEFM', 'SYN1', 'GAD1', 'SLC17A7']; missing ['RBFOX3']
+
+samples with expression AND mutation calls: n = 657
+  IDH-mutant 429 | IDH-wild-type 228
+  TP53-mutant 296 | TP53-wild-type 361
+  TP53 x IDH contingency (rows TP53, cols IDH):
+    IDH_mut     0    1
+    TP53_mut          
+    0         177  184
+    1          51  245
+  co-occurrence odds ratio 4.62, p = 4.26e-18 (collinearity is a property of glioma, not an artefact)
+  clinical covariates available: ['age', 'sex_M', 'grade']
+  covariates in the model: ['age', 'sex_M', 'grade', 'proliferation', 'neuronal']
+
+PRIMARY ANALYSIS - restricted to TP53-WILD-TYPE tumours, n = 361
+  (in a TP53-mutant tumour p53 output is low because p53 is broken;
+   the functional claim only means anything where TP53 is intact)
+  TP53-WT, canonical module          IDH effect -0.379 [-0.524, -0.234]  p = 2.91e-07  n=359
+  TP53-WT, metabolic module          IDH effect -0.301 [-0.428, -0.174]  p = 3.65e-06  n=359
+  all samples, canonical module      IDH effect -0.506 [-0.637, -0.374]  p = 5.45e-14  n=654
+  all samples, metabolic module      IDH effect -0.277 [-0.386, -0.168]  p = 6.23e-07  n=654
+
+SELECTIVE-LOSS TEST - IDH x module interaction
+  Note: 'one module is significant and the other is not' is NOT evidence
+  of a difference between them. The interaction term below IS the claim.
+  interaction (canonical vs metabolic) = -0.837 (SE 0.079), p = 2.8e-26, 359 samples
+  a NEGATIVE interaction means IDH mutation lowers the canonical
+  module MORE than the metabolic one - the selective-loss claim
+
+================ GATE P1 ================
+P1.1 canonical module lower in IDH-mut, TP53-WT, adjusted : PASS
+P1.2 IDH x module interaction negative and significant    : PASS  <- THE SELECTIVE-LOSS CLAIM
+P1.3 effect size |beta| >= 0.20                           : PASS
+P1.4 canonical effect exceeds metabolic effect            : PASS
+VERDICT: PASS - selective loss supported in this cohort; replicate before claiming
+=========================================
+
+REMINDER on interpretation: TP53 and IDH are collinear in glioma and IDH status is near-collinear with the glioma CpG-island methylator phenotype. This design cannot separate 'IDH mutation does this' from 'the methylation programme that accompanies it does this'. Say so.
+
+written to /sessions/rcw-01x4m1wjptbncgjcceq3s37p/mnt/Documents/MBZUAI/CBIO7102/p53-idh-glioma/milestone1/track_b/results/v1_0_tcga/

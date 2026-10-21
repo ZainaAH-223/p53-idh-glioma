@@ -1,0 +1,13 @@
+Week 5 acquisition/build summary
+CPTAC matched acetylome + metabolome: 75 GBM tumor cases; 15027 acetylsite features plus 134 measured metabolites.
+CPTAC source coverage: 100 tumor cases in acetylome, 87 measured sample columns in metabolomics, 75 overlapping cases retained in the matched matrix.
+CPTAC source acetylation values are PDC TMT log ratios; metabolite values are kept in source scale (PNNL v4.0).
+ST005093: 91 sample factor records; 377 measured features in the generated matrix.
+ST005089: 91 sample factor records; 186 measured features in the generated matrix.
+MSKCC 2019: 1004 samples from 924 patients in the cBioPortal sample table.
+Ivy GAP: 270 anatomically resolved RNA-seq samples in the sample key.
+Combined cohort sample index: 1531 rows, with sample IDs scoped by study.
+CPTAC matched matrix joins on the PDC case ID from the aliquot map; no cross-cohort patient matching is assumed.
+MSKCC 2019 archive contains clinical, somatic mutation, copy-number, and structural-variant data; public cBioPortal metadata reports zero RNA-seq samples.
+Ivy GAP processed FPKM matrix and sample/gene key files are downloaded separately; the GEO series matrix is metadata, not the expression matrix.
+GLASS files require a signed-in Synapse account for file download. Visium Dryad metadata is local, but its archive is multi-gigabyte and is not downloaded in this package.

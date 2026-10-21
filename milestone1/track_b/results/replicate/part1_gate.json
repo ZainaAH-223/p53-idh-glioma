@@ -1,0 +1,47 @@
+{
+  "cohort": "CPTAC_GBM",
+  "n_total": 98,
+  "n_TP53wt": 79,
+  "n_IDHmut": 4,
+  "tp53_idh_odds_ratio": 4.529411764705882,
+  "modules": {
+    "canonical_genes_used": [
+      "CDKN1A",
+      "MDM2",
+      "BAX",
+      "BBC3",
+      "PMAIP1",
+      "GADD45A"
+    ],
+    "canonical_genes_missing": [],
+    "metabolic_genes_used": [
+      "SLC7A11",
+      "GLS2",
+      "SESN1",
+      "SESN2"
+    ],
+    "metabolic_genes_missing": [
+      "TIGAR",
+      "C12orf5"
+    ]
+  },
+  "covariates": [
+    "age",
+    "sex_M",
+    "proliferation",
+    "neuronal"
+  ],
+  "interaction": {
+    "term": "IDH_mut:C(module, Treatment('metabolic'))[T.canonical]",
+    "beta": -1.2376247285521258,
+    "se": 0.7149521397852846,
+    "p": 0.08344114409759246,
+    "n_obs": 158,
+    "n_samples": 79
+  },
+  "P1_1": false,
+  "P1_2": false,
+  "P1_3": true,
+  "P1_4": true,
+  "verdict": "FAIL - no adjusted canonical deficit in this cohort"
+}

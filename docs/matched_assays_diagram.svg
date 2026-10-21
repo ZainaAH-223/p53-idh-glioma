@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">How CPTAC acetylome and metabolome were matched</title>
+  <desc id="desc">Acetylome aliquot measurements map to participant case IDs. Duplicate aliquots within a case and feature are averaged. Metabolomics measurements keyed by case ID are inner joined, retaining 75 shared tumor cases.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#52627a"/></marker>
+    <style>
+      .title{font:700 28px system-ui,-apple-system,Segoe UI,sans-serif;fill:#182338}.sub{font:16px system-ui,-apple-system,Segoe UI,sans-serif;fill:#52627a}
+      .head{font:700 18px system-ui,-apple-system,Segoe UI,sans-serif;fill:#182338}.body{font:15px system-ui,-apple-system,Segoe UI,sans-serif;fill:#334155}.small{font:13px system-ui,-apple-system,Segoe UI,sans-serif;fill:#52627a}
+      .box{stroke-width:2;rx:18}.arrow{stroke:#52627a;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="680" fill="#f7f9fc"/>
+  <text x="60" y="62" class="title">How the 75 matched CPTAC cases were formed</text>
+  <text x="60" y="92" class="sub">The common key is the participant case ID (for example, C3N-03183).</text>
+
+  <rect x="60" y="145" width="320" height="178" class="box" fill="#eaf2ff" stroke="#7da8ef"/>
+  <text x="88" y="182" class="head">Acetylome measurements</text>
+  <text x="88" y="216" class="body">Aliquot CPT0206670004</text>
+  <text x="88" y="242" class="body">Aliquot CPT0206670005</text>
+  <text x="88" y="278" class="small">Each column measures acetylation sites</text>
+  <text x="88" y="298" class="small">for one aliquot/sample.</text>
+
+  <rect x="440" y="145" width="320" height="178" class="box" fill="#fff4df" stroke="#e7b75b"/>
+  <text x="468" y="182" class="head">Sample mapping workbook</text>
+  <text x="468" y="218" class="body">Aliquot ID → participant case ID</text>
+  <text x="468" y="248" class="body">CPT0206670004 → C3N-03183</text>
+  <text x="468" y="274" class="body">CPT0206670005 → C3N-03183</text>
+  <text x="468" y="302" class="small">Keep tumor records.</text>
+
+  <rect x="820" y="145" width="320" height="178" class="box" fill="#e8f7ef" stroke="#74bd91"/>
+  <text x="848" y="182" class="head">One acetylome row per case</text>
+  <text x="848" y="218" class="body">Case C3N-03183</text>
+  <text x="848" y="248" class="body">Same site: values from its aliquots</text>
+  <text x="848" y="278" class="body">are averaged when duplicated.</text>
+  <text x="848" y="304" class="small">Distinct sites remain distinct features.</text>
+
+  <path d="M380 234 H430" class="arrow"/><path d="M760 234 H810" class="arrow"/>
+
+  <rect x="210" y="410" width="320" height="145" class="box" fill="#f0eaff" stroke="#a68be0"/>
+  <text x="238" y="449" class="head">Metabolomics matrix</text>
+  <text x="238" y="484" class="body">Columns keyed by case ID</text>
+  <text x="238" y="514" class="body">C3N-03183, C3L-02984, …</text>
+  <text x="238" y="540" class="small">134 measured metabolite features</text>
+
+  <rect x="670" y="410" width="320" height="145" class="box" fill="#e4f5f7" stroke="#69b5c2"/>
+  <text x="698" y="449" class="head">Exact case-ID intersection</text>
+  <text x="698" y="484" class="body">Acetylome tumor cases ∩</text>
+  <text x="698" y="510" class="body">metabolomics case columns</text>
+  <text x="698" y="540" class="small">75 shared cases retained</text>
+
+  <path d="M980 323 C980 365 830 365 830 400" class="arrow"/>
+  <path d="M530 482 H660" class="arrow"/>
+  <path d="M820 323 C820 362 790 370 790 400" class="arrow"/>
+
+  <text x="60" y="625" class="small">The join does not match by gene or metabolite name; it uses the CPTAC participant case ID.</text>
+</svg>

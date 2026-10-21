@@ -1,0 +1,92 @@
+study_id,local_sample_id,sample_source,mb_sample_id,raw_data,factor_sample_source,factor_idh_status,factor_glioma_grade,factor_histology
+ST005093,1656,Glioma,SA633885,1656.raw 1656.mzML,Glioma,IDH-mutant,WHO Grade 2,Astrocytoma
+ST005093,1901,Glioma,SA633887,1901.raw 1901.mzML,Glioma,IDH-mutant,WHO Grade 2,Astrocytoma
+ST005093,2360,Glioma,SA633886,2360.raw 2360.mzML,Glioma,IDH-mutant,WHO Grade 2,Astrocytoma
+ST005093,9210,Glioma,SA633884,9210.raw 9210.mzML,Glioma,IDH-mutant,WHO Grade 2,Astrocytoma
+ST005093,2817,Glioma,SA633892,2817.raw 2817.mzML,Glioma,IDH-mutant,WHO Grade 2,Oligodendroglioma
+ST005093,3308,Glioma,SA633890,3308.raw 3308.mzML,Glioma,IDH-mutant,WHO Grade 2,Oligodendroglioma
+ST005093,6258,Glioma,SA633888,6258.raw 6258.mzML,Glioma,IDH-mutant,WHO Grade 2,Oligodendroglioma
+ST005093,9566,Glioma,SA633891,9566.raw 9566.mzML,Glioma,IDH-mutant,WHO Grade 2,Oligodendroglioma
+ST005093,9882,Glioma,SA633889,9882.raw 9882.mzML,Glioma,IDH-mutant,WHO Grade 2,Oligodendroglioma
+ST005093,2142,Glioma,SA633895,2142.raw 2142.mzML,Glioma,IDH-mutant,WHO Grade 3,Astrocytoma
+ST005093,2963,Glioma,SA633897,2963.raw 2963.mzML,Glioma,IDH-mutant,WHO Grade 3,Astrocytoma
+ST005093,4161,Glioma,SA633900,4161.raw 4161.mzML,Glioma,IDH-mutant,WHO Grade 3,Astrocytoma
+ST005093,4727,Glioma,SA633894,4727.raw 4727.mzML,Glioma,IDH-mutant,WHO Grade 3,Astrocytoma
+ST005093,6190,Glioma,SA633898,6190.raw 6190.mzML,Glioma,IDH-mutant,WHO Grade 3,Astrocytoma
+ST005093,6776,Glioma,SA633896,6776.raw 6776.mzML,Glioma,IDH-mutant,WHO Grade 3,Astrocytoma
+ST005093,6818,Glioma,SA633899,6818.raw 6818.mzML,Glioma,IDH-mutant,WHO Grade 3,Astrocytoma
+ST005093,8154,Glioma,SA633901,8154.raw 8154.mzML,Glioma,IDH-mutant,WHO Grade 3,Astrocytoma
+ST005093,8938,Glioma,SA633893,8938.raw 8938.mzML,Glioma,IDH-mutant,WHO Grade 3,Astrocytoma
+ST005093,1720,Glioma,SA633902,1720.raw 1720.mzML,Glioma,IDH-mutant,WHO Grade 3,Oligodendroglioma
+ST005093,1725,Glioma,SA633908,1725.raw 1725.mzML,Glioma,IDH-mutant,WHO Grade 3,Oligodendroglioma
+ST005093,1958,Glioma,SA633903,1958.raw 1958.mzML,Glioma,IDH-mutant,WHO Grade 3,Oligodendroglioma
+ST005093,2459,Glioma,SA633906,2459.raw 2459.mzML,Glioma,IDH-mutant,WHO Grade 3,Oligodendroglioma
+ST005093,6630,Glioma,SA633905,6630.raw 6630.mzML,Glioma,IDH-mutant,WHO Grade 3,Oligodendroglioma
+ST005093,7941,Glioma,SA633904,7941.raw 7941.mzML,Glioma,IDH-mutant,WHO Grade 3,Oligodendroglioma
+ST005093,8779,Glioma,SA633907,8779.raw 8779.mzML,Glioma,IDH-mutant,WHO Grade 3,Oligodendroglioma
+ST005093,3118,Glioma,SA633911,3118.raw 3118.mzML,Glioma,IDH-mutant,WHO Grade 4,Astrocytoma
+ST005093,4509,Glioma,SA633912,4509.raw 4509.mzML,Glioma,IDH-mutant,WHO Grade 4,Astrocytoma
+ST005093,6056,Glioma,SA633909,6056.raw 6056.mzML,Glioma,IDH-mutant,WHO Grade 4,Astrocytoma
+ST005093,6300,Glioma,SA633910,6300.raw 6300.mzML,Glioma,IDH-mutant,WHO Grade 4,Astrocytoma
+ST005093,1207,Glioma,SA633873,1207.raw 1207.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,1334,Glioma,SA633864,1334.raw 1334.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,1595,Glioma,SA633858,1595.raw 1595.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,1744,Glioma,SA633850,1744.raw 1744.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,2294,Glioma,SA633855,2294.raw 2294.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,2427,Glioma,SA633881,2427.raw 2427.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,2601,Glioma,SA633865,2601.raw 2601.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,2739,Glioma,SA633859,2739.raw 2739.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,3004,Glioma,SA633871,3004.raw 3004.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,3526,Glioma,SA633879,3526.raw 3526.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,3789,Glioma,SA633861,3789.raw 3789.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,4018,Glioma,SA633877,4018.raw 4018.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,4057,Glioma,SA633862,4057.raw 4057.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,4320,Glioma,SA633876,4320.raw 4320.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,4364,Glioma,SA633857,4364.raw 4364.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,4409,Glioma,SA633851,4409.raw 4409.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,4468,Glioma,SA633869,4468.raw 4468.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,4599,Glioma,SA633872,4599.raw 4599.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,4708,Glioma,SA633875,4708.raw 4708.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,5854,Glioma,SA633854,5854.raw 5854.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,5992,Glioma,SA633883,5992.raw 5992.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,6125,Glioma,SA633852,6125.raw 6125.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,6783,Glioma,SA633870,6783.raw 6783.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,6963,Glioma,SA633867,6963.raw 6963.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,7460,Glioma,SA633866,7460.raw 7460.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,7883,Glioma,SA633868,7883.raw 7883.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,8022,Glioma,SA633878,8022.raw 8022.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,8395,Glioma,SA633860,8395.raw 8395.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,8504,Glioma,SA633882,8504.raw 8504.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,8619,Glioma,SA633849,8619.raw 8619.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,8895,Glioma,SA633880,8895.raw 8895.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,8898,Glioma,SA633874,8898.raw 8898.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,9754,Glioma,SA633863,9754.raw 9754.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,9879,Glioma,SA633856,9879.raw 9879.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,9997,Glioma,SA633853,9997.raw 9997.mzML,Glioma,IDH-WT,WHO Grade 4,Glioblastoma
+ST005093,2335,Non-Glioma,SA633914,2335.raw 2335.mzML,Non-Glioma,N/A,N/A,Metastatic breast carcinoma
+ST005093,8660,Non-Glioma,SA633915,8660.raw 8660.mzML,Non-Glioma,N/A,N/A,Metastatic breast carcinoma
+ST005093,1182,Non-Glioma,SA633917,1182.raw 1182.mzML,Non-Glioma,N/A,N/A,Metastatic clear cell renal cell carcinoma
+ST005093,2350,Non-Glioma,SA633916,2350.raw 2350.mzML,Non-Glioma,N/A,N/A,Metastatic clear cell renal cell carcinoma
+ST005093,1862,Non-Glioma,SA633918,1862.raw 1862.mzML,Non-Glioma,N/A,N/A,Metastatic colorectal adenocarcinoma
+ST005093,8118,Non-Glioma,SA633913,8118.raw 8118.mzML,Non-Glioma,N/A,N/A,"""Metastatic endometrial carcinosarcoma, neuroendocrine differentation"""
+ST005093,1290,Non-Glioma,SA633919,1290.raw 1290.mzML,Non-Glioma,N/A,N/A,Metastatic large cell lung neuroendocrine carcinoma
+ST005093,2144,Non-Glioma,SA633920,2144.raw 2144.mzML,Non-Glioma,N/A,N/A,Metastatic lung adenocarcinoma
+ST005093,5075,Non-Glioma,SA633921,5075.raw 5075.mzML,Non-Glioma,N/A,N/A,Metastatic lung adenocarcinoma
+ST005093,9774,Non-Glioma,SA633922,9774.raw 9774.mzML,Non-Glioma,N/A,N/A,Metastatic lung adenocarcinoma
+ST005093,1604,Non-Glioma,SA633923,1604.raw 1604.mzML,Non-Glioma,N/A,N/A,Metastatic lung squamous cell carcinoma
+ST005093,7733,Non-Glioma,SA633924,7733.raw 7733.mzML,Non-Glioma,N/A,N/A,Metastatic lung squamous cell carcinoma
+ST005093,5118,Non-Glioma,SA633925,5118.raw 5118.mzML,Non-Glioma,N/A,N/A,Metastatic melanoma
+ST005093,7588,Non-Glioma,SA633926,7588.raw 7588.mzML,Non-Glioma,N/A,N/A,Metastatic melanoma
+ST005093,6440,Non-Glioma,SA633927,6440.raw 6440.mzML,Non-Glioma,N/A,N/A,Metastatic poorly-differentiated lung carcinoma
+ST005093,9229,Non-Glioma,SA633928,9229.raw 9229.mzML,Non-Glioma,N/A,N/A,Metastatic serous carcinoma (fallopian tube)
+ST005093,9214,Non-Glioma,SA633929,9214.raw 9214.mzML,Non-Glioma,N/A,N/A,Metastatic small cell lung carcinoma
+ST005093,6802,Non-Glioma,SA633930,6802.raw 6802.mzML,Non-Glioma,N/A,N/A,Metastatic uterine perivascular epithelioid cell tumor
+ST005093,1172,Non-Glioma,SA633935,1172.raw 1172.mzML,Non-Glioma,N/A,N/A,Non-malignant brain
+ST005093,3218,Non-Glioma,SA633936,3218.raw 3218.mzML,Non-Glioma,N/A,N/A,Non-malignant brain
+ST005093,3242,Non-Glioma,SA633933,3242.raw 3242.mzML,Non-Glioma,N/A,N/A,Non-malignant brain
+ST005093,6377,Non-Glioma,SA633938,6377.raw 6377.mzML,Non-Glioma,N/A,N/A,Non-malignant brain
+ST005093,6518,Non-Glioma,SA633931,6518.raw 6518.mzML,Non-Glioma,N/A,N/A,Non-malignant brain
+ST005093,6694,Non-Glioma,SA633934,6694.raw 6694.mzML,Non-Glioma,N/A,N/A,Non-malignant brain
+ST005093,7346,Non-Glioma,SA633932,7346.raw 7346.mzML,Non-Glioma,N/A,N/A,Non-malignant brain
+ST005093,7542,Non-Glioma,SA633937,7542.raw 7542.mzML,Non-Glioma,N/A,N/A,Non-malignant brain
+ST005093,8656,Non-Glioma,SA633939,8656.raw 8656.mzML,Non-Glioma,N/A,N/A,Non-malignant brain

@@ -1,0 +1,12 @@
+{
+  "comparison": "IDHi vs vehicle",
+  "n": 32,
+  "interaction": {
+    "beta": 1.0878146777560516,
+    "p": 4.877450684880977e-09
+  },
+  "T1": true,
+  "T2": true,
+  "T3": true,
+  "verdict": "PASS - perturbing IDH moves the canonical module specifically"
+}

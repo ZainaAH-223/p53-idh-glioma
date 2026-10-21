@@ -1,0 +1,48 @@
+{
+  "cohort": "TCGA_GBMLGG",
+  "n_total": 657,
+  "n_TP53wt": 361,
+  "n_IDHmut": 429,
+  "tp53_idh_odds_ratio": 4.6211636828644505,
+  "modules": {
+    "canonical_genes_used": [
+      "CDKN1A",
+      "MDM2",
+      "BAX",
+      "BBC3",
+      "PMAIP1",
+      "GADD45A"
+    ],
+    "canonical_genes_missing": [],
+    "metabolic_genes_used": [
+      "SLC7A11",
+      "C12ORF5",
+      "GLS2",
+      "SESN1",
+      "SESN2"
+    ],
+    "metabolic_genes_missing": [
+      "TIGAR"
+    ]
+  },
+  "covariates": [
+    "age",
+    "sex_M",
+    "grade",
+    "proliferation",
+    "neuronal"
+  ],
+  "interaction": {
+    "term": "IDH_mut on (canonical - metabolic)",
+    "beta": 0.10300175703570116,
+    "se": 0.07167435758845077,
+    "p": 0.1506953774044325,
+    "n_obs": 359,
+    "n_samples": 359
+  },
+  "P1_1": true,
+  "P1_2": false,
+  "P1_3": true,
+  "P1_4": false,
+  "verdict": "PARTIAL - p53 output is lower but selectivity is not established; report as a general p53-output difference, NOT as selective loss"
+}

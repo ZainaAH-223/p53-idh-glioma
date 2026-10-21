@@ -1,0 +1,39 @@
+CPTAC GBM matched acetylome-metabolome association screen
+Matched cases: 75
+Acetylation sites with >=60/75 measured values: 3643 / 15027
+Metabolites with >=60/75 measured values: 118 / 134
+Pairwise statistic: Spearman rank correlation, pairwise complete cases; require >=50 cases per pair.
+Pairs tested: 429874 of 429874
+P values use the conventional t approximation for correlation significance; BH FDR across all screened pairs.
+Pairs with q<0.05: 573
+Top 30 by absolute Spearman rho:
+acetyl:CA1:NP_001122301.1:k128	metabolite:Unknown 021	n=75	rho=0.7460	p=1.594e-14	q=6.474e-09
+acetyl:ACLY:NP_001290204.1:k584	metabolite:Unknown 021	n=75	rho=0.7392	p=3.67e-14	q=6.474e-09
+acetyl:HBB:NP_000509.1:k67	metabolite:Unknown 021	n=75	rho=0.7343	p=6.545e-14	q=6.474e-09
+acetyl:HBD:NP_000510.1:k67	metabolite:Unknown 021	n=75	rho=0.7343	p=6.545e-14	q=6.474e-09
+acetyl:HBA1:NP_000549.1:k41	metabolite:Unknown 021	n=75	rho=0.7331	p=7.53e-14	q=6.474e-09
+acetyl:APOB:NP_000375.2:k2141	metabolite:Unknown 021	n=61	rho=0.7282	p=2.926e-11	q=6.988e-07
+acetyl:HBB:NP_000509.1:k60	metabolite:Unknown 021	n=75	rho=0.7205	p=3.16e-13	q=2.264e-08
+acetyl:HBD:NP_000510.1:k145	metabolite:Unknown 021	n=75	rho=0.7073	p=1.312e-12	q=8.06e-08
+acetyl:HBB:NP_000509.1:k133	metabolite:Unknown 021	n=75	rho=0.7024	p=2.173e-12	q=1.086e-07
+acetyl:HBB:NP_000509.1:k145	metabolite:Unknown 021	n=75	rho=0.7011	p=2.477e-12	q=1.086e-07
+acetyl:HBB:NP_000509.1:k18	metabolite:Unknown 021	n=75	rho=0.7009	p=2.527e-12	q=1.086e-07
+acetyl:HBA1:NP_000549.1:k140	metabolite:Unknown 021	n=75	rho=0.6960	p=4.177e-12	q=1.632e-07
+acetyl:HBA1:NP_000549.1:k62	metabolite:Unknown 021	n=62	rho=0.6938	p=4.048e-10	q=7.211e-06
+acetyl:HBB:NP_000509.1:k83	metabolite:Unknown 021	n=75	rho=0.6913	p=6.647e-12	q=2.26e-07
+acetyl:PRDX2:NP_005800.3:k34	metabolite:Unknown 021	n=75	rho=0.6910	p=6.834e-12	q=2.26e-07
+acetyl:CA1:NP_001122301.1:k160	metabolite:Unknown 021	n=75	rho=0.6894	p=7.94e-12	q=2.438e-07
+acetyl:HBA1:NP_000549.1:k12	metabolite:Unknown 021	n=75	rho=0.6881	p=9.015e-12	q=2.584e-07
+acetyl:HBD:NP_000510.1:k60	metabolite:Unknown 021	n=75	rho=0.6810	p=1.787e-11	q=4.531e-07
+acetyl:HBA1:NP_000549.1:k17	metabolite:Unknown 021	n=75	rho=0.6809	p=1.792e-11	q=4.531e-07
+acetyl:ME3:NP_001014811.1:k181	metabolite:3-phosphoglycerate	n=61	rho=0.6731	p=2.798e-09	q=3.671e-05
+acetyl:CAT:NP_001743.1:k93	metabolite:Unknown 021	n=67	rho=0.6727	p=4.529e-10	q=7.211e-06
+acetyl:CA1:NP_001122301.1:k81	metabolite:Unknown 021	n=75	rho=0.6710	p=4.502e-11	q=1.019e-06
+acetyl:HBA1:NP_000549.1:k91	metabolite:Unknown 021	n=75	rho=0.6693	p=5.224e-11	q=1.123e-06
+acetyl:ALAD:NP_000022.3:k252	metabolite:Unknown 021	n=62	rho=0.6631	p=4.296e-09	q=5.431e-05
+acetyl:HBB:NP_000509.1:k96	metabolite:Unknown 021	n=75	rho=0.6601	p=1.177e-10	q=2.409e-06
+acetyl:HBA1:NP_000549.1:k57	metabolite:Unknown 021	n=75	rho=0.6574	p=1.49e-10	q=2.911e-06
+acetyl:HBD:NP_000510.1:k83	metabolite:Unknown 021	n=75	rho=0.6518	p=2.4e-10	q=4.485e-06
+acetyl:DLD:NP_000099.2:k283	metabolite:creatinine	n=61	rho=0.6503	p=1.407e-08	q=0.0001344
+acetyl:SOD2:NP_000627.2:k154	metabolite:Unknown 021	n=62	rho=0.6473	p=1.306e-08	q=0.0001276
+acetyl:DOCK8:NP_001177387.1:k1448	metabolite:Unknown 021	n=68	rho=0.6454	p=2.818e-09	q=3.671e-05

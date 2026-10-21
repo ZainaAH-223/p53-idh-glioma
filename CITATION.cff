@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or analysis, please cite it as below."
+title: "Does IDH mutation selectively weaken p53 in glioma? Metabolism, acetylation and p53 output across CPTAC and TCGA"
+abstract: >-
+  Course project (CBIO7102, MBZUAI). Tests whether IDH-mutant gliomas show lower p53 target-gene output,
+  and whether the loss is selective to the acetylation-dependent (canonical) arm defined by the p53-3KR mouse,
+  using TCGA GBM/LGG RNA-seq and the CPTAC glioblastoma multi-omics cohort (RNA, acetylome, proteome, metabolome).
+authors:
+  - family-names: Alhemeiri
+    given-names: Zaina
+    affiliation: "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+  - family-names: Khalil
+    given-names: Asma
+    affiliation: "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+date-released: "2026-10-22"
+version: "milestone-1"
+license: MIT
+keywords:
+  - p53
+  - IDH mutation
+  - glioma
+  - acetylation
+  - acetyl-CoA
+  - CPTAC
+  - TCGA
+  - multi-omics

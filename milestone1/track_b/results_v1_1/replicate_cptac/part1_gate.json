@@ -1,0 +1,47 @@
+{
+  "cohort": "CPTAC_GBM",
+  "n_total": 98,
+  "n_TP53wt": 79,
+  "n_IDHmut": 3,
+  "tp53_idh_odds_ratio": 9.176470588235293,
+  "modules": {
+    "canonical_genes_used": [
+      "CDKN1A",
+      "MDM2",
+      "BAX",
+      "BBC3",
+      "PMAIP1",
+      "GADD45A"
+    ],
+    "canonical_genes_missing": [],
+    "metabolic_genes_used": [
+      "SLC7A11",
+      "C12ORF5",
+      "GLS2",
+      "SESN1",
+      "SESN2"
+    ],
+    "metabolic_genes_missing": [
+      "TIGAR"
+    ]
+  },
+  "covariates": [
+    "age",
+    "sex_M",
+    "proliferation",
+    "neuronal"
+  ],
+  "interaction": {
+    "term": "IDH_mut on (canonical - metabolic)",
+    "beta": -1.4209743831136439,
+    "se": 0.2982767642875644,
+    "p": 1.8984337661074444e-06,
+    "n_obs": 79,
+    "n_samples": 79
+  },
+  "P1_1": false,
+  "P1_2": false,
+  "P1_3": true,
+  "P1_4": true,
+  "verdict": "UNINTERPRETABLE - fewer than 5 IDH-mutant TP53-wild-type tumours; report direction and count only"
+}

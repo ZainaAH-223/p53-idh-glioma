@@ -1,0 +1,12 @@
+{
+  "n_lines": 500,
+  "n_TP53wt": 248,
+  "n_hdaci": 3,
+  "n_controls": 3,
+  "drug_metric": "auc",
+  "D1": true,
+  "D2": true,
+  "D3": true,
+  "D4": true,
+  "verdict": "PASS - the HDACi targeting hypothesis has cell-line support"
+}

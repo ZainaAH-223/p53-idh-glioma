@@ -1,0 +1,29 @@
+check,variant,rho,p,n
+0 Main,canonical vs histone index (slide),-0.53,1e-06,75
+1 Outliers,drop |z|>2.5 on either axis,-0.562,2.3e-07,73
+1 Outliers,Pearson instead of Spearman,-0.517,2.1e-06,75
+2 Subgroups,IDH-wild-type only,-0.526,3.4e-06,69
+2 Subgroups,TP53-wild-type only,-0.49,0.00011,57
+2 Subgroups,IDH-wt and TP53-wt,-0.474,0.00022,56
+3 Histone index,sites seen in >=80pct of tumours (n=172),-0.543,4.7e-07,75
+3 Histone index,median instead of mean,-0.516,2.1e-06,75
+3 Histone index,H1 sites only (n=7),-0.081,0.49,75
+3 Histone index,H2A sites only (n=42),-0.532,9e-07,75
+3 Histone index,H2B sites only (n=160),-0.571,8.6e-08,75
+3 Histone index,H3 sites only (n=25),0.119,0.31,75
+3 Histone index,H4 sites only (n=11),-0.037,0.76,75
+4 p53 score,canonical without MDM2,-0.515,2.3e-06,75
+4 p53 score,"3KR-validated only (p21, PUMA, NOXA)",-0.517,2e-06,75
+4 p53 score,metabolic module (for comparison),-0.294,0.01,75
+4 p53 score,single gene CDKN1A,-0.547,3.8e-07,75
+4 p53 score,single gene MDM2,-0.413,0.00023,75
+4 p53 score,single gene BAX,-0.348,0.0022,75
+4 p53 score,single gene BBC3,-0.331,0.0037,75
+4 p53 score,single gene PMAIP1,-0.27,0.019,75
+4 p53 score,single gene GADD45A,-0.213,0.067,75
+5 Adjusted,partial: proliferation,-0.506,3.7e-06,75
+5 Adjusted,partial: immune+vascular+brain,-0.338,0.003,75
+5 Adjusted,partial: composition+proliferation,-0.341,0.0028,75
+5 Adjusted,partial: composition+prolif+TP53+IDH,-0.326,0.0044,75
+5 Adjusted,partial: histone PROTEIN abundance,-0.56,1.7e-07,75
+5 Adjusted,partial: histone protein+composition+prolif,-0.372,0.001,75
