@@ -1,0 +1,69 @@
+{
+  "contract_version": "2.0",
+  "date_locked": "2026-12-05",
+  "gene_aliases": {
+    "TIGAR": [
+      "C12orf5"
+    ]
+  },
+  "match_rule": "exact HGNC symbol, case-sensitive, alias used only if the main symbol is absent",
+  "min_idh_mutant": 5,
+  "model": "OLS with HC3 robust SE; outcome ~ IDH + age + sex + grade + proliferation + neuronal",
+  "population": "primary tumours, TP53-wild-type only",
+  "scoring": "z-score each gene across tumours within a cohort, multiply by its sign, then average genes within the set",
+  "selectivity_test": "per-tumour contrast (canonical - metabolic) regressed on IDH with the same covariates",
+  "sets": {
+    "canonical": {
+      "description": "acetylation-dependent p53 targets lost in p53-3KR mice",
+      "genes": {
+        "BAX": 1,
+        "BBC3": 1,
+        "CDKN1A": 1,
+        "GADD45A": 1,
+        "MDM2": 1,
+        "PMAIP1": 1
+      },
+      "role": "outcome"
+    },
+    "metabolic": {
+      "description": "p53 targets retained in p53-3KR mice; SLC7A11 is repressed by p53 so its sign is -1",
+      "genes": {
+        "GLS2": 1,
+        "SESN1": 1,
+        "SESN2": 1,
+        "SLC7A11": -1,
+        "TIGAR": 1
+      },
+      "role": "outcome"
+    },
+    "neuronal": {
+      "description": "normal-brain admixture; use the genes present in each cohort",
+      "genes": {
+        "GAD1": 1,
+        "NEFL": 1,
+        "NEFM": 1,
+        "RBFOX3": 1,
+        "SLC17A7": 1,
+        "SNAP25": 1,
+        "SYN1": 1,
+        "SYT1": 1
+      },
+      "role": "covariate"
+    },
+    "proliferation": {
+      "description": "one list for all cohorts",
+      "genes": {
+        "CCNB1": 1,
+        "MCM2": 1,
+        "MCM3": 1,
+        "MCM7": 1,
+        "MKI67": 1,
+        "PCNA": 1,
+        "RRM2": 1,
+        "TOP2A": 1,
+        "TYMS": 1
+      },
+      "role": "covariate"
+    }
+  }
+}

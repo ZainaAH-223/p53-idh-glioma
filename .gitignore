@@ -16,3 +16,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 ~$*
+
+# GLASS and other Milestone 2 raw data (GLASS terms: do not redistribute)
+milestone2/data/raw/
+milestone1/share/
