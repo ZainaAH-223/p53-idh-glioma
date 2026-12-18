@@ -1,5 +1,7 @@
 # Does IDH mutation selectively weaken p53 in glioma?
 
+[![Selftest](https://github.com/ZainaAH-223/p53-idh-glioma/actions/workflows/selftest.yml/badge.svg)](https://github.com/ZainaAH-223/p53-idh-glioma/actions/workflows/selftest.yml)
+
 **CBIO7102 course project (MBZUAI) · Zaina Alhemeiri and Asma Khalil · Final report, December 2026**
 
 p53 has two output arms. The *canonical* arm (p21, PUMA, NOXA: arrest and apoptosis) needs p53 to be acetylated; the *metabolic* arm (TIGAR, GLS2, SLC7A11) does not (p53-3KR mouse, Li et al. 2012; Jiang et al. 2015). We ask whether IDH-mutant gliomas, which carry a large metabolic perturbation, show lower p53 target output and whether the loss is selective to the acetylation-dependent arm.
@@ -13,6 +15,8 @@ In TCGA glioma with intact *TP53* (n = 359, 183 IDH-mutant), canonical p53 targe
 ## Repository layout
 ```
 README.md  LICENSE  CITATION.cff  requirements.txt  .gitignore
+pixi.toml  pixi.lock  locked software environment and tasks (pixi task list)
+.github/              GitHub Action: clean-clone self-test on every push
 docs/                 planning notes, handoff notes, analysis contract, audit
 week1-4_pdc/          early PDC000245 acetyl-site exploration
 milestone1/                all Milestone 1 data, code and results  → milestone1/README.md
@@ -47,13 +51,35 @@ bash run_milestone1.sh                   # rebuilds matrices, runs all Milestone
 ```
 Verify the downloaded inputs (from `milestone1/`) with `python3 scripts/build/verify_manifest.py raw` (SHA-256 against `milestone1/data/MANIFEST.csv`). The full pipeline runs in about 1 minute. Every number on the slides is mapped to its script and output file in `milestone1/RESULTS.md`.
 
+## Expected main result
+`pixi run reproduce` should give, in `milestone2/results/`: TCGA canonical β = −0.38 (p < 0.001), gate verdict PASS;
+CPTAC gate verdict UNINTERPRETABLE (1 IDH-mutant, TP53-wild-type tumour); CPTAC indirect effect a×b = −0.33
+(95% bootstrap CI −0.81 to −0.02); GLASS TP53-wild-type model FAIL (contrast p = 0.055) and TP53-as-covariate model
+contrast β = −0.42 (p = 0.003). `milestone2/README.md` maps every number in the report to its file.
+
+## Hardware
+Runs on a laptop. Tested on Linux (4 cores, 4 GB RAM; about 3 minutes for `pixi run reproduce`) and macOS on Apple
+silicon. Disk: about 1 GB for the Pixi environment and about 3 GB for the raw data. The optional GSEA step
+(`pixi run -e gsea ...`) needs about 5 GB RAM.
+
+## Data availability
+All data analysed here are from existing public or controlled-access resources; no new data were generated.
+TCGA GBM/LGG RNA-seq, mutation and clinical data are from the Broad Institute Firehose run of 28 January 2016.
+CPTAC glioblastoma RNA-seq, acetylome and clinical data are from the Proteomic Data Commons (PDC000245) and
+LinkedOmics (Wang et al., 2021). Exact files, URLs and SHA-256 checksums are in `milestone1/data/README.md` and
+`milestone1/data/MANIFEST.csv`. GLASS data (Barthel et al., 2019) are available from Synapse to registered users
+under the GLASS data-use agreement; they are not redistributed here, nor is any per-patient table derived from them.
+
+## Use of AI tools
+See `docs/ai-use.md`.
+
 ## FAIR summary
 | | How |
 |---|---|
 | Findable | `CITATION.cff`; every dataset listed with its persistent identifier (PDC, GEO, Firehose date, DepMap/PRISM release) in `milestone1/data/README.md` |
-| Accessible | Raw data are public and re-downloadable from the listed URLs; not redistributed here (`.gitignore`) |
+| Accessible | TCGA and CPTAC are public and re-downloadable from the listed URLs; GLASS is controlled-access via Synapse. No raw data are redistributed here (`.gitignore`) |
 | Interoperable | Plain TSV/CSV, HGNC gene symbols, documented sample-ID conventions and a data dictionary (`milestone1/matrices/DATA_DICTIONARY.md`) |
-| Reusable | MIT licence for code; provenance table (`milestone1/SCRIPTS.md`); pinned environment; checksums; fixed random seeds |
+| Reusable | MIT licence for code; provenance tables (`milestone1/SCRIPTS.md`, `milestone2/README.md`); locked Pixi environment (`pixi.lock`); checksums; fixed random seeds; self-test checked on every push by GitHub Actions |
 
 ## Licence
 Code and documentation: MIT (see `LICENSE`). Data remain under their providers' terms.
