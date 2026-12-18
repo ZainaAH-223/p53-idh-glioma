@@ -1,0 +1,45 @@
+# Clean-clone check: does the locked pipeline install and run on a machine that has never
+# seen this project? Runs the self-test on synthetic data (no downloads).
+# The full analysis (pixi run reproduce) cannot run here: GLASS needs a signed-in Synapse
+# account and a data-use agreement. Its byte-for-byte reproduction is documented in README.md.
+name: Selftest
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Fresh clone
+        uses: actions/checkout@v4
+
+      - name: Install Pixi and the locked environment
+        uses: prefix-dev/setup-pixi@v0.8.1
+        with:
+          locked: true   # fail if pixi.lock does not match pixi.toml
+
+      - name: Run the locked pipeline on synthetic data
+        run: pixi run selftest | tee selftest.log
+
+      - name: Every self-test verdict must be PASS
+        run: |
+          grep -q "CONTRACT HASH: 51d6d7c4d5b6" selftest.log
+          test "$(grep -c -- '-> VERDICT: PASS' selftest.log)" -eq 3
+
+      - name: Committed files must not change when the self-test runs
+        run: git diff --exit-code
+
+      - name: Keep the self-test output for 7 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: selftest
+          path: |
+            selftest.log
+            selftest_out/
+          if-no-files-found: ignore
+          retention-days: 7
