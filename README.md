@@ -21,11 +21,22 @@ _to_delete/           files set aside for deletion (not tracked)
 ```
 
 ## Reproduce the final report
+Requirements: [Pixi](https://pixi.prefix.dev/latest/). Linux, or macOS on Intel or Apple silicon (the platforms in `pixi.toml`).
+
 ```bash
-pip install -r requirements.txt          # Python 3.10
-# download the raw data listed in milestone2/README.md (TCGA, CPTAC, GLASS)
-bash milestone2/run_final.sh             # runs the Milestone 1 prerequisites, then every final analysis
+git clone https://github.com/ZainaAH-223/p53-idh-glioma.git
+cd p53-idh-glioma
+pixi install --locked          # exact package versions from pixi.lock
+pixi run selftest              # locked pipeline on synthetic data, no downloads: every verdict should read PASS
+# download the raw data listed in milestone2/README.md (TCGA, CPTAC, GLASS) into the folders given there
+pixi run verify-data           # SHA-256 check of the TCGA/CPTAC downloads
+pixi run reproduce             # rebuilds every number in the final report (about 3 minutes)
 ```
+Without Pixi: `pip install -r requirements.txt` (Python 3.10), then `bash milestone2/run_final.sh`. All tasks: `pixi task list`.
+
+GLASS cannot be downloaded by a script: its files need a signed-in Synapse account and a data-use agreement, so that one step is manual.
+
+**Tested on 2026-12-18:** from the raw data on a clean Python 3.10.12 environment with the pinned packages (Linux, 4 cores, 4 GB RAM), every result file behind a number in the report was reproduced byte-for-byte; the full run took about 3 minutes, mostly the 5,000-resample mediation bootstrap.
 
 ## Reproduce Milestone 1
 ```bash

@@ -26,3 +26,6 @@ milestone2/data/
 milestone2/results/glass_v2_scores.csv
 # Not part of this project
 CBIO7201*.ppt
+# Pixi environment and self-test output (rebuilt by `pixi install` / `pixi run selftest`)
+.pixi/
+selftest_out/
