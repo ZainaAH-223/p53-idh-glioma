@@ -14,7 +14,8 @@ bash milestone2/run_final.sh        # runs Milestone 1 prerequisites, then all f
 ## Data (not redistributed)
 | Cohort | Source | Where to put it |
 |---|---|---|
-| TCGA GBM/LGG | Broad Firehose, 28 Jan 2016 run (RNA-seq RSEM, MutSig2CV, clinical) | `milestone1/data/raw/tcga_gbmlgg/` |
+| TCGA GBM/LGG (report's primary analysis) | UCSC Xena HiSeqV2 RSEM expression; cBioPortal `lgggbm_tcga_pub` mutation and clinical | Asma Khalil's scripts (being added) |
+| TCGA GBM/LGG (shared-pipeline check) | Broad Firehose, 28 Jan 2016 run (RNA-seq RSEM, MutSig2CV, clinical) | `milestone1/data/raw/tcga_gbmlgg/` |
 | CPTAC GBM | PDC000245 / LinkedOmics (RNA-seq, acetylome, clinical, somatic MAF) | `milestone1/data/raw/cptac_gbm*/` |
 | GLASS | Synapse, GLASS Consortium release (registration and data-use agreement required) | `milestone2/data/raw/glass/` |
 
@@ -36,8 +37,9 @@ from them is committed here.
 ## Where each number in the report comes from
 | Report section | Number | File |
 |---|---|---|
-| 3.1 / Discussion | TCGA canonical beta = -0.38, p < 0.001; gate PASS | `results/tcga_v2/part1_models.csv`, `part1_gate.json` |
-| Discussion | TCGA canonical after immune/EMT/inflammation/hypoxia adjustment: beta = -0.05, p = 0.49 | `results/tcga_v2_confounding_checks.csv` |
+| 3.1 / Discussion | TCGA primary (Asma Khalil): 370 TP53-WT, 192 IDH-mutant, 343 in adjusted model; canonical -0.34, metabolic -0.03, contrast -0.31 (p < 0.001); gate PASS | Asma Khalil's TCGA scripts (being added to this repository) |
+| 3.1 / Discussion | Contrast after immune/EMT/inflammation/hypoxia adjustment: +0.01, p = 0.94 (shared pipeline, n = 359) | `results/tcga_v2_confounding_checks.csv` |
+| Check | Shared-pipeline TCGA run (Firehose, n = 359, 183 IDH-mutant): canonical -0.38, contrast -0.29; gate PASS | `results/tcga_v2/part1_models.csv`, `part1_gate.json` |
 | 3.2 | CPTAC paths a, b, c, c' and indirect a x b = -0.33 [-0.81, -0.02] | `results/cptac_v2_mediation.csv` (row 1) |
 | 3.2 | Indirect effect with tissue composition: -0.09 [-0.41, 0.11] | `results/cptac_v2_mediation.csv` (row 4) |
 | 3.2 | CPTAC module-score gate: 3 IDH-mutant (1 TP53-WT), UNINTERPRETABLE | `results/cptac_v2/part1_gate.json`, `results/cptac_v2.log` |
