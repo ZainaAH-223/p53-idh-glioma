@@ -1,0 +1,197 @@
+========================================================================
+  TCGA GBM/LGG under the v2 gene-set contract
+  contract file : gene_sets_v2.json
+  contract hash : 51d6d7c4d5b6
+  version 2.0 locked 2026-12-05
+  Both partners must see this same hash before comparing numbers.
+========================================================================
+
+  population       : primary tumours, TP53-wild-type only
+  model            : OLS with HC3 robust SE; outcome ~ IDH + age + sex + grade + proliferation + neuronal
+  scoring          : z-score each gene across tumours within a cohort, multiply by its sign, then average genes within the set
+  selectivity test : per-tumour contrast (canonical - metabolic) regressed on IDH with the same covariates
+  match rule       : exact HGNC symbol, case-sensitive, alias used only if the main symbol is absent
+
+Expression matrix
+  raw: 20530 rows x 702 columns
+  primary tumours only: dropped 32 non-'-01' samples (recurrences, normals)
+  usable: 20530 genes x 670 patients
+Mutation calls (MAF)
+  dropped 7432 silent / non-coding variants
+  811 patients; TP53 322, IDH1 411, IDH2 19
+Clinical
+  patient file: 1122 rows x 9 cols (4 comment lines skipped)
+  sample file: 1122 rows x 48 cols (4 comment lines skipped)
+
+Gene-set scores
+  canonical: 6/6 genes used ['BAX', 'BBC3', 'CDKN1A', 'GADD45A', 'MDM2', 'PMAIP1']
+    TIGAR not present; using documented alias C12orf5
+  metabolic: 5/5 genes used ['C12ORF5', 'GLS2', 'SESN1', 'SESN2', 'SLC7A11']
+    sign-flipped (p53 represses these): ['SLC7A11']
+  neuronal: 7/8 genes used ['GAD1', 'NEFL', 'NEFM', 'SLC17A7', 'SNAP25', 'SYN1', 'SYT1']
+    MISSING: ['RBFOX3'] - report this, it changes the score
+  proliferation: 9/9 genes used ['CCNB1', 'MCM2', 'MCM3', 'MCM7', 'MKI67', 'PCNA', 'RRM2', 'TOP2A', 'TYMS']
+  contrast = canonical - metabolic, computed per tumour
+
+IDH call agreement: 649/654 (99.2%) between the curated IDH_STATUS column and the MAF
+  5 disagree. The curated column is the WHO-relevant call and is the default here; --idh-source maf switches.
+  using IDH from: curated
+
+Population: TP53-wild-type only - 370 of 654 tumours
+  IDH-mutant 192 | IDH-wild-type 178 | IDH unknown 0
+
+Covariates in the model: ['age', 'sex', 'grade', 'proliferation', 'neuronal']
+
+========================================================================
+1. MAIN MODEL - the whole cohort
+========================================================================
+  beta is the IDH-mutant minus IDH-wild-type difference in module
+  score, in z units, adjusted for the covariates above.
+  The CONTRAST row is the selectivity test. It is the only line that
+  can support the word 'selective'.
+
+  main | canonical arm
+    n = 343   beta = -0.342  [-0.495, -0.189]  SE 0.078  p = 1.24e-05
+  main | metabolic arm
+    n = 343   beta = -0.030  [-0.153, +0.092]  SE 0.062  p = 0.625
+  main | CONTRAST (canonical - metabolic)
+    n = 343   beta = -0.311  [-0.458, -0.164]  SE 0.075  p = 3.28e-05
+
+  -> The contrast is negative and significant: the canonical arm
+     falls FURTHER than the metabolic arm, which is the direction
+     the selective-loss hypothesis predicts.
+
+========================================================================
+2. WHO 2021 SUBTYPES
+========================================================================
+  Tumours per subtype (TP53-wild-type only):
+    IDHwt                 174   Glioblastoma, IDH-wildtype
+    IDHmut-codel          164   Oligodendroglioma, IDH-mut 1p/19q-codeleted
+    IDHmut-non-codel       28   Astrocytoma, IDH-mutant
+    unknown                 4   
+
+  NOTE ON WHAT IS ESTIMABLE HERE.
+  'The IDH effect within astrocytoma' cannot be estimated: every
+  astrocytoma is IDH-mutant, so there is no IDH contrast inside it.
+  The same is true of oligodendroglioma. What IS estimable, and what
+  the question is really asking, is each IDH-mutant subtype against
+  the IDH-wild-type group. That is what follows.
+
+  This matters because IDH-mutant TP53-wild-type tumours are heavily
+  enriched for oligodendroglioma - astrocytomas are usually TP53-
+  mutant and so are removed by the population restriction. If the
+  effect appears only in the codel arm, the finding may be
+  oligodendroglioma biology rather than IDH biology.
+
+  --- astrocytoma vs IDH-wild-type ---
+      28 IDHmut-non-codel vs 174 IDHwt
+  astrocytoma vs IDH-wild-type | canonical arm
+    n = 192   beta = -0.307  [-0.636, +0.021]  SE 0.168  p = 0.0665
+  astrocytoma vs IDH-wild-type | metabolic arm
+    n = 192   beta = +0.082  [-0.134, +0.298]  SE 0.110  p = 0.455
+  astrocytoma vs IDH-wild-type | CONTRAST (canonical - metabolic)
+    n = 192   beta = -0.390  [-0.655, -0.124]  SE 0.135  p = 0.00401
+
+  --- oligodendroglioma vs IDH-wild-type ---
+      164 IDHmut-codel vs 174 IDHwt
+  oligodendroglioma vs IDH-wild-type | canonical arm
+    n = 314   beta = -0.366  [-0.516, -0.217]  SE 0.076  p = 1.61e-06
+  oligodendroglioma vs IDH-wild-type | metabolic arm
+    n = 314   beta = -0.048  [-0.174, +0.078]  SE 0.064  p = 0.453
+  oligodendroglioma vs IDH-wild-type | CONTRAST (canonical - metabolic)
+    n = 314   beta = -0.318  [-0.469, -0.168]  SE 0.077  p = 3.32e-05
+
+========================================================================
+4. SURVIVAL - p53 scores against overall survival, within IDH groups
+========================================================================
+  Stratified by IDH because IDH is itself a powerful
+  prognostic marker: comparing across strata would rediscover
+  it rather than tell you anything about the score.
+  Power comes from DEATHS, not patients. Under 10 events is an
+  absent test, not a negative one.
+
+  IDH-mutant | canonical: n = 170, deaths = 17
+    HR = 1.72 [0.52, 5.68]  p = 0.377
+  IDH-mutant | metabolic: n = 170, deaths = 17
+    HR = 3.42 [0.65, 18.02]  p = 0.147
+  IDH-wild-type | canonical: n = 170, deaths = 95
+    HR = 1.41 [0.94, 2.09]  p = 0.0942
+  IDH-wild-type | metabolic: n = 170, deaths = 95
+    HR = 1.35 [0.80, 2.29]  p = 0.26
+
+========================================================================
+SENSITIVITY ANALYSES - secondary, the contract is untouched
+========================================================================
+  These do not replace the locked result. They show how much of it
+  rests on choices that could reasonably have gone another way.
+
+  (a) MDM2 moved from canonical to metabolic.
+      Jiang et al. report MDM2 as RETAINED in the 3KR mutant, so
+      the contract places it in the arm the mouse contradicts.
+  canonical_noMDM2: 5/5 genes used ['BAX', 'BBC3', 'CDKN1A', 'GADD45A', 'PMAIP1']
+    TIGAR not present; using documented alias C12orf5
+  metabolic_plusMDM2: 6/6 genes used ['C12ORF5', 'GLS2', 'MDM2', 'SESN1', 'SESN2', 'SLC7A11']
+    sign-flipped (p53 represses these): ['SLC7A11']
+  sens(a) MDM2 moved | canonical arm
+    n = 343   beta = -0.370  [-0.537, -0.203]  SE 0.085  p = 1.42e-05
+  sens(a) MDM2 moved | metabolic arm
+    n = 343   beta = -0.059  [-0.175, +0.057]  SE 0.059  p = 0.321
+  sens(a) MDM2 moved | CONTRAST (canonical - metabolic)
+    n = 343   beta = -0.311  [-0.464, -0.157]  SE 0.078  p = 7.11e-05
+
+  (b) SLC7A11 NOT sign-flipped.
+      The flip is biologically right (p53 represses SLC7A11) but
+      SLC7A11 falls sharply in IDH-mutant tumours, so flipping
+      converts a large fall into a large positive contribution.
+      If the contrast depends on this one gene, say so.
+    TIGAR not present; using documented alias C12orf5
+  metabolic_noflip: 5/5 genes used ['C12ORF5', 'GLS2', 'SESN1', 'SESN2', 'SLC7A11']
+  sens(b) no SLC7A11 flip | canonical arm
+    n = 343   beta = -0.342  [-0.495, -0.189]  SE 0.078  p = 1.24e-05
+  sens(b) no SLC7A11 flip | metabolic arm
+    n = 343   beta = -0.413  [-0.543, -0.284]  SE 0.066  p = 3.95e-10
+  sens(b) no SLC7A11 flip | CONTRAST (canonical - metabolic)
+    n = 343   beta = +0.071  [-0.073, +0.215]  SE 0.073  p = 0.332
+
+  (c) grade dropped from the model.
+      Grade is nearly collinear with IDH here and is partly a
+      CONSEQUENCE of IDH status, so adjusting for it may remove
+      part of the effect being measured.
+  sens(c) no grade | canonical arm
+    n = 343   beta = -0.423  [-0.559, -0.287]  SE 0.069  p = 1.08e-09
+  sens(c) no grade | metabolic arm
+    n = 343   beta = -0.148  [-0.256, -0.039]  SE 0.055  p = 0.0077
+  sens(c) no grade | CONTRAST (canonical - metabolic)
+    n = 343   beta = -0.276  [-0.411, -0.140]  SE 0.069  p = 6.6e-05
+
+========================================================================
+PER-GENE REFERENCE - every contract gene on its own
+========================================================================
+  Module averages hide genes moving in opposite directions. Signs are
+  NOT applied here: these are raw IDH effects on expression.
+
+  BAX        [cano]  -0.729 [-0.977, -0.481]  p = 8.18e-09
+  BBC3       [cano]  -0.246 [-0.556, +0.065]  p = 0.121
+  CDKN1A     [cano]  +0.280 [-0.001, +0.561]  p = 0.0508
+  GADD45A    [cano]  -1.053 [-1.318, -0.789]  p = 6.07e-15
+  MDM2       [cano]  -0.202 [-0.406, +0.003]  p = 0.0532
+  PMAIP1     [cano]  -0.102 [-0.357, +0.153]  p = 0.435
+  GLS2       [meta]  -0.039 [-0.147, +0.068]  p = 0.47
+  SESN1      [meta]  +0.082 [-0.187, +0.351]  p = 0.551
+  SESN2      [meta]  -0.068 [-0.406, +0.270]  p = 0.693
+  SLC7A11    [meta]  -0.957 [-1.297, -0.616]  p = 3.57e-08
+  TIGAR      [meta] *  -1.083 [-1.310, -0.856]  p = 8.66e-21
+
+========================================================================
+HEADLINE - what to send your partner
+========================================================================
+  contract hash              : 51d6d7c4d5b6
+  n (TP53-wild-type)         : 370
+  IDH-mutant tumours         : 192
+  canonical effect           : -0.342 [-0.495, -0.189]  p = 1.24e-05  (n=343)
+  metabolic effect           : -0.030 [-0.153, +0.092]  p = 0.625  (n=343)
+  CONTRAST (selectivity)     : -0.311 [-0.458, -0.164]  p = 3.28e-05  (n=343)
+========================================================================
+
+results : /Users/ashraf/Downloads/results/tcga_v2/tcga_v2_results.csv
+per-gene: /Users/ashraf/Downloads/results/tcga_v2/tcga_v2_per_gene.csv

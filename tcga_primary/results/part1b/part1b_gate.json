@@ -1,0 +1,22 @@
+{
+  "route_verdict": "UNDETERMINED - the decisive test (G-CIMP) was not run",
+  "promoter_mediation": {
+    "label": "IDH -> canonical-promoter methylation -> canonical output",
+    "n": 284,
+    "total": -0.45858340345822435,
+    "direct": -0.4668589620333095,
+    "indirect": 0.008275558575085162,
+    "indirect_lo": -0.014129402567999437,
+    "indirect_hi": 0.04542265782085061,
+    "prop_mediated": -0.01804591817470569,
+    "exposure_on_mediator": -0.0038731512463255242,
+    "exposure_on_mediator_p": 0.2677011360387912,
+    "direct_p": 6.804749203195968e-05
+  },
+  "acetylation_mediation": null,
+  "covariates": [
+    "proliferation",
+    "age"
+  ],
+  "n_TP53wt": 374
+}

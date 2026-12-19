@@ -1,0 +1,72 @@
+========================================================================
+  SLC7A11 in glioma versus normal brain
+  TCGA tumours and GTEx normals, one pipeline (Xena TOIL recompute)
+========================================================================
+
+genes requested (20): ['BAX', 'BBC3', 'C12orf5', 'CDKN1A', 'GAD1', 'GADD45A', 'GLS2', 'MDM2', 'NEFL', 'NEFM', 'PMAIP1', 'RBFOX3', 'SESN1', 'SESN2', 'SLC17A7', 'SLC7A11', 'SNAP25', 'SYN1', 'SYT1', 'TIGAR']
+
+Querying https://toil.xenahubs.net
+  expression dataset: TcgaTargetGtex_RSEM_Hugo_norm_count
+  samples in dataset: 19120
+  genes returned with data: 19/20
+  no data for: ['C12orf5']
+  phenotype dataset: TcgaTargetGTEX_phenotype.txt
+  phenotype fields: ['_gender', '_primary_site', '_sample_type', '_study', 'detailed_category', 'primary disease or tissue', 'sampleID']
+  using fields: study=_study site=_primary_site type=_sample_type cat=detailed_category
+  decoded 19115/19120 values of '_primary_site' (47 categories)
+  decoded 19120/19120 values of '_sample_type' (17 categories)
+  decoded 19120/19120 values of '_study' (3 categories)
+  decoded 19119/19120 values of 'detailed_category' (94 categories)
+  '_study' examples: ['GTEX', 'TARGET', 'TCGA']
+  '_primary_site' examples: ['Adipose Tissue', 'Adrenal Gland', 'Adrenal gland', 'Bile duct', 'Bladder', 'Blood']
+  '_sample_type' examples: ['Additional - New Primary', 'Additional Metastatic', 'Cell Line', 'Control Analyte', 'Metastatic', 'Normal Tissue']
+  'detailed_category' examples: ['Acute Lymphoblastic Leukemia', 'Acute Myeloid Leukemia', 'Acute Myeloid Leukemia, Induction Failure Subproject', 'Adipose - Subcutaneous', 'Adipose - Visceral (Omentum)', 'Adrenal Gland']
+
+samples with both expression and phenotype: 19120
+neuronal score from 8/8 genes: ['GAD1', 'NEFL', 'NEFM', 'RBFOX3', 'SLC17A7', 'SNAP25', 'SYN1', 'SYT1']
+
+GTEx normal brain samples: 1141
+TCGA glioma tumour samples: 871
+  patients with mutation calls: 811
+our calls: TP53-mutant 322, IDH-mutant 457, IDH-wild-type 538
+
+GROUPS
+  GTEx normal brain          n = 1141
+  Glioma, IDH-mutant         n = 194
+  Glioma, IDH-wild-type      n = 182
+
+Reference group: GTEx normal brain
+Values are log2 units of the Xena matrix. A coefficient of +1 is a
+doubling of expression relative to GTEx normal brain.
+
+--- UNADJUSTED ---
+  mean in GTEx normal brain: 10.571
+  Glioma, IDH-mutant         +0.425 [+0.264, +0.586]  p = 2.37e-07
+  Glioma, IDH-wild-type      +0.426 [+0.222, +0.630]  p = 4.23e-05
+
+--- ADJUSTED for neuronal content ---
+  mean in GTEx normal brain: 10.460
+  Glioma, IDH-mutant         +0.449 [+0.194, +0.704]  p = 0.000556
+  Glioma, IDH-wild-type      +0.483 [+0.015, +0.951]  p = 0.0431
+  neuronal score coefficient: +0.054
+
+GROUP MEANS (log2)
+  GTEx normal brain          +10.571  (SD 1.372, n = 1141)
+  Glioma, IDH-mutant         +10.995  (SD 0.992, n = 194)
+  Glioma, IDH-wild-type      +10.997  (SD 1.289, n = 182)
+
+READING THE ANSWER
+  IDH-mutant glioma sits ABOVE normal brain (+11.00 vs +10.57).
+  So it is NOT genuinely low - it is LESS ELEVATED than
+  IDH-wild-type glioma. Both tumour groups raise SLC7A11 relative
+  to brain; they differ in how much. That is consistent with
+  Jiang et al.'s tumour-versus-normal finding AND with our
+  tumour-versus-tumour result, with no contradiction between them.
+
+  BEFORE QUOTING EITHER: compare the unadjusted and adjusted blocks
+  above. Normal cortex is neuron-rich and glioma is glial, and this
+  gene is glial, so part of any tumour-normal gap is cell mixture.
+  If the coefficients shrink a lot once neuronal content is in the
+  model, composition was doing the work - say so.
+figure: /Users/ashraf/Downloads/results/normal_brain/SLC7A11_vs_normal_brain.png
+results: /Users/ashraf/Downloads/results/normal_brain/SLC7A11_vs_normal_brain.csv

@@ -1,0 +1,124 @@
+======================================================================
+  SLC7A11 AND SURVIVAL - is the association just IDH?
+  CONTRACT HASH: 957cbb7d6fed
+  Your partner's script must print this SAME hash. If it does not,
+  one of the two files has been edited and your results are not
+  comparable. Reconcile before reporting anything.
+======================================================================
+
+GENE UNDER TEST: SLC7A11
+======================================================================
+The question is NOT whether this gene predicts survival across glioma.
+It is whether it still does once IDH status is held constant. If it
+does not, the published association is IDH wearing a disguise.
+
+  expression: 20530 genes x 702 samples
+  dropped 7630 silent/non-coding variants
+  mutations (MAF): 811 samples; TP53 mut 320, IDH1 mut 411, IDH2 mut 19
+  clinical: 1122 samples x 8 fields
+  canonical module: 6/6 genes used ['CDKN1A', 'MDM2', 'BAX', 'BBC3', 'PMAIP1', 'GADD45A']
+  metabolic module: 4/6 genes used ['SLC7A11', 'GLS2', 'SESN1', 'SESN2']; missing ['TIGAR', 'C12orf5']
+  proliferation: 9/9 genes used ['MKI67', 'PCNA', 'TOP2A', 'MCM2', 'MCM3', 'MCM7', 'RRM2', 'TYMS', 'CCNB1']
+  neuronal content: 7/8 genes used ['SNAP25', 'SYT1', 'NEFL', 'NEFM', 'SYN1', 'GAD1', 'SLC17A7']; missing ['RBFOX3']
+  survival time column: 'OS_MONTHS' | event column: 'OS_STATUS'
+  restricted to TP53-wild-type tumours: 374 of 657
+  (the same restriction as Part 1, so results are comparable)
+  covariates available: ['proliferation', 'neuronal', 'age']
+  IDH-mutant: 191 | IDH-wild-type: 183
+
+Hazard ratios are per 1 standard deviation of SLC7A11 expression.
+
+----------------------------------------------------------------------
+MODEL A - across strata, IDH NOT adjusted
+  This is the published analysis. It CANNOT separate the gene from
+  IDH status, so a significant result here proves nothing on its own.
+  A: across strata, IDH not adjusted
+    n = 344, deaths = 115
+    HR = 1.07  [0.90, 1.28]   p = 0.422
+    adjusted for: proliferation, neuronal, age
+    direction: MORE of the gene goes with HIGHER risk of dying
+    not significant: the interval crosses 1, so these data do not
+    establish a relationship in either direction.
+
+----------------------------------------------------------------------
+MODEL B - across strata, IDH adjusted
+  Same patients, with IDH status in the model. If the gene's effect
+  collapses between A and B, the association was IDH.
+  B: across strata, IDH adjusted
+    n = 344, deaths = 115
+    HR = 0.98  [0.83, 1.15]   p = 0.767
+    adjusted for: IDH_mut, proliferation, neuronal, age
+    direction: MORE of the gene goes with LOWER risk of dying
+    not significant: the interval crosses 1, so these data do not
+    establish a relationship in either direction.
+
+----------------------------------------------------------------------
+MODEL C - WITHIN each IDH stratum - THE DECISIVE TEST
+  IDH is held constant by construction here, so anything the gene
+  explains is its own.
+  C: IDH-mutant only
+    n = 169, deaths = 16
+    HR = 0.88  [0.42, 1.84]   p = 0.742
+    adjusted for: proliferation, neuronal, age
+    direction: MORE of the gene goes with LOWER risk of dying
+    not significant: the interval crosses 1, so these data do not
+    establish a relationship in either direction.
+  C: IDH-wild-type only
+    n = 175, deaths = 99
+    HR = 0.97  [0.81, 1.15]   p = 0.714
+    adjusted for: proliferation, neuronal, age
+    direction: MORE of the gene goes with LOWER risk of dying
+    not significant: the interval crosses 1, so these data do not
+    establish a relationship in either direction.
+
+----------------------------------------------------------------------
+MODEL D - does the gene's effect DIFFER between strata?
+  Two separate models being significant and non-significant is NOT
+  evidence that they differ. Only an explicit interaction term tests
+  that, and this is it.
+  interaction SLC7A11 x IDH:  HR = 0.71 [0.37, 1.36]  p = 0.303
+    n = 344, deaths = 115
+    not significant: these data do not show the gene
+    behaving differently in IDH-mutant and IDH-wild-type
+    tumours, whatever the two separate models suggest.
+
+======================================================================
+VERDICT
+======================================================================
+SLC7A11 DOES NOT PREDICT OUTCOME ONCE IDH IS HELD CONSTANT.
+
+    Model A (IDH ignored):  HR = 1.07, p = 0.422
+    Model B (IDH adjusted): HR = 0.98, p = 0.767
+    C: IDH-mutant only: HR = 0.88, p = 0.742, 16 deaths
+    C: IDH-wild-type only: HR = 0.97, p = 0.714, 99 deaths
+
+Read this as: the published survival association is largely IDH
+status. Once you know whether a tumour is IDH-mutant, this gene
+adds nothing further about how the patient will do.
+
+That is a real and reportable finding, and it is worth stating
+plainly rather than quietly dropping. It does NOT refute the
+ferroptosis biology - a gene can matter mechanistically without
+its bulk expression predicting survival - but it removes the
+survival argument from the case you can make.
+======================================================================
+
+WHAT THIS CANNOT TELL YOU, whichever way it came out:
+  * whether SLC7A11 CAUSES anything. IDH-mutant gliomas divide far
+    more slowly, and dividing cells need cystine and glutathione, so
+    low expression may be a consequence of indolence, not its cause.
+    Adjusting for proliferation helps and is done here, but a module
+    score is a crude proxy for how fast a tumour is actually growing.
+  * whether the effect runs through ferroptosis. SLC7A11 also exports
+    glutamate, which damages surrounding brain and is independently
+    tied to seizures and invasion. That is a competing mechanism for
+    the same association.
+  * anything about tumour versus NORMAL brain. Every comparison here
+    is tumour against tumour.
+
+figure: /Users/ashraf/Downloads/results/slc7a11_survival/SLC7A11_survival_figure.png
+  orange points are the within-stratum models - the ones that
+  matter. If those cross 1 while the across-strata models do
+  not, you are looking at confounding.
+
+results: /Users/ashraf/Downloads/results/slc7a11_survival/SLC7A11_survival_results.csv

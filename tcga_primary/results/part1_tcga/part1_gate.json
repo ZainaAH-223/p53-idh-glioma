@@ -1,0 +1,47 @@
+{
+  "cohort": "TCGA_GBMLGG",
+  "n_total": 657,
+  "n_TP53wt": 374,
+  "n_IDHmut": 422,
+  "tp53_idh_odds_ratio": 4.256242448650825,
+  "modules": {
+    "canonical_genes_used": [
+      "CDKN1A",
+      "MDM2",
+      "BAX",
+      "BBC3",
+      "PMAIP1",
+      "GADD45A"
+    ],
+    "canonical_genes_missing": [],
+    "metabolic_genes_used": [
+      "SLC7A11",
+      "GLS2",
+      "SESN1",
+      "SESN2"
+    ],
+    "metabolic_genes_missing": [
+      "TIGAR",
+      "C12orf5"
+    ]
+  },
+  "covariates": [
+    "age",
+    "sex_M",
+    "proliferation",
+    "neuronal"
+  ],
+  "interaction": {
+    "term": "IDH_mut:C(module, Treatment('metabolic'))[T.canonical]",
+    "beta": -0.17345563284004625,
+    "se": 0.0635790732648333,
+    "p": 0.006368339871652081,
+    "n_obs": 694,
+    "n_samples": 347
+  },
+  "P1_1": true,
+  "P1_2": true,
+  "P1_3": true,
+  "P1_4": true,
+  "verdict": "PASS - selective loss supported in this cohort; replicate before claiming"
+}

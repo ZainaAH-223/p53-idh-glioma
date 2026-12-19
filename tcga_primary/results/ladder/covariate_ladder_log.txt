@@ -1,0 +1,114 @@
+==========================================================================
+  COVARIATE LADDER - which term creates or destroys each effect?
+  contract hash: 51d6d7c4d5b6
+==========================================================================
+
+expression: 20530 genes x 670 primary tumours
+TP53-wild-type tumours: 370  (IDH-mutant 192, wild-type 178)
+
+==========================================================================
+THE LADDER - covariates added cumulatively
+==========================================================================
+
+  CANONICAL
+    0 none                   -0.694 [-0.799, -0.588]  p = 5.9e-38    n = 370  *
+    1 + proliferation        -0.526 [-0.646, -0.406]  p = 1.02e-17   n = 370  *
+    2 + neuronal             -0.453 [-0.571, -0.335]  p = 6.49e-14   n = 370  *
+    3 + age, sex             -0.423 [-0.559, -0.287]  p = 1.08e-09   n = 343  *
+    4 + grade  = CONTRACT    -0.342 [-0.495, -0.189]  p = 1.24e-05   n = 343  *
+
+  METABOLIC
+    0 none                   -0.117 [-0.197, -0.037]  p = 0.00424    n = 370  *
+    1 + proliferation        -0.096 [-0.197, +0.004]  p = 0.0591     n = 370
+    2 + neuronal             -0.159 [-0.257, -0.062]  p = 0.00135    n = 370  *
+    3 + age, sex             -0.148 [-0.256, -0.039]  p = 0.0077     n = 343  *
+    4 + grade  = CONTRACT    -0.030 [-0.153, +0.092]  p = 0.625      n = 343
+
+  CONTRAST
+    0 none                   -0.577 [-0.680, -0.474]  p = 7.12e-28   n = 370  *
+    1 + proliferation        -0.430 [-0.570, -0.289]  p = 2.25e-09   n = 370  *
+    2 + neuronal             -0.294 [-0.416, -0.171]  p = 2.69e-06   n = 370  *
+    3 + age, sex             -0.276 [-0.411, -0.140]  p = 6.6e-05    n = 343  *
+    4 + grade  = CONTRACT    -0.311 [-0.458, -0.164]  p = 3.28e-05   n = 343  *
+
+  * = p < 0.05
+
+==========================================================================
+LEAVE-ONE-OUT - the contract model with each covariate removed
+  A large swing when one term is dropped names the term responsible.
+==========================================================================
+
+  CANONICAL   full model -0.342
+    without proliferation    -0.362  (change -0.020)
+    without neuronal         -0.394  (change -0.052)
+    without age              -0.338  (change +0.004)
+    without sex              -0.341  (change +0.001)
+    without grade            -0.423  (change -0.081)
+    covariate coefficients in the full model:
+       proliferation    +0.083
+       neuronal         -0.134
+       age              -0.001
+       sex              -0.054
+       grade            +0.160
+
+  METABOLIC   full model -0.030
+    without proliferation    -0.026  (change +0.004)
+    without neuronal         +0.028  (change +0.058)
+    without age              -0.022  (change +0.009)
+    without sex              -0.030  (change +0.000)
+    without grade            -0.148  (change -0.117)
+    covariate coefficients in the full model:
+       proliferation    -0.017
+       neuronal         +0.149
+       age              -0.001
+       sex              -0.034
+       grade            +0.230
+
+  CONTRAST   full model -0.311
+    without proliferation    -0.335  (change -0.024)
+    without neuronal         -0.422  (change -0.110)
+    without age              -0.316  (change -0.005)
+    without sex              -0.311  (change +0.000)
+    without grade            -0.276  (change +0.036)
+    covariate coefficients in the full model:
+       proliferation    +0.099
+       neuronal         -0.283
+       age              +0.001
+       sex              -0.020
+       grade            -0.070
+
+==========================================================================
+PER GENE - unadjusted against the contract model
+  'created' = no raw effect but a large adjusted one.
+  'hidden'  = a raw effect that adjustment removes.
+==========================================================================
+  gene       set                    unadjusted               contract   verdict
+  BAX        canonical      -1.433 (p=1.6e-56)     -0.729 (p=8.2e-09)   robust
+  BBC3       canonical       -0.327 (p=0.0014)        -0.246 (p=0.12)   hidden by adjustment
+  CDKN1A     canonical        -0.199 (p=0.019)       +0.280 (p=0.051)   hidden by adjustment
+  GADD45A    canonical      -1.457 (p=8.9e-74)     -1.053 (p=6.1e-15)   robust
+  MDM2       canonical      -0.760 (p=1.1e-10)       -0.202 (p=0.053)   hidden by adjustment
+  PMAIP1     canonical         +0.014 (p=0.89)        -0.102 (p=0.44)   absent either way
+  GLS2       metabolic      +0.746 (p=1.5e-14)        -0.039 (p=0.47)   hidden by adjustment
+  SESN1      metabolic      +0.468 (p=1.3e-06)        +0.082 (p=0.55)   hidden by adjustment
+  SESN2      metabolic      -0.491 (p=4.2e-06)        -0.068 (p=0.69)   hidden by adjustment
+  SLC7A11    metabolic         -0.066 (p=0.56)     -0.957 (p=3.6e-08)   CREATED by adjustment
+  TIGAR      metabolic        -1.372 (p=1e-72)     -1.083 (p=8.7e-21)   robust
+
+==========================================================================
+READING IT
+==========================================================================
+  canonical  raw -0.694 (p=5.9e-38)  ->  contract -0.342
+             adjustment shrinks a real raw effect.
+  metabolic  raw -0.117 (p=0.0042)  ->  contract -0.030
+             adjustment shrinks a real raw effect.
+  contrast   raw -0.577 (p=7.1e-28)  ->  contract -0.311
+             adjustment shrinks a real raw effect.
+
+  Grade and proliferation are CONSEQUENCES of IDH mutation, not
+  confounders of it. Conditioning on them answers 'among tumours of
+  the same grade and growth rate' - a different question from 'what
+  does IDH mutation do'. Whichever you report, say which one it is.
+==========================================================================
+figure: /Users/ashraf/Downloads/results/ladder/covariate_ladder.png
+results: /Users/ashraf/Downloads/results/ladder/covariate_ladder.csv

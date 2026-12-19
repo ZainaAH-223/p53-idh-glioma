@@ -1,0 +1,46 @@
+========================================================================
+  SLC7A11: do the two quantifications agree?
+  HiSeqV2 (TCGA pipeline) against the Xena TOIL recompute
+========================================================================
+
+HiSeqV2
+  20530 genes x 670 primary tumours
+Querying https://toil.xenahubs.net for 19 genes
+  TCGA samples in the TOIL matrix: 10535
+  usable TOIL tumours: 9186
+
+PATIENTS IN BOTH MATRICES, TP53-wild-type, IDH known: 367
+  IDH-mutant 191 | IDH-wild-type 176
+
+AGREEMENT BETWEEN THE TWO PIPELINES
+  Pearson r  = 0.997
+  Spearman r = 0.997   (n = 367 tumours measured twice)
+
+  The two quantifications agree closely. The disagreement is
+  therefore NOT the pipeline - look at the covariates below.
+
+IDH-MUTANT MINUS IDH-WILD-TYPE, SAME PATIENTS
+  (z-scored within each matrix so the two are on one scale)
+  HiSeqV2
+    unadjusted                         -0.071 [-0.279, +0.136]  p = 0.5        n = 367
+    adjusted (contract covariates)     -0.895 [-1.212, -0.578]  p = 3.14e-08   n = 340
+
+  TOIL
+    unadjusted                         -0.009 [-0.217, +0.199]  p = 0.931      n = 367
+    adjusted (contract covariates)     -0.832 [-1.144, -0.520]  p = 1.68e-07   n = 340
+
+========================================================================
+VERDICT
+========================================================================
+  raw IDH difference, HiSeqV2 : -0.071 SD
+  raw IDH difference, TOIL    : -0.009 SD
+
+  The two matrices agree on the RAW difference. Whatever
+  produced -0.957 in the main analysis is therefore the
+  COVARIATE ADJUSTMENT, not the pipeline. Report the gene's
+  effect as conditional on grade and proliferation, and give
+  the unadjusted number beside it.
+========================================================================
+
+per-tumour values: /Users/ashraf/Downloads/results/pipeline_check/SLC7A11_pipeline_check.csv
+figure: /Users/ashraf/Downloads/results/pipeline_check/SLC7A11_pipeline_check.png

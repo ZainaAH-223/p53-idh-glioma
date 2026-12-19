@@ -1,0 +1,16 @@
+# Core analysis
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+statsmodels>=0.13
+matplotlib>=3.6
+
+# GSEA (analysis_v2/analyze_gsea_idh_tp53wt_v2.py)
+gseapy>=1.0.4
+
+# Survival models (pipeline/slc7a11_survival.py, run_tcga_v2.py --survival)
+lifelines>=0.27
+
+# Xena TOIL queries (slc7a11_vs_normal_brain.py, slc7a11_pipeline_check.py)
+# needs network access
+xenaPython>=1.0.17

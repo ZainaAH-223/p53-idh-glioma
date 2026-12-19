@@ -1,0 +1,54 @@
+{
+  "S1": false,
+  "verdict": "NULL - canonical p53 output does not predict outcome within IDH strata. Report it: it means the Part 1 deficit is a biological observation without a demonstrated prognostic role, which is worth stating plainly.",
+  "strata": [
+    {
+      "stratum": "IDH-mutant",
+      "n": 169,
+      "events": 16,
+      "module": "canonical",
+      "hr": 1.669652290586522,
+      "p": 0.34576830913460477,
+      "ci_lo": 0.5752127224915352,
+      "ci_hi": 4.8464483876255775,
+      "note": "Cox, covariate-adjusted",
+      "q": 0.5779080683980159
+    },
+    {
+      "stratum": "IDH-mutant",
+      "n": 169,
+      "events": 16,
+      "module": "metabolic",
+      "hr": 1.4849874319114718,
+      "p": 0.5779080683980159,
+      "ci_lo": 0.3688604783405233,
+      "ci_hi": 5.978378824578898,
+      "note": "Cox, covariate-adjusted",
+      "q": 0.5779080683980159
+    },
+    {
+      "stratum": "IDH-wild-type",
+      "n": 175,
+      "events": 99,
+      "module": "canonical",
+      "hr": 1.3770502193389758,
+      "p": 0.09851061604644115,
+      "ci_lo": 0.9421257087259696,
+      "ci_hi": 2.0127540189364233,
+      "note": "Cox, covariate-adjusted",
+      "q": 0.3940424641857646
+    },
+    {
+      "stratum": "IDH-wild-type",
+      "n": 175,
+      "events": 99,
+      "module": "metabolic",
+      "hr": 1.1609360320759226,
+      "p": 0.5116839869577223,
+      "ci_lo": 0.7434325861702357,
+      "ci_hi": 1.812904755110595,
+      "note": "Cox, covariate-adjusted",
+      "q": 0.5779080683980159
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+======================================================================
+  TRACK A - Tumour cohorts (TCGA + GLASS)
+  CONTRACT HASH: 957cbb7d6fed
+  Your partner's script must print this SAME hash. If it does not,
+  one of the two files has been edited and your results are not
+  comparable. Reconcile before reporting anything.
+======================================================================
+
+PER-GENE - the genes Jiang et al. 2015 actually tested in p53-3KR
+======================================================================
+Module averages hide the thing that matters here: genes moving in
+OPPOSITE directions cancel, and a module built from untested genes
+measures nothing in particular. Each evidenced gene is reported on
+its own, with the direction the hypothesis predicts stated first.
+
+  CDKN1A    LOST in 3KR        p53 induction  -> should FALL
+  BBC3      LOST in 3KR        p53 induction  -> should FALL
+  TIGAR     RETAINED in 3KR    p53 induction  -> should NOT fall
+  C12orf5   RETAINED in 3KR    p53 induction  -> should NOT fall
+  MDM2      RETAINED in 3KR    p53 induction  -> should NOT fall
+  SLC7A11   RETAINED in 3KR    p53 REPRESSION -> a FALL means function INTACT
+
+  expression: 20530 genes x 702 samples
+  dropped 7630 silent/non-coding variants
+  mutations (MAF): 811 samples; TP53 mut 320, IDH1 mut 411, IDH2 mut 19
+  clinical: 1122 samples x 8 fields
+  canonical module: 6/6 genes used ['CDKN1A', 'MDM2', 'BAX', 'BBC3', 'PMAIP1', 'GADD45A']
+  metabolic module: 4/6 genes used ['SLC7A11', 'GLS2', 'SESN1', 'SESN2']; missing ['TIGAR', 'C12orf5']
+  proliferation: 9/9 genes used ['MKI67', 'PCNA', 'TOP2A', 'MCM2', 'MCM3', 'MCM7', 'RRM2', 'TYMS', 'CCNB1']
+  neuronal content: 7/8 genes used ['SNAP25', 'SYT1', 'NEFL', 'NEFM', 'SYN1', 'GAD1', 'SLC17A7']; missing ['RBFOX3']
+covariates: ['proliferation', 'neuronal', 'age']
+TP53-wild-type tumours: n = 374
+
+EVIDENCED GENES - does each do what the hypothesis predicts?
+
+  CDKN1A    +0.128 [-0.172, +0.427] q = 0.449  n=347
+            3KR: LOST in 3KR | predicted: should FALL
+            -> INCONSISTENT: does NOT fall - contradicts
+
+  BBC3      -0.209 [-0.499, +0.080] q = 0.223  n=347
+            3KR: LOST in 3KR | predicted: should FALL
+            -> INCONSISTENT: does NOT fall - contradicts
+
+  MDM2      -0.265 [-0.431, -0.100] q = 0.00422  n=347
+            3KR: RETAINED in 3KR | predicted: should NOT fall
+            -> INCONSISTENT: FALLS - contradicts, this gene should be retained
+
+  SLC7A11   -0.596 [-0.864, -0.327] q = 4.72e-05  n=347
+            3KR: RETAINED in 3KR | predicted: a FALL means function INTACT
+            -> CONSISTENT: falls, so p53 repression is INTACT
+
+======================================================================
+VERDICT: 1 of 4 evidenced genes behave as the selective-loss hypothesis predicts
+  The 3KR mapping does NOT hold at gene level. The module-level
+  result stands as an observation, but should NOT be interpreted
+  as acetylation-dependent selective loss.
+======================================================================
+
+Reminder on SLC7A11: p53 REPRESSES it, so its expression is read with
+the sign flipped (beta_as_p53_activity in the csv). It is also driven
+by NRF2 and redox state, which differ in IDH-mutant tumours - so a
+change in it is not necessarily a change in p53 activity. Say so.
+
+GENES WITH NO 3KR EVIDENCE (context only - these cannot test the
+hypothesis, whichever way they move):
+  BAX       -0.592 q = 7.81e-08
+  PMAIP1    -0.181 q = 0.223
+  GADD45A   -1.097 q = 3.63e-26
+  GLS2      -0.111 q = 0.0469
+  SESN1     -0.015 q = 0.905
+  SESN2     -0.137 q = 0.408
+
+written to /Users/ashraf/Downloads/results/pergene/

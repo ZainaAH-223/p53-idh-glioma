@@ -1,0 +1,16 @@
+{
+  "n_TP53wt": 374,
+  "covariates": [
+    "proliferation",
+    "neuronal",
+    "age"
+  ],
+  "verdicts": {
+    "CDKN1A": false,
+    "BBC3": false,
+    "MDM2": false,
+    "SLC7A11": true
+  },
+  "agree": 1,
+  "total": 4
+}

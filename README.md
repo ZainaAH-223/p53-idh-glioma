@@ -64,7 +64,7 @@ silicon. Disk: about 1 GB for the Pixi environment and about 3 GB for the raw da
 
 ## Data availability
 All data analysed here are from existing public or controlled-access resources; no new data were generated.
-The report's primary TCGA analysis (Asma Khalil) uses UCSC Xena HiSeqV2 RSEM expression with cBioPortal `lgggbm_tcga_pub` mutation and clinical data. The shared-pipeline check uses TCGA GBM/LGG RNA-seq, mutation and clinical data from the Broad Institute Firehose run of 28 January 2016.
+The report's primary TCGA analysis (Asma Khalil) uses UCSC Xena HiSeqV2 RSEM expression with cBioPortal `lgggbm_tcga_pub` mutation and clinical data; its code and outputs are in [`tcga_primary/`](tcga_primary/). The shared-pipeline check uses TCGA GBM/LGG RNA-seq, mutation and clinical data from the Broad Institute Firehose run of 28 January 2016.
 CPTAC glioblastoma RNA-seq, acetylome and clinical data are from the Proteomic Data Commons (PDC000245) and
 LinkedOmics (Wang et al., 2021). Exact files, URLs and SHA-256 checksums are in `milestone1/data/README.md` and
 `milestone1/data/MANIFEST.csv`. GLASS data (Barthel et al., 2019) are available from Synapse to registered users

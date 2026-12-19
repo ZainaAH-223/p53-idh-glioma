@@ -1,0 +1,64 @@
+======================================================================
+  TRACK A - Tumour cohorts (TCGA + GLASS)
+  CONTRACT HASH: 957cbb7d6fed
+  Your partner's script must print this SAME hash. If it does not,
+  one of the two files has been edited and your results are not
+  comparable. Reconcile before reporting anything.
+======================================================================
+
+PART 1b - Which route does IDH use: acetylation or DNA methylation?
+======================================================================
+Methylation is a MEDIATOR of IDH, not a confounder. The question is
+not 'IDH or methylation' - both start from the same mutation. It is
+which downstream route reaches the canonical p53 genes.
+
+  expression: 20530 genes x 702 samples
+  dropped 7630 silent/non-coding variants
+  mutations (MAF): 811 samples; TP53 mut 320, IDH1 mut 411, IDH2 mut 19
+  clinical: 1122 samples x 8 fields
+  canonical module: 6/6 genes used ['CDKN1A', 'MDM2', 'BAX', 'BBC3', 'PMAIP1', 'GADD45A']
+  metabolic module: 4/6 genes used ['SLC7A11', 'GLS2', 'SESN1', 'SESN2']; missing ['TIGAR', 'C12orf5']
+  proliferation: 9/9 genes used ['MKI67', 'PCNA', 'TOP2A', 'MCM2', 'MCM3', 'MCM7', 'RRM2', 'TYMS', 'CCNB1']
+  neuronal content: 7/8 genes used ['SNAP25', 'SYT1', 'NEFL', 'NEFM', 'SYN1', 'GAD1', 'SLC17A7']; missing ['RBFOX3']
+  covariates: ['proliferation', 'age']
+  TP53-wild-type tumours: n = 374
+
+TEST 1 (PRIMARY) - IDH held constant, methylator phenotype varying
+  clinical: 1122 samples x 47 fields
+  subtype column: 'SUPERVISED_DNA_METHYLATION_CLUSTER'
+  labelled tumours: {'G-CIMP-high': np.int64(22), 'G-CIMP-low': np.int64(3)}
+  IDH-MUTANT, TP53-wild-type, with a G-CIMP label: n = 23
+  WARNING: only 3 G-CIMP-low tumours. This test is underpowered; report the counts and treat as descriptive.
+
+  canonical deficit vs IDH-wild-type reference:
+    G-CIMP-high   deficit -0.661 (d = -1.12), n = 20, q = 0.000279
+
+TEST 2 - mediation through the canonical genes' own promoters
+  methylation: 27 duplicate sample ids after trimming to the patient stem - kept the first of each
+  methylation: 86 features x 658 samples, 311 matching our cohort
+  tumours with methylation data: n = 311
+  using the pre-computed GLOBAL_METHYLATION row (85 target probes remain)
+  global methylation included as a covariate - WITHOUT it every
+  promoter simply reproduces IDH status and nothing separates
+  promoter probes matched for: ['CDKN1A', 'MDM2', 'BAX', 'BBC3', 'PMAIP1', 'GADD45A']
+  IDH -> canonical-promoter methylation -> canonical output (n=284)
+    total effect of IDH_mut      -0.459
+    direct effect (mediator in)     -0.467  p = 6.8e-05
+    indirect via canon_promoter_meth +0.008 [-0.014, +0.045]
+    proportion mediated             -2%
+    CAUTION: mediation analysis ASSUMES the mediator sits causally
+    between exposure and outcome. A variable that is merely a PARALLEL
+    consequence of IDH mutation will also report apparent mediation.
+    Cross-sectional data cannot tell the two apart - say so.
+
+TEST 3 - mediation through MEASURED acetylation (CPTAC only)
+  --acetylome not supplied, so this test was not run.
+
+================ ROUTE VERDICT ================
+  UNDETERMINED - the decisive test (G-CIMP) was not run
+  promoter methylation mediates -2% of the IDH effect (bootstrap CI on the indirect path [-0.014, +0.045])
+===============================================
+
+Reporting note: whichever route wins is a RESULT, not a failure. If methylation carries the effect you have explained the mechanism, and the drug implication changes rather than disappears.
+
+written to /Users/ashraf/Downloads/results/part1b/
